@@ -7,7 +7,7 @@
     "heroRoles": [
       "I help <span class=\"relative inline-block text-yellow z-10\">businesses</span> grow through modern web, mobile, and digital solutions"
     ],
-    "heroBio": "From idea to launch, I create fast, scalable, and user-friendly digital solutions that help businesses improve their online presence and grow efficiently.<br /><span class=\"block h-3\"></span>With 4+ years of experience, I’ve helped businesses grow through modern, scalable, and high-performing digital solutions.",
+    "heroBio": "From idea to launch, I create fast, scalable, and user-friendly digital solutions that help businesses improve their online presence and grow efficiently.<br /><span class=\"block h-3\"></span>With 2+ years of experience, I’ve helped businesses grow through modern, scalable, and high-performing digital solutions.",
     "hireEmail": "mailto:vipulgupta611@gmail.com",
     "marquee": [
       "Web Platforms",
@@ -31,12 +31,12 @@
     "about": {
       "lead": "About",
       "nameHighlight": "Vipul Gupta",
-      "body_paragraph1": "I build software that solves real problems. As a Software Engineer at Vistaar Digital, I lead end-to-end delivery for agency and startup clients owning everything from database design to cloud deployment and client communication.",
+      "body_paragraph1": "I build software that solves real problems. As a Software Engineer at Techap Solutions, I lead end-to-end delivery for agency and startup clients owning everything from database design to cloud deployment and client communication.",
       "body_paragraph2": "What sets me apart is the range. Web, mobile, server infrastructure, and AI I handle every layer without handing off. Outside my full-time role, I have delivered 10+ freelance projects through referrals alone, helping small businesses move from paper-based operations to fully digital systems.",
       "body_closing": "If you need an engineer who takes full ownership let's talk.",
       "stats": [
         {
-          "value": "4+",
+          "value": "2+",
           "label": "Years experience"
         },
         {
@@ -94,7 +94,7 @@
       ],
       "currently": {
         "role": "Software Engineer",
-        "company": "Vistaar Digital",
+        "company": "Techap Solutions",
         "location": "Mumbai, India",
         "open_to": "Freelance · Remote · Contract"
       }
@@ -150,12 +150,12 @@
   "workItems": [
     {
       "period": "April 2024 – Present",
-      "title": "Software Engineer Vistaar Digital",
+      "title": "Software Engineer Techap Solutions",
       "subtitle": "Borivali, Mumbai · Architecting Laravel CMS platforms and RESTful APIs, optimising database schemas at scale, owning client account relationships, and leading frontend hiring and developer mentorship."
     },
     {
       "period": "June 2022 – March 2024",
-      "title": "Associate Software Engineer Vistaar Digital",
+      "title": "Associate Software Engineer Techap Solutions",
       "subtitle": "Borivali, Mumbai · Built custom WordPress themes and plugins (including Bedrock setups), delivered WooCommerce and Laravel projects in Agile sprints, and implemented SEO strategies across client websites."
     }
   ],
@@ -349,7 +349,7 @@
     },
     {
       "q": "Have you led or mentored other developers?",
-      "a": "Yes. At Vistaar Digital, I interview candidate developers, mentor new hires, and onboard team members. I also manage client accounts directly, bridging technical delivery and business communication."
+      "a": "Yes. At Techap Solutions, I interview candidate developers, mentor new hires, and onboard team members. I also manage client accounts directly, bridging technical delivery and business communication."
     },
     {
       "q": "Do you work with small businesses?",
