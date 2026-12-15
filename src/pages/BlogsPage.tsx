@@ -11,51 +11,51 @@ function BlogsSvg() {
   return (
     <svg
       viewBox="0 0 500 500"
-      className="w-full h-full max-w-[450px] mx-auto filter drop-shadow-[0_20px_50px_rgba(28,58,42,0.1)]"
+      className="w-full h-full max-w-[450px] mx-auto filter drop-shadow-[0_20px_50px_rgba(26,35,50,0.12)]"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
     >
       {/* Background glowing rings */}
-      <circle cx="250" cy="250" r="160" stroke="#faae19" strokeWidth="1" strokeDasharray="4 8" className="opacity-30" />
-      <circle cx="250" cy="250" r="110" stroke="#334d36" strokeWidth="1" className="opacity-20" />
+      <circle cx="250" cy="250" r="160" stroke="#D6A15C" strokeWidth="1" strokeDasharray="4 8" className="opacity-30" />
+      <circle cx="250" cy="250" r="110" stroke="#1A2332" strokeWidth="1" className="opacity-20" />
 
       {/* Decorative pulse grid lines */}
       <g className="animate-pulse" style={{ animationDuration: '5s' }}>
-        <line x1="250" y1="90" x2="250" y2="410" stroke="#334d36" strokeWidth="0.5" strokeDasharray="3 6" className="opacity-20" />
-        <line x1="90" y1="250" x2="410" y2="250" stroke="#334d36" strokeWidth="0.5" strokeDasharray="3 6" className="opacity-20" />
+        <line x1="250" y1="90" x2="250" y2="410" stroke="#1A2332" strokeWidth="0.5" strokeDasharray="3 6" className="opacity-20" />
+        <line x1="90" y1="250" x2="410" y2="250" stroke="#1A2332" strokeWidth="0.5" strokeDasharray="3 6" className="opacity-20" />
       </g>
 
       {/* Abstract Open Booklet / Article Mockup */}
       <g className="hover:translate-y-[-5px] transition-transform duration-300">
         {/* Book shadow base */}
-        <path d="M120 150 C 180 140, 240 160, 250 162 C 260 160, 320 140, 380 150 L 380 330 C 320 320, 260 340, 250 342 C 240 340, 180 320, 120 330 Z" fill="#f6f6f6" stroke="#334d36" strokeWidth="2.5" />
+        <path d="M120 150 C 180 140, 240 160, 250 162 C 260 160, 320 140, 380 150 L 380 330 C 320 320, 260 340, 250 342 C 240 340, 180 320, 120 330 Z" fill="#F3F0EA" stroke="#1A2332" strokeWidth="2.5" />
         {/* Central Spine line */}
-        <line x1="250" y1="162" x2="250" y2="342" stroke="#334d36" strokeWidth="2" strokeDasharray="2 4" />
+        <line x1="250" y1="162" x2="250" y2="342" stroke="#1A2332" strokeWidth="2" strokeDasharray="2 4" />
         
         {/* Article writing lines mockups (Left Page) */}
-        <rect x="140" y="180" width="80" height="8" rx="3" fill="#334d36" className="opacity-80" />
-        <rect x="140" y="196" width="60" height="4" rx="2" fill="#334d36" className="opacity-45" />
-        <rect x="140" y="206" width="70" height="4" rx="2" fill="#334d36" className="opacity-45" />
-        <rect x="140" y="216" width="50" height="4" rx="2" fill="#334d36" className="opacity-30" />
+        <rect x="140" y="180" width="80" height="8" rx="3" fill="#1A2332" className="opacity-80" />
+        <rect x="140" y="196" width="60" height="4" rx="2" fill="#1A2332" className="opacity-45" />
+        <rect x="140" y="206" width="70" height="4" rx="2" fill="#1A2332" className="opacity-45" />
+        <rect x="140" y="216" width="50" height="4" rx="2" fill="#1A2332" className="opacity-30" />
         
-        <rect x="140" y="234" width="70" height="6" rx="3" fill="#faae19" className="opacity-20" />
-        <rect x="140" y="234" width="70" height="6" rx="3" stroke="#faae19" strokeWidth="1" />
-        <rect x="140" y="248" width="80" height="4" rx="2" fill="#334d36" className="opacity-45" />
-        <rect x="140" y="258" width="40" height="4" rx="2" fill="#334d36" className="opacity-35" />
+        <rect x="140" y="234" width="70" height="6" rx="3" fill="#D6A15C" className="opacity-20" />
+        <rect x="140" y="234" width="70" height="6" rx="3" stroke="#D6A15C" strokeWidth="1" />
+        <rect x="140" y="248" width="80" height="4" rx="2" fill="#1A2332" className="opacity-45" />
+        <rect x="140" y="258" width="40" height="4" rx="2" fill="#1A2332" className="opacity-35" />
         
         {/* Article writing lines mockups (Right Page) */}
-        <rect x="280" y="180" width="70" height="8" rx="3" fill="#faae19" />
-        <rect x="280" y="196" width="80" height="4" rx="2" fill="#334d36" className="opacity-45" />
-        <rect x="280" y="206" width="60" height="4" rx="2" fill="#334d36" className="opacity-45" />
-        <rect x="280" y="216" width="80" height="4" rx="2" fill="#334d36" className="opacity-35" />
+        <rect x="280" y="180" width="70" height="8" rx="3" fill="#D6A15C" />
+        <rect x="280" y="196" width="80" height="4" rx="2" fill="#1A2332" className="opacity-45" />
+        <rect x="280" y="206" width="60" height="4" rx="2" fill="#1A2332" className="opacity-45" />
+        <rect x="280" y="216" width="80" height="4" rx="2" fill="#1A2332" className="opacity-35" />
         
         {/* Code Block representation on right page */}
-        <rect x="276" y="234" width="88" height="50" rx="8" fill="#1C3A2A" />
-        <circle cx="288" cy="244" r="2.5" fill="#faae19" />
-        <circle cx="296" cy="244" r="2.5" fill="#f6f6f6" className="opacity-70" />
-        <circle cx="304" cy="244" r="2.5" fill="#f6f6f6" className="opacity-30" />
+        <rect x="276" y="234" width="88" height="50" rx="8" fill="#101820" />
+        <circle cx="288" cy="244" r="2.5" fill="#D6A15C" />
+        <circle cx="296" cy="244" r="2.5" fill="#F3F0EA" className="opacity-70" />
+        <circle cx="304" cy="244" r="2.5" fill="#F3F0EA" className="opacity-30" />
         
-        <rect x="288" y="256" width="45" height="4" rx="2" fill="#faae19" className="opacity-90" />
+        <rect x="288" y="256" width="45" height="4" rx="2" fill="#D6A15C" className="opacity-90" />
         <rect x="288" y="266" width="60" height="4" rx="2" fill="#ffffff" className="opacity-70" />
         <rect x="288" y="274" width="30" height="4" rx="2" fill="#ffffff" className="opacity-40" />
       </g>
@@ -63,26 +63,26 @@ function BlogsSvg() {
       {/* Floating Compiler Terminal Overlay */}
       <g className="hover:translate-y-[-8px] transition-transform duration-300" style={{ transformOrigin: '350px 330px' }}>
         {/* Terminal Container */}
-        <rect x="300" y="290" width="110" height="80" rx="12" fill="#f6f6f6" stroke="#334d36" strokeWidth="2.5" className="filter drop-shadow-lg" />
+        <rect x="300" y="290" width="110" height="80" rx="12" fill="#F3F0EA" stroke="#1A2332" strokeWidth="2.5" className="filter drop-shadow-lg" />
         {/* Terminal Header */}
-        <path d="M301.25 291.25 L408.75 291.25 A 10.75 10.75 0 0 1 408.75 306.25 L301.25 306.25 Z" fill="#334d36" />
+        <path d="M301.25 291.25 L408.75 291.25 A 10.75 10.75 0 0 1 408.75 306.25 L301.25 306.25 Z" fill="#1A2332" />
         {/* Small Dot */}
-        <circle cx="312" cy="298.75" r="2.5" fill="#faae19" />
+        <circle cx="312" cy="298.75" r="2.5" fill="#D6A15C" />
         
         {/* Terminal content */}
-        <text x="312" y="325" fontFamily="monospace" fontSize="10" fontWeight="bold" fill="#334d36">&gt; npm run</text>
-        <text x="312" y="338" fontFamily="monospace" fontSize="10" fontWeight="bold" fill="#faae19">  shipped</text>
+        <text x="312" y="325" fontFamily="monospace" fontSize="10" fontWeight="bold" fill="#1A2332">&gt; npm run</text>
+        <text x="312" y="338" fontFamily="monospace" fontSize="10" fontWeight="bold" fill="#D6A15C">  shipped</text>
         
         {/* Glowing checkout badge */}
-        <rect x="312" y="348" width="45" height="12" rx="6" fill="#334d36" />
+        <rect x="312" y="348" width="45" height="12" rx="6" fill="#1A2332" />
         <text x="334.5" y="356.5" fontFamily="Inter, sans-serif" fontSize="6" fontWeight="bold" fill="#ffffff" textAnchor="middle">SUCCESS</text>
       </g>
 
       {/* Floating Coffee Mug Element (Bottom-Left) */}
       <g className="hover:scale-110 transition-transform duration-300" style={{ transformOrigin: '110px 180px' }}>
-        <circle cx="110" cy="180" r="22" fill="#f6f6f6" stroke="#334d36" strokeWidth="2.5" />
-        <circle cx="110" cy="180" r="14" fill="#faae19" className="opacity-15" />
-        <text x="110" y="180" fontFamily="Material Symbols Outlined" style={{ fontFamily: 'Material Symbols Outlined' }} fontSize="14" fontWeight="bold" fill="#faae19" textAnchor="middle" dominantBaseline="central" className="material-symbols-outlined select-none">{'\uE560'}</text>
+        <circle cx="110" cy="180" r="22" fill="#F3F0EA" stroke="#1A2332" strokeWidth="2.5" />
+        <circle cx="110" cy="180" r="14" fill="#D6A15C" className="opacity-15" />
+        <text x="110" y="180" fontFamily="Material Symbols Outlined" style={{ fontFamily: 'Material Symbols Outlined' }} fontSize="14" fontWeight="bold" fill="#D6A15C" textAnchor="middle" dominantBaseline="central" className="material-symbols-outlined select-none">{'\uE560'}</text>
       </g>
     </svg>
   );

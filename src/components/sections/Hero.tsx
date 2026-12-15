@@ -15,9 +15,9 @@ export function Hero() {
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="inline-flex items-center gap-2 bg-[#e4e5e4] rounded-full px-3.5 py-1.5 mb-8 z-30 shadow-sm"
+            className="inline-flex items-center gap-2 bg-[#E6E1D8] rounded-full px-3.5 py-1.5 mb-8 z-30 shadow-sm"
           >
-            <span className="w-2 h-2 bg-[#0dff45] rounded-full" aria-hidden />
+            <span className="w-2 h-2 bg-[#1F9D6A] rounded-full" aria-hidden />
             <span className="text-green font-headline font-bold uppercase tracking-[0.15em] text-[10px] leading-none mt-[1px]">
               {site.tagline}
             </span>

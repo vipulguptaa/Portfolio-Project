@@ -16,7 +16,7 @@ function MarqueeCells({
     cells.push(
       <span
         key={`${label}-${ariaHidden ? 'h' : 'v'}`}
-        className="whitespace-nowrap leading-normal font-headline font-extrabold text-[#1A1A1A] tracking-tight"
+        className="whitespace-nowrap leading-normal font-headline font-extrabold text-[#1A2332] tracking-tight"
       >
         {label}
       </span>,
@@ -24,7 +24,7 @@ function MarqueeCells({
     cells.push(
       <span
         key={`star-${label}-${ariaHidden ? 'h' : 'v'}`}
-        className="font-headline font-extrabold leading-none text-[#1A1A1A] inline-flex items-center justify-center select-none shrink-0 text-[1em] w-[1em] h-[1em]"
+        className="font-headline font-extrabold leading-none text-[#1A2332] inline-flex items-center justify-center select-none shrink-0 text-[1em] w-[1em] h-[1em]"
         aria-hidden
       >
         {STAR}
@@ -49,12 +49,12 @@ export function MarqueeBanner({ singleYellow = false }: { singleYellow?: boolean
         {/* Green strip only: rotated; full bleed width */}
         {!singleYellow && (
           <div
-            className="pointer-events-none absolute z-0 left-1/2 top-1/2 w-[110%] max-w-none -translate-x-1/2 -translate-y-1/2 h-[52px] md:h-[60px] bg-[#2D4030] -rotate-2 origin-center"
+            className="pointer-events-none absolute z-0 left-1/2 top-1/2 w-[110%] max-w-none -translate-x-1/2 -translate-y-1/2 h-[52px] md:h-[60px] bg-[#121A26] -rotate-2 origin-center"
             aria-hidden
           />
         )}
         {/* Yellow strip: no rotation; clips marquee — no page scrollbars */}
-        <div className="relative z-10 w-full bg-[#FCAF17] py-2.5 md:py-3 shadow-[0_1px_0_rgba(0,0,0,0.06)] pointer-events-auto overflow-hidden">
+        <div className="relative z-10 w-full bg-[#D6A15C] py-2.5 md:py-3 shadow-[0_1px_0_rgba(0,0,0,0.06)] pointer-events-auto overflow-hidden">
           <div className="marquee-container w-full">
             <MarqueeCells marquee={marquee} />
             <MarqueeCells marquee={marquee} ariaHidden />

@@ -8,9 +8,9 @@ export default {
     extend: {
       colors: {
         white: '#ffffff',
-        green: '#334d36',
-        yellow: '#faae19',
-        grey: '#f6f6f6',
+        green: '#1A2332',
+        yellow: '#D6A15C',
+        grey: '#F3F0EA',
       },
       fontFamily: {
         headline: ['"Plus Jakarta Sans"', 'sans-serif'],
