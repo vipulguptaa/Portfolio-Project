@@ -1,0 +1,1752 @@
+{
+  "services": [
+    {
+      "sequence": 1,
+      "id": "saas-mvp",
+      "icon": "rocket",
+      "image": "/images/services/saas-mvp.png",
+      "title": "SaaS & MVP Development",
+      "description": "I help startups and businesses turn ideas into scalable SaaS platforms and MVPs with fast development, modern architecture, and production-ready systems.",
+      "detailed_description": "I specialise in building SaaS platforms and MVPs that are designed for real business growth, not just demos or prototypes. From idea validation to production launch, I create scalable, secure, and user-focused digital products that help businesses launch faster, validate ideas, attract customers, and scale confidently. Whether you are a startup founder building your first product or a business digitising internal operations, I deliver modern software solutions that are built to perform and grow with your business.",
+      "services_included": [
+        "MVP planning and feature prioritisation",
+        "Custom SaaS platform development",
+        "Multi-tenant architecture for scalable platforms",
+        "User authentication and account management systems",
+        "Role-based access and permissions",
+        "Subscription billing and payment integration",
+        "Admin dashboards and analytics systems",
+        "API development for mobile and third-party integrations",
+        "Automated notifications and workflow systems",
+        "Cloud deployment and production environment setup",
+        "Scalable backend architecture and database design",
+        "Post-launch maintenance and support"
+      ],
+      "industries": [
+        "Startups & SaaS Businesses",
+        "HR & Recruitment",
+        "Real Estate & PropTech",
+        "Education & E-Learning",
+        "Healthcare & Wellness",
+        "Logistics & Transportation",
+        "Sales & Marketing Automation",
+        "Communities & Membership Platforms"
+      ],
+      "benefits": [
+        "Launch your product quickly without compromising scalability or quality",
+        "Build a production-ready platform designed for long-term business growth",
+        "Reduce development risks with a structured MVP-first approach",
+        "Create a scalable foundation that supports future features and integrations",
+        "Deliver a better user experience with modern, high-performance applications",
+        "Get cloud-ready infrastructure and deployment from day one"
+      ],
+      "use_cases": [
+        "Startups building a SaaS product to validate their idea and attract investors",
+        "Businesses replacing manual workflows with custom digital platforms",
+        "Companies creating internal management or automation systems",
+        "Founders launching subscription-based software products",
+        "Organisations building customer portals, dashboards, or management platforms"
+      ],
+      "problems_solved": [
+        "Ideas stuck in planning without a clear development roadmap",
+        "Slow product launches causing missed business opportunities",
+        "Scalability issues caused by poorly structured MVPs",
+        "Manual business operations slowing down growth and efficiency",
+        "Platforms that become difficult to maintain or extend over time",
+        "Lack of technical architecture for future scaling and integrations"
+      ],
+      "process": [
+        {
+          "step": 1,
+          "title": "Discovery & Planning",
+          "description": "Understand business goals, target users, and define the core MVP scope with clear priorities."
+        },
+        {
+          "step": 2,
+          "title": "Architecture & System Design",
+          "description": "Plan scalable architecture, database structure, APIs, and cloud infrastructure before development begins."
+        },
+        {
+          "step": 3,
+          "title": "Agile Development",
+          "description": "Develop the product in structured sprints with regular updates, testing, and feedback cycles."
+        },
+        {
+          "step": 4,
+          "title": "Testing & Optimisation",
+          "description": "Ensure performance, responsiveness, security, and scalability across devices and user scenarios."
+        },
+        {
+          "step": 5,
+          "title": "Launch & Support",
+          "description": "Deploy the product to production, configure monitoring, and provide post-launch support and improvements."
+        }
+      ],
+      "deliverables": [
+        "Production-ready SaaS or MVP application",
+        "Responsive web application with scalable backend",
+        "Admin and user dashboards",
+        "Authentication and user management system",
+        "Subscription billing integration",
+        "API documentation and integrations",
+        "Cloud deployment and server configuration",
+        "Technical documentation and handover",
+        "Post-launch support and maintenance"
+      ],
+      "outcomes": [
+        "A scalable digital product ready for real users and business growth",
+        "Faster launch timelines with reduced development risks",
+        "Improved operational efficiency through automation and custom workflows",
+        "Revenue-ready platforms with secure payment and subscription systems",
+        "Modern architecture that supports future scaling and feature expansion",
+        "A reliable technical foundation for long-term product success"
+      ]
+    },
+    {
+      "sequence": 2,
+      "id": "full-stack",
+      "icon": "layers",
+      "image": "/images/services/full-stack.png",
+      "title": "Custom Web Application Development",
+      "description": "I build modern, scalable, and high-performance web applications tailored to business needs, from intuitive frontend experiences to secure and reliable backend systems.",
+      "detailed_description": "I develop custom web applications designed to help businesses improve operations, enhance customer experiences, and scale efficiently. From frontend interfaces to backend architecture, every solution is built with performance, security, scalability, and long-term maintainability in mind. Whether you need a business platform, internal management system, customer portal, or enterprise web application, I create reliable digital solutions that are production-ready from day one.",
+      "services_included": [
+        "Custom frontend and backend web application development",
+        "Responsive and mobile-friendly user interfaces",
+        "Single Page Applications (SPA) and dynamic web platforms",
+        "Secure authentication and role-based access systems",
+        "Admin dashboards and management panels",
+        "Database architecture and optimisation",
+        "API development and third-party integrations",
+        "Cloud deployment and server configuration",
+        "Performance optimisation and scalability improvements",
+        "Automated testing and quality assurance",
+        "CI/CD setup and deployment workflows",
+        "Post-launch support and feature enhancements"
+      ],
+      "industries": [
+        "SaaS & Technology",
+        "Healthcare & Telemedicine",
+        "Education & E-Learning",
+        "Finance & Fintech",
+        "Real Estate & Property Management",
+        "Logistics & Transportation",
+        "Media & Publishing",
+        "Enterprise & Internal Business Systems"
+      ],
+      "benefits": [
+        "Custom-built solutions tailored to your exact business requirements",
+        "Scalable architecture designed to support long-term business growth",
+        "Fast, secure, and responsive applications for better user experience",
+        "Streamlined business workflows and improved operational efficiency",
+        "Reliable codebase that is easy to maintain and extend in the future",
+        "End-to-end development from planning to deployment and support"
+      ],
+      "use_cases": [
+        "Businesses replacing outdated systems with modern web applications",
+        "Companies building internal management and automation platforms",
+        "Startups launching scalable digital products and customer portals",
+        "Organisations needing custom dashboards, reporting, or workflow systems",
+        "Businesses requiring secure multi-user applications with role management"
+      ],
+      "problems_solved": [
+        "Slow and outdated systems affecting business productivity",
+        "Manual workflows causing operational inefficiencies",
+        "Web applications that cannot scale with growing business demands",
+        "Security and performance issues from poorly structured systems",
+        "Disconnected systems and tools creating workflow bottlenecks",
+        "Difficulty maintaining or extending legacy codebases"
+      ],
+      "process": [
+        {
+          "step": 1,
+          "title": "Discovery & Planning",
+          "description": "Understand business goals, user requirements, and technical needs to define a clear development roadmap."
+        },
+        {
+          "step": 2,
+          "title": "Architecture & UI Planning",
+          "description": "Design scalable system architecture, database structure, APIs, and user experience before development starts."
+        },
+        {
+          "step": 3,
+          "title": "Development & Integration",
+          "description": "Build the application in agile development cycles with continuous testing, reviews, and integrations."
+        },
+        {
+          "step": 4,
+          "title": "Testing & Optimisation",
+          "description": "Ensure security, responsiveness, scalability, and performance across devices and user scenarios."
+        },
+        {
+          "step": 5,
+          "title": "Deployment & Support",
+          "description": "Deploy the application to production, configure infrastructure, and provide ongoing maintenance and support."
+        }
+      ],
+      "deliverables": [
+        "Production-ready custom web application",
+        "Responsive frontend and scalable backend system",
+        "Admin dashboard and user management system",
+        "API integrations and documentation",
+        "Database schema and backend architecture",
+        "Cloud deployment and environment setup",
+        "Technical documentation and handover",
+        "Post-launch support and maintenance"
+      ],
+      "outcomes": [
+        "A modern web application built to support long-term business growth",
+        "Improved operational efficiency through custom digital workflows",
+        "Better user experience with fast and responsive interfaces",
+        "Secure and scalable infrastructure ready for increasing traffic and data",
+        "Reduced maintenance challenges with clean and reliable architecture",
+        "A future-ready platform that can evolve with business needs"
+      ]
+    },
+    {
+      "sequence": 3,
+      "id": "mobile-app",
+      "icon": "smartphone",
+      "image": "/images/services/mobile-app.png",
+      "title": "Mobile App Development",
+      "description": "I build modern, high-performance mobile applications for iOS and Android with scalable backend systems, seamless user experiences, and business-focused functionality.",
+      "detailed_description": "I develop cross-platform mobile applications that help businesses improve customer engagement, streamline operations, and create seamless digital experiences across iOS and Android. Every mobile app is built with performance, scalability, security, and long-term maintainability in mind. From startup MVPs to enterprise mobile solutions, I create apps that are production-ready, user-friendly, and designed to support real business growth.",
+      "services_included": [
+        "Cross-platform iOS and Android app development",
+        "Custom mobile UI/UX implementation",
+        "Backend API integration and development",
+        "Secure authentication and user management",
+        "Push notifications and in-app messaging",
+        "Offline functionality and local data synchronisation",
+        "In-app payments and subscription systems",
+        "Location-based services and map integration",
+        "Real-time features and live data updates",
+        "Admin dashboards and management systems",
+        "App Store and Google Play deployment",
+        "Post-launch support and feature enhancements"
+      ],
+      "industries": [
+        "E-commerce & Retail",
+        "Healthcare & Fitness",
+        "Education & E-Learning",
+        "Food Delivery & On-Demand Services",
+        "Real Estate & Property Management",
+        "Finance & Fintech",
+        "Travel & Hospitality",
+        "Enterprise & Internal Business Apps"
+      ],
+      "benefits": [
+        "Launch apps faster with a single codebase for both iOS and Android",
+        "Deliver smooth, responsive, and user-friendly mobile experiences",
+        "Reduce long-term maintenance costs with scalable architecture",
+        "Seamlessly integrate mobile apps with web platforms and backend systems",
+        "Improve customer engagement through mobile-first experiences and notifications",
+        "Build secure and scalable applications ready for future growth"
+      ],
+      "use_cases": [
+        "Businesses launching customer-facing mobile applications",
+        "Startups building mobile-first MVPs and SaaS products",
+        "Companies creating internal workforce or management apps",
+        "E-commerce businesses launching mobile shopping experiences",
+        "Service providers building booking, tracking, or delivery applications"
+      ],
+      "problems_solved": [
+        "High development and maintenance costs from separate platform development",
+        "Poor mobile user experiences causing low engagement and retention",
+        "Lack of scalability in existing mobile applications",
+        "Disconnected mobile and web systems creating inconsistent user experiences",
+        "Slow and outdated mobile applications affecting business growth",
+        "Challenges with app deployment, performance, and app store approvals"
+      ],
+      "process": [
+        {
+          "step": 1,
+          "title": "Discovery & Planning",
+          "description": "Understand business goals, target audience, app features, and platform requirements to define a clear roadmap."
+        },
+        {
+          "step": 2,
+          "title": "UI/UX & Architecture",
+          "description": "Design intuitive mobile experiences, scalable backend architecture, and user flows before development begins."
+        },
+        {
+          "step": 3,
+          "title": "App Development",
+          "description": "Build cross-platform mobile applications with backend integrations, real-time functionality, and responsive performance."
+        },
+        {
+          "step": 4,
+          "title": "Testing & Optimisation",
+          "description": "Test across devices, operating systems, and user scenarios to ensure reliability, speed, and stability."
+        },
+        {
+          "step": 5,
+          "title": "Deployment & Support",
+          "description": "Publish applications to the App Store and Google Play, configure infrastructure, and provide ongoing support."
+        }
+      ],
+      "deliverables": [
+        "Production-ready iOS and Android mobile application",
+        "Responsive and scalable mobile architecture",
+        "Backend APIs and system integrations",
+        "Push notification and authentication setup",
+        "App Store and Google Play deployment",
+        "Technical documentation and source code",
+        "Admin dashboard and management tools",
+        "Post-launch maintenance and support"
+      ],
+      "outcomes": [
+        "A high-performance mobile app ready for real users and business growth",
+        "Improved customer engagement through mobile-first experiences",
+        "Reduced development and maintenance costs with a scalable architecture",
+        "Seamless integration between mobile, web, and backend systems",
+        "Reliable and future-ready applications that support long-term scalability",
+        "A strong mobile presence that enhances your overall digital ecosystem"
+      ]
+    },
+    {
+      "sequence": 4,
+      "id": "ecommerce",
+      "icon": "shopping_cart",
+      "image": "/images/services/ecommerce.png",
+      "title": "E-commerce Development",
+      "description": "I build modern, high-converting e-commerce platforms designed to help businesses sell online efficiently with secure payments, scalable infrastructure, and seamless shopping experiences.",
+      "detailed_description": "I develop custom e-commerce solutions that help businesses increase sales, improve customer experience, and scale their online operations with confidence. From modern storefronts and secure payment systems to inventory management and automation, every e-commerce platform is built for performance, scalability, mobile responsiveness, and long-term business growth. Whether you need a Shopify store, WooCommerce platform, custom online marketplace, or subscription-based commerce system, I create reliable and conversion-focused digital shopping experiences tailored to your business goals.",
+      "services_included": [
+        "Custom e-commerce website and storefront development",
+        "Shopify and WooCommerce development",
+        "Custom product catalogue and inventory systems",
+        "Secure payment gateway integration",
+        "Subscription and recurring payment systems",
+        "Multi-vendor and marketplace functionality",
+        "Customer accounts and order management",
+        "Mobile-responsive shopping experiences",
+        "Shipping, delivery, and logistics integrations",
+        "Email automation and abandoned cart recovery",
+        "SEO and performance optimisation",
+        "Analytics, reporting, and sales tracking systems",
+        "Third-party integrations and API development",
+        "Cloud deployment and scalability optimisation"
+      ],
+      "industries": [
+        "Fashion & Apparel",
+        "Beauty & Wellness",
+        "Electronics & Gadgets",
+        "Food & Grocery",
+        "Furniture & Home Decor",
+        "Digital Products & Online Courses",
+        "Healthcare & Supplements",
+        "B2B Wholesale & Distribution"
+      ],
+      "benefits": [
+        "Increase online sales with conversion-focused storefronts and streamlined checkout experiences",
+        "Deliver fast, secure, and mobile-friendly shopping experiences across all devices",
+        "Manage products, orders, customers, and inventory efficiently from a central system",
+        "Scale your e-commerce business with reliable infrastructure and flexible architecture",
+        "Improve customer retention through automation, personalised experiences, and loyalty systems",
+        "Build a future-ready online store with strong SEO and performance foundations"
+      ],
+      "use_cases": [
+        "Businesses launching new online stores or digital commerce platforms",
+        "Retail brands expanding from offline to online sales channels",
+        "Companies building subscription-based or membership commerce systems",
+        "B2B businesses requiring wholesale portals and customer-specific pricing",
+        "Brands migrating from outdated e-commerce platforms to modern scalable solutions"
+      ],
+      "problems_solved": [
+        "Slow and outdated online stores causing poor customer experience and lost sales",
+        "Complicated checkout flows leading to high cart abandonment rates",
+        "Inventory and order management inefficiencies affecting operations",
+        "Lack of scalability during sales campaigns and high-traffic periods",
+        "Poor mobile shopping experiences reducing conversions",
+        "Difficulty managing multiple tools, integrations, and sales systems"
+      ],
+      "process": [
+        {
+          "step": 1,
+          "title": "Business & Platform Planning",
+          "description": "Understand your products, target audience, business model, and recommend the best e-commerce solution for long-term growth."
+        },
+        {
+          "step": 2,
+          "title": "Store Design & Architecture",
+          "description": "Design modern shopping experiences, product structures, user flows, and scalable backend systems."
+        },
+        {
+          "step": 3,
+          "title": "Development & Integrations",
+          "description": "Build the platform, integrate payment gateways, shipping systems, automation tools, and third-party services."
+        },
+        {
+          "step": 4,
+          "title": "Testing & Optimisation",
+          "description": "Optimise performance, mobile responsiveness, security, checkout flow, and overall user experience."
+        },
+        {
+          "step": 5,
+          "title": "Launch & Growth Support",
+          "description": "Deploy the platform, configure analytics, provide training, and support future scaling and feature enhancements."
+        }
+      ],
+      "deliverables": [
+        "Production-ready e-commerce platform",
+        "Custom storefront and responsive shopping experience",
+        "Secure payment and checkout system",
+        "Product catalogue and inventory management setup",
+        "Shipping and third-party integrations",
+        "SEO and performance optimisation",
+        "Analytics and reporting configuration",
+        "Technical documentation and training",
+        "Post-launch maintenance and support"
+      ],
+      "outcomes": [
+        "A scalable online store built for long-term business growth",
+        "Improved customer experience with fast and intuitive shopping flows",
+        "Higher conversion rates through optimised checkout and mobile responsiveness",
+        "Efficient management of products, orders, and customer operations",
+        "Reliable and secure payment infrastructure customers can trust",
+        "A future-ready e-commerce platform capable of handling growing traffic and sales volume"
+      ]
+    },
+    {
+      "sequence": 5,
+      "id": "ai-development",
+      "icon": "auto_awesome",
+      "image": "/images/services/ai-development.png",
+      "title": "AI-Powered Solutions",
+      "description": "I build AI-powered applications, automations, and intelligent business systems that reduce manual work, improve efficiency, and create smarter digital experiences.",
+      "detailed_description": "I help businesses integrate AI into their products, workflows, and operations to improve efficiency, automate repetitive tasks, and create modern user experiences. From AI-powered chat systems and intelligent search to workflow automation, document processing, and business intelligence tools, every solution is built to solve practical business problems and deliver measurable value. Whether you want to streamline internal operations, improve customer support, enhance your SaaS platform, or build AI-driven features into your product, I create scalable AI solutions tailored to real business needs.",
+      "services_included": [
+        "AI-powered chat and conversational systems",
+        "AI workflow and business process automation",
+        "Intelligent document processing and data extraction",
+        "AI-powered search and recommendation systems",
+        "Custom AI integrations for web and mobile applications",
+        "Knowledge base and AI assistant development",
+        "AI-driven customer support systems",
+        "Content summarisation and classification tools",
+        "Prompt engineering and AI system optimisation",
+        "AI-powered analytics and reporting systems",
+        "Natural language processing integrations",
+        "Internal AI productivity tools and automation",
+        "Scalable AI API integrations",
+        "AI monitoring, optimisation, and cost management"
+      ],
+      "industries": [
+        "SaaS & Technology Platforms",
+        "Healthcare & Medical Systems",
+        "Legal & Compliance",
+        "Finance & Fintech",
+        "E-commerce & Retail",
+        "Education & E-Learning",
+        "Customer Support & Service Platforms",
+        "HR & Recruitment Technology"
+      ],
+      "benefits": [
+        "Reduce repetitive manual work through intelligent automation",
+        "Improve customer experience with AI-powered interactions and support",
+        "Increase operational efficiency and team productivity",
+        "Build modern digital products with intelligent features users expect today",
+        "Automate data processing and business workflows at scale",
+        "Create competitive advantages through AI-driven business systems"
+      ],
+      "use_cases": [
+        "Businesses automating internal workflows and repetitive operations",
+        "SaaS platforms integrating AI-powered assistants and intelligent features",
+        "Companies needing document processing and automated data extraction",
+        "Customer support systems requiring AI-powered response automation",
+        "Platforms wanting semantic search, recommendations, or intelligent analytics"
+      ],
+      "problems_solved": [
+        "Manual processes consuming excessive time and operational resources",
+        "Customer support teams overwhelmed by repetitive queries",
+        "Large amounts of unstructured data difficult to process efficiently",
+        "Traditional search systems failing to understand user intent",
+        "Slow business workflows caused by repetitive human tasks",
+        "Lack of intelligent features reducing product competitiveness in modern markets"
+      ],
+      "process": [
+        {
+          "step": 1,
+          "title": "AI Strategy & Requirement Planning",
+          "description": "Identify business problems, automation opportunities, and the best AI approach for your product or workflow."
+        },
+        {
+          "step": 2,
+          "title": "AI System Architecture",
+          "description": "Design scalable AI workflows, integrations, prompts, and backend infrastructure tailored to business requirements."
+        },
+        {
+          "step": 3,
+          "title": "Development & Integration",
+          "description": "Build AI-powered features, automate workflows, integrate APIs, and connect systems with existing applications."
+        },
+        {
+          "step": 4,
+          "title": "Testing & Optimisation",
+          "description": "Validate AI outputs, optimise reliability, improve performance, and refine workflows for production usage."
+        },
+        {
+          "step": 5,
+          "title": "Deployment & Monitoring",
+          "description": "Deploy scalable AI systems with monitoring, analytics, cost controls, and long-term optimisation strategies."
+        }
+      ],
+      "deliverables": [
+        "Production-ready AI-powered application or feature",
+        "AI workflow automation systems",
+        "Custom AI integrations and API setup",
+        "AI assistant or conversational interface implementation",
+        "Document processing and intelligent automation setup",
+        "Monitoring, analytics, and cost optimisation configuration",
+        "Technical documentation and deployment setup",
+        "Post-launch support and AI optimisation"
+      ],
+      "outcomes": [
+        "Smarter business systems powered by AI-driven automation",
+        "Improved customer engagement through intelligent user experiences",
+        "Reduced operational costs and manual workload",
+        "Faster and more efficient business processes",
+        "Scalable AI infrastructure built for future growth",
+        "A competitive advantage through modern AI-powered digital solutions"
+      ]
+    },
+    {
+      "sequence": 6,
+      "id": "business-automation",
+      "icon": "route",
+      "image": "/images/services/business-automation.png",
+      "title": "Business Automation Solutions",
+      "description": "Custom automation systems that eliminate repetitive work, streamline operations, and connect your business tools so your team can focus on growth instead of manual processes.",
+      "detailed_description": "I design and build business automation systems that reduce operational overhead, eliminate repetitive manual work, and improve the speed and reliability of your internal workflows. Whether you need automated lead handling, approval workflows, reporting pipelines, CRM synchronisation, invoicing systems, or multi-platform process automation, I create solutions tailored to how your business actually operates. Every automation system is built with scalability, visibility, and maintainability in mind so your processes continue working reliably as your business grows.",
+      "services_included": [
+        "Custom workflow automation development",
+        "CRM and sales pipeline automation",
+        "Lead capture and automated follow-up systems",
+        "Invoice, billing, and payment workflow automation",
+        "Email, SMS, and notification automation",
+        "Business process automation across multiple platforms",
+        "Approval workflows and internal task routing",
+        "Automated reporting and dashboard generation",
+        "Inventory and order processing automation",
+        "Data synchronisation between business systems",
+        "Document generation and file processing automation",
+        "Webhook and event-driven automation systems",
+        "Internal admin panel and operations tooling",
+        "Automation monitoring and failure alert systems"
+      ],
+      "industries": [
+        "Agencies & Service Businesses",
+        "E-commerce & Retail",
+        "Healthcare & Clinics",
+        "Real Estate & Property Management",
+        "Finance & Accounting",
+        "Logistics & Operations",
+        "Education & Coaching",
+        "SaaS & Software Companies"
+      ],
+      "benefits": [
+        "Reduce repetitive manual tasks and operational bottlenecks",
+        "Improve business efficiency with faster and more reliable workflows",
+        "Minimise human error in data handling, reporting, and customer operations",
+        "Keep customer, sales, and operational data synchronised automatically",
+        "Free up team time so staff can focus on higher-value work instead of administration",
+        "Create scalable internal systems that grow with your business operations"
+      ],
+      "use_cases": [
+        "A sales team needing automatic lead assignment and follow-up workflows",
+        "An e-commerce business automating inventory updates, invoices, and shipping notifications",
+        "A healthcare or service business automating appointment reminders and internal approvals",
+        "A company manually transferring data between multiple disconnected systems",
+        "A growing business needing operational workflows that scale without hiring additional admin staff"
+      ],
+      "problems_solved": [
+        "Teams wasting hours on repetitive administrative work every week",
+        "Manual data entry causing inconsistencies and operational errors",
+        "Disconnected systems requiring duplicate work across multiple platforms",
+        "Slow approval and operational workflows delaying customer response times",
+        "Lack of visibility into automation failures and process bottlenecks",
+        "Operational scaling problems where growth increases workload faster than the team can handle"
+      ],
+      "process": [
+        {
+          "step": 1,
+          "title": "Workflow analysis",
+          "description": "Review your current business operations, identify repetitive tasks, bottlenecks, and opportunities for automation."
+        },
+        {
+          "step": 2,
+          "title": "Automation architecture",
+          "description": "Design the automation workflows, integrations, triggers, and business rules required for reliable execution."
+        },
+        {
+          "step": 3,
+          "title": "System development",
+          "description": "Build automation pipelines, integrations, admin tools, and notification systems tailored to your workflow."
+        },
+        {
+          "step": 4,
+          "title": "Testing & optimisation",
+          "description": "Validate workflow reliability, edge cases, failure handling, and optimise for operational efficiency."
+        },
+        {
+          "step": 5,
+          "title": "Deployment & training",
+          "description": "Deploy the automation systems, provide documentation, team training, and ongoing support if required."
+        }
+      ],
+      "deliverables": [
+        "Custom automation workflows and systems",
+        "Third-party platform integrations",
+        "Internal admin and operations tools",
+        "Automated reporting and notification systems",
+        "Workflow monitoring and logging setup",
+        "Documentation and operational training",
+        "Automation maintenance and support guidance"
+      ],
+      "outcomes": [
+        "Significant reduction in repetitive operational work",
+        "Faster internal workflows and customer response times",
+        "Improved operational accuracy with reduced manual errors",
+        "Better visibility into business operations and workflow performance",
+        "Scalable automation systems capable of supporting business growth",
+        "A more efficient business operation with lower administrative overhead"
+      ]
+    },
+    {
+      "sequence": 7,
+      "id": "cms-development",
+      "icon": "dashboard_customize",
+      "image": "/images/services/cms-development.png",
+      "title": "Custom CMS Solutions",
+      "description": "Custom CMS and admin systems designed around your unique workflows, not limited by off-the-shelf templates. We build scalable platforms that adapt to your business operations, ensuring your tech grows as fast as you do.",
+      "detailed_description": "I build custom CMS platforms tailored specifically to how your business manages content, data, workflows, and internal operations. Instead of forcing your team to adapt to restrictive off-the-shelf CMS tools, I create systems designed around your exact requirements from editorial workflows and role management to structured data architecture, APIs, and automation. Whether you need a headless CMS for modern frontend applications, a powerful internal admin panel, or a complete content and operations platform, every solution is engineered for performance, scalability, maintainability, and ease of use.",
+      "services_included": [
+        "Custom CMS architecture and development",
+        "Headless CMS with REST or GraphQL APIs",
+        "Custom admin panel and dashboard development",
+        "Role-based access control and workflow systems",
+        "Dynamic content modelling and structured data architecture",
+        "Content publishing workflows with approval systems",
+        "Media library and digital asset management",
+        "Multi-language and multi-region content management",
+        "Custom form builders and data management tools",
+        "Analytics dashboards and reporting systems",
+        "Workflow automation and business process integration",
+        "Third-party API and platform integrations",
+        "Migration from legacy CMS or spreadsheet-based systems",
+        "Scalable cloud deployment and infrastructure setup"
+      ],
+      "industries": [
+        "Media & Publishing",
+        "Government & Public Sector",
+        "Healthcare & Medical Organisations",
+        "Education & Learning Platforms",
+        "Enterprise & Corporate Operations",
+        "E-commerce & Marketplace Platforms",
+        "Real Estate & Property Management",
+        "Membership & Community Platforms"
+      ],
+      "benefits": [
+        "CMS workflows designed specifically for your business operations instead of adapting to generic platforms",
+        "Structured content architecture that scales cleanly as your platform grows",
+        "Centralised management for content, users, operations, and reporting in one system",
+        "Headless architecture allows content delivery across web, mobile, and external platforms",
+        "Faster editorial and operational workflows through automation and role-based permissions",
+        "Reduced dependency on bloated plugins and third-party limitations"
+      ],
+      "use_cases": [
+        "A media platform managing large-scale structured content with editorial approvals",
+        "A company needing an internal operations dashboard and content management platform",
+        "A SaaS platform requiring a fully custom admin and customer management system",
+        "A business replacing spreadsheets and manual workflows with a centralised CMS solution",
+        "An organisation needing multi-role workflows with permissions, analytics, and automation"
+      ],
+      "problems_solved": [
+        "Generic CMS platforms that cannot support custom business workflows efficiently",
+        "Editorial and operational bottlenecks caused by disconnected systems",
+        "Poor scalability when managing large amounts of structured content and users",
+        "Over-reliance on plugins causing security, performance, and maintenance issues",
+        "Teams wasting time on repetitive manual processes that should be automated",
+        "Lack of flexibility when integrating with external tools, APIs, or frontend applications"
+      ],
+      "process": [
+        {
+          "step": 1,
+          "title": "Business workflow discovery",
+          "description": "Analyse your operational workflows, content structure, permissions, and business requirements to define the ideal CMS architecture."
+        },
+        {
+          "step": 2,
+          "title": "System architecture & data modelling",
+          "description": "Design scalable database schemas, APIs, user roles, workflow states, and content relationships before development begins."
+        },
+        {
+          "step": 3,
+          "title": "CMS & admin development",
+          "description": "Build the CMS interface, admin dashboards, workflows, APIs, automation systems, and integrations tailored to your operations."
+        },
+        {
+          "step": 4,
+          "title": "Testing & optimisation",
+          "description": "Perform performance testing, security hardening, workflow validation, and scalability optimisation across the platform."
+        },
+        {
+          "step": 5,
+          "title": "Deployment & team onboarding",
+          "description": "Deploy the system to production, migrate existing data if needed, train your team, and provide ongoing support."
+        }
+      ],
+      "deliverables": [
+        "Production-ready custom CMS platform",
+        "Custom admin dashboards and management tools",
+        "Headless CMS APIs with documentation",
+        "Role and permission management system",
+        "Workflow automation and approval systems",
+        "Structured database and scalable architecture",
+        "Cloud deployment and infrastructure setup",
+        "Technical documentation and team training",
+        "Post-launch support and optimisation"
+      ],
+      "outcomes": [
+        "A CMS platform fully aligned with your business workflows and operations",
+        "Faster and more efficient content and operational management",
+        "Scalable infrastructure capable of supporting future platform growth",
+        "Reduced operational overhead through automation and streamlined workflows",
+        "Improved security, maintainability, and long-term system reliability",
+        "A future-ready platform that integrates cleanly with web, mobile, and third-party systems"
+      ]
+    },
+    {
+      "sequence": 8,
+      "id": "frontend-engineering",
+      "icon": "view_quilt",
+      "image": "/images/services/frontend-engineering.png",
+      "title": "Modern UI/UX Development",
+      "description": "I build modern, responsive, and high-converting user interfaces that improve customer experience, increase engagement, and help digital products scale confidently.",
+      "detailed_description": "I design and develop modern frontend experiences that are fast, intuitive, and built for real business growth. From SaaS dashboards and enterprise platforms to customer-facing applications and internal business tools, every interface is engineered for performance, usability, accessibility, and long-term scalability. I focus on creating clean and conversion-focused user experiences that not only look modern but also help businesses improve engagement, reduce friction, and deliver better digital experiences across every device.",
+      "services_included": [
+        "Modern frontend application development",
+        "Responsive and mobile-first UI implementation",
+        "Dashboard and admin panel development",
+        "Design-to-code implementation from Figma",
+        "Interactive user interfaces and animations",
+        "Reusable component systems and design libraries",
+        "Frontend API integration and dynamic data handling",
+        "Real-time UI implementation and live updates",
+        "Accessibility-focused UI development",
+        "Frontend performance optimisation",
+        "Cross-browser and cross-device compatibility",
+        "Conversion-focused landing page development",
+        "Modern SaaS and business platform interfaces",
+        "UI scalability and maintainability optimisation"
+      ],
+      "industries": [
+        "SaaS & Technology Platforms",
+        "Finance & Fintech",
+        "Healthcare & HealthTech",
+        "E-commerce & Retail",
+        "Education & E-Learning",
+        "Media & Content Platforms",
+        "Analytics & Business Intelligence",
+        "Enterprise & Internal Business Systems"
+      ],
+      "benefits": [
+        "Deliver seamless user experiences across desktop, tablet, and mobile devices",
+        "Improve customer engagement with modern and intuitive interfaces",
+        "Increase conversions through faster, cleaner, and user-focused UI design",
+        "Build scalable frontend systems that support future product growth",
+        "Maintain consistent branding and design across the entire platform",
+        "Reduce maintenance complexity with reusable and structured UI architecture"
+      ],
+      "use_cases": [
+        "Startups building modern SaaS dashboards and customer platforms",
+        "Businesses redesigning outdated web applications and internal systems",
+        "Companies needing responsive interfaces connected to APIs and backend systems",
+        "Teams requiring production-ready frontend implementation from Figma designs",
+        "Businesses wanting higher engagement and better usability across digital products"
+      ],
+      "problems_solved": [
+        "Outdated interfaces reducing customer trust and engagement",
+        "Poor mobile responsiveness causing usability and conversion issues",
+        "Slow frontend performance affecting user retention and experience",
+        "Inconsistent design systems making products difficult to maintain",
+        "Complex user flows creating friction and reducing conversions",
+        "Frontend architectures that become difficult to scale as products grow"
+      ],
+      "process": [
+        {
+          "step": 1,
+          "title": "UI/UX Planning",
+          "description": "Understand business goals, user journeys, product requirements, and define the ideal frontend experience."
+        },
+        {
+          "step": 2,
+          "title": "Frontend Architecture Setup",
+          "description": "Configure scalable frontend structure, reusable component systems, and responsive design foundations."
+        },
+        {
+          "step": 3,
+          "title": "Interface Development",
+          "description": "Build responsive interfaces, dashboards, landing pages, animations, and interactive frontend features."
+        },
+        {
+          "step": 4,
+          "title": "API Integration & Optimisation",
+          "description": "Integrate backend systems, optimise frontend performance, and ensure accessibility across devices."
+        },
+        {
+          "step": 5,
+          "title": "Testing & Deployment",
+          "description": "Perform responsive testing, browser validation, UI refinement, and deploy production-ready frontend systems."
+        }
+      ],
+      "deliverables": [
+        "Production-ready frontend application or interface",
+        "Responsive and mobile-optimised UI implementation",
+        "Reusable component library and design system",
+        "Frontend API integration setup",
+        "Performance and accessibility optimisation",
+        "Cross-browser tested implementation",
+        "Technical documentation and deployment setup",
+        "Post-launch support and maintenance"
+      ],
+      "outcomes": [
+        "Modern and engaging digital experiences that improve customer trust",
+        "Higher user engagement and conversion through optimised interfaces",
+        "Scalable frontend systems built for long-term product growth",
+        "Consistent and maintainable UI architecture across the platform",
+        "Faster and more responsive applications across all devices",
+        "A future-ready frontend foundation that supports business expansion"
+      ]
+    },
+    {
+      "sequence": 9,
+      "id": "wordpress-woocommerce",
+      "icon": "web",
+      "image": "/images/services/wordpress-woocommerce.png",
+      "title": "WordPress Development",
+      "description": "I build modern, high-performance WordPress websites tailored for business growth, content management, scalability, and seamless user experiences.",
+      "detailed_description": "I develop custom WordPress websites designed to help businesses establish a strong digital presence with flexibility, performance, and ease of management. From business websites and service platforms to advanced WordPress systems with custom functionality, every solution is built with clean architecture, responsive design, SEO optimisation, and long-term maintainability in mind. Whether you need a professional company website, a scalable content platform, or custom WordPress functionality tailored to your workflow, I create reliable and future-ready WordPress solutions built for growth.",
+      "services_included": [
+        "Custom WordPress website development",
+        "Responsive and mobile-friendly website implementation",
+        "Custom WordPress theme development",
+        "WordPress plugin customisation and development",
+        "Advanced content management workflows",
+        "Booking, appointment, and reservation system integration",
+        "Third-party integrations and API connectivity",
+        "SEO-friendly WordPress setup and optimisation",
+        "Performance optimisation and Core Web Vitals improvements",
+        "Security hardening and malware protection",
+        "Multisite and multi-language WordPress setup",
+        "Content migration and WordPress modernisation",
+        "Cloud deployment and hosting configuration",
+        "Post-launch maintenance and support"
+      ],
+      "industries": [
+        "Agencies & Creative Businesses",
+        "Healthcare & Clinics",
+        "Education & Coaching",
+        "Real Estate & Property Businesses",
+        "Restaurants & Hospitality",
+        "Professional Services",
+        "Corporate & Business Websites",
+        "Government & Non-Profit Organisations"
+      ],
+      "benefits": [
+        "Easily manage website content and pages without technical dependency",
+        "Build fast, scalable, and secure WordPress websites tailored to your business",
+        "Improve customer experience with responsive and optimised performance",
+        "Launch SEO-friendly websites designed for long-term visibility and growth",
+        "Reduce maintenance complexity with clean and maintainable architecture",
+        "Create flexible WordPress systems that support future business expansion"
+      ],
+      "use_cases": [
+        "Businesses needing professional WordPress websites with custom functionality",
+        "Companies modernising outdated websites to improve performance and scalability",
+        "Organisations requiring advanced content management and editorial workflows",
+        "Businesses needing booking, appointment, or service management systems",
+        "Agencies requiring scalable and maintainable WordPress solutions for clients"
+      ],
+      "problems_solved": [
+        "Slow and bloated WordPress websites affecting performance and user experience",
+        "Difficulty managing website content and workflows efficiently",
+        "Security vulnerabilities caused by outdated plugins, themes, and configurations",
+        "Poor mobile responsiveness reducing engagement and conversions",
+        "Lack of scalability as traffic, content, and business requirements grow",
+        "Overdependence on heavy third-party plugins causing instability and maintenance issues"
+      ],
+      "process": [
+        {
+          "step": 1,
+          "title": "Discovery & Website Planning",
+          "description": "Understand business goals, content structure, feature requirements, and define the ideal WordPress architecture."
+        },
+        {
+          "step": 2,
+          "title": "UI/UX & WordPress Architecture",
+          "description": "Design responsive interfaces, content workflows, and scalable WordPress structures optimised for usability and performance."
+        },
+        {
+          "step": 3,
+          "title": "Development & Integrations",
+          "description": "Build custom themes, implement functionality, configure plugins, and integrate third-party systems and APIs."
+        },
+        {
+          "step": 4,
+          "title": "Testing & Optimisation",
+          "description": "Perform security testing, SEO improvements, performance optimisation, and responsive testing across all devices."
+        },
+        {
+          "step": 5,
+          "title": "Launch & Support",
+          "description": "Deploy the website, configure hosting and security, provide training, and offer ongoing maintenance and support."
+        }
+      ],
+      "deliverables": [
+        "Production-ready WordPress website",
+        "Custom WordPress theme and functionality",
+        "Responsive and SEO-friendly frontend",
+        "Performance and security optimisation",
+        "Plugin and third-party integration setup",
+        "Cloud hosting and deployment configuration",
+        "CMS training and technical documentation",
+        "Post-launch maintenance and support"
+      ],
+      "outcomes": [
+        "A scalable and easy-to-manage WordPress website tailored to your business",
+        "Improved website performance, responsiveness, and user experience",
+        "Secure and maintainable WordPress architecture for long-term growth",
+        "Better visibility through SEO-friendly implementation and optimisation",
+        "Reduced dependency on bloated third-party solutions and unstable plugins",
+        "A future-ready WordPress platform designed to support business expansion"
+      ]
+    },
+    {
+      "sequence": 10,
+      "id": "shopify",
+      "icon": "storefront",
+      "image": "/images/services/shopify.png",
+      "title": "Shopify Development",
+      "description": "I build custom Shopify stores and scalable e-commerce experiences optimised for conversions, performance, mobile shopping, and long-term business growth.",
+      "detailed_description": "I develop modern Shopify stores tailored to your brand, products, and customer experience goals. From custom storefront design and Shopify theme development to advanced integrations and conversion optimisation, every Shopify solution is built for scalability, speed, and usability. Whether you are launching a new online store, migrating from another platform, or scaling an existing Shopify business, I create high-performing e-commerce experiences that help businesses increase sales and manage operations efficiently.",
+      "services_included": [
+        "Custom Shopify store development",
+        "Shopify theme design and customisation",
+        "Responsive and mobile-first storefront implementation",
+        "Shopify app integration and configuration",
+        "Custom Shopify functionality and app development",
+        "Product catalogue and collection management",
+        "Payment gateway and checkout setup",
+        "Subscription and recurring billing systems",
+        "Multi-language and multi-currency store setup",
+        "Store migration to Shopify",
+        "Performance optimisation and speed improvements",
+        "SEO-friendly Shopify architecture",
+        "Analytics, tracking, and conversion setup",
+        "Post-launch support and store maintenance"
+      ],
+      "industries": [
+        "Fashion & Apparel",
+        "Beauty & Skincare",
+        "Health & Wellness",
+        "Home & Lifestyle",
+        "Electronics & Gadgets",
+        "Food & Beverage",
+        "Jewellery & Accessories",
+        "Sports & Outdoor Brands"
+      ],
+      "benefits": [
+        "Launch a professional and scalable Shopify store tailored to your brand",
+        "Improve customer experience with fast and mobile-optimised storefronts",
+        "Increase conversions through optimised product pages and checkout flows",
+        "Simplify store management with easy-to-use Shopify workflows",
+        "Scale your online business with reliable infrastructure and integrations",
+        "Reduce technical maintenance overhead with Shopify’s managed ecosystem"
+      ],
+      "use_cases": [
+        "Businesses launching new Shopify-based e-commerce stores",
+        "Brands migrating from WooCommerce or other platforms to Shopify",
+        "Companies scaling existing Shopify stores with custom functionality",
+        "Businesses needing subscription-based or recurring payment systems",
+        "Merchants looking to improve mobile shopping experience and conversions"
+      ],
+      "problems_solved": [
+        "Generic Shopify themes that do not reflect the brand identity",
+        "Poor mobile shopping experience causing low conversion rates",
+        "Slow-loading storefronts affecting user engagement and sales",
+        "Difficulty managing products, collections, and store workflows efficiently",
+        "Challenges integrating payment systems, shipping providers, and third-party apps",
+        "Scaling issues as traffic, products, and customer volume increase"
+      ],
+      "process": [
+        {
+          "step": 1,
+          "title": "Store Strategy & Planning",
+          "description": "Understand business goals, product catalogue, target audience, and define the ideal Shopify architecture and user experience."
+        },
+        {
+          "step": 2,
+          "title": "Design & Theme Development",
+          "description": "Create responsive storefronts and custom Shopify themes optimised for branding, usability, and conversions."
+        },
+        {
+          "step": 3,
+          "title": "Development & Integrations",
+          "description": "Configure products, collections, payments, apps, shipping systems, and custom Shopify functionality."
+        },
+        {
+          "step": 4,
+          "title": "Testing & Optimisation",
+          "description": "Optimise performance, mobile responsiveness, SEO, checkout flow, and overall shopping experience."
+        },
+        {
+          "step": 5,
+          "title": "Launch & Growth Support",
+          "description": "Deploy the store, configure analytics and tracking, provide training, and support future growth and optimisation."
+        }
+      ],
+      "deliverables": [
+        "Production-ready Shopify store",
+        "Custom Shopify theme and storefront",
+        "Payment gateway and checkout setup",
+        "Product catalogue and collection configuration",
+        "App integrations and store automation setup",
+        "SEO and performance optimisation",
+        "Analytics and conversion tracking setup",
+        "Technical documentation and merchant training",
+        "Post-launch maintenance and support"
+      ],
+      "outcomes": [
+        "A scalable Shopify store designed for long-term business growth",
+        "Improved customer experience with fast and responsive shopping flows",
+        "Higher conversion rates through optimised storefront and checkout experiences",
+        "Simplified store operations and product management workflows",
+        "Reliable and secure e-commerce infrastructure ready for traffic growth",
+        "A modern Shopify platform capable of supporting future business expansion"
+      ]
+    },
+    {
+      "sequence": 11,
+      "id": "seo-performance",
+      "icon": "manage_search",
+      "image": "/images/services/seo-performance.png",
+      "title": "Performance & SEO Optimisation",
+      "description": "I optimise websites and applications for speed, search visibility, scalability, and user experience helping businesses improve rankings, engagement, and conversions.",
+      "detailed_description": "I help businesses improve website speed, technical SEO, and overall application performance to create faster, more scalable, and search-friendly digital experiences. From Core Web Vitals optimisation and database tuning to structured SEO implementation and caching strategies, every improvement is focused on delivering better user experience, stronger search rankings, and higher business performance. Whether you are running a content platform, SaaS product, e-commerce store, or business website, I ensure your platform is built to perform efficiently under real-world traffic and usage.",
+      "services_included": [
+        "Core Web Vitals optimisation and performance tuning",
+        "Technical SEO audits and implementation",
+        "Page speed optimisation and asset optimisation",
+        "Database query optimisation and indexing",
+        "Caching strategy implementation",
+        "Structured data and schema markup setup",
+        "Meta tags, sitemap, and search indexing optimisation",
+        "Image optimisation and lazy loading",
+        "Mobile performance and responsiveness improvements",
+        "SEO-friendly architecture and URL structure",
+        "Performance monitoring and analytics setup",
+        "Server and infrastructure optimisation",
+        "Content delivery network (CDN) configuration",
+        "Ongoing performance benchmarking and reporting"
+      ],
+      "industries": [
+        "E-commerce & Retail",
+        "Real Estate & Property Platforms",
+        "Healthcare & Clinics",
+        "Education & E-Learning",
+        "Media & Content Platforms",
+        "Professional Services",
+        "Travel & Hospitality",
+        "SaaS & Technology Products"
+      ],
+      "benefits": [
+        "Improve website speed and user experience across all devices",
+        "Increase search engine visibility with strong technical SEO foundations",
+        "Reduce bounce rates and improve customer engagement",
+        "Handle higher traffic volumes with scalable performance optimisation",
+        "Improve conversion rates with faster and more responsive applications",
+        "Lower server load and infrastructure costs through efficient optimisation"
+      ],
+      "use_cases": [
+        "Businesses struggling with slow website performance and low search visibility",
+        "E-commerce stores needing faster checkout and product page loading",
+        "Content platforms requiring technical SEO improvements for better rankings",
+        "Web applications experiencing scalability and database performance issues",
+        "Companies preparing a website or platform for high traffic growth"
+      ],
+      "problems_solved": [
+        "Slow-loading websites causing poor user experience and lost conversions",
+        "Low search rankings due to technical SEO issues and poor site structure",
+        "Performance bottlenecks affecting scalability and application stability",
+        "Large databases and inefficient queries slowing down applications",
+        "Poor mobile performance impacting engagement and SEO rankings",
+        "High server resource usage caused by inefficient optimisation strategies"
+      ],
+      "process": [
+        {
+          "step": 1,
+          "title": "Audit & Analysis",
+          "description": "Perform a complete technical SEO and performance audit to identify bottlenecks, scalability issues, and optimisation opportunities."
+        },
+        {
+          "step": 2,
+          "title": "Strategy & Prioritisation",
+          "description": "Prioritise fixes based on business impact, user experience improvements, and performance gains."
+        },
+        {
+          "step": 3,
+          "title": "Technical Optimisation",
+          "description": "Implement caching, query optimisation, asset compression, infrastructure improvements, and Core Web Vitals fixes."
+        },
+        {
+          "step": 4,
+          "title": "SEO Implementation",
+          "description": "Configure technical SEO foundations including structured data, indexing, metadata, sitemap, and mobile optimisation."
+        },
+        {
+          "step": 5,
+          "title": "Monitoring & Reporting",
+          "description": "Track performance improvements, monitor metrics, and provide ongoing optimisation recommendations."
+        }
+      ],
+      "deliverables": [
+        "Technical SEO and performance audit report",
+        "Core Web Vitals optimisation implementation",
+        "Caching and database optimisation setup",
+        "Structured data and metadata implementation",
+        "SEO-friendly architecture and indexing setup",
+        "Performance monitoring and analytics configuration",
+        "Before-and-after benchmarking reports",
+        "Technical documentation and optimisation recommendations"
+      ],
+      "outcomes": [
+        "Faster websites and applications with improved user experience",
+        "Higher search visibility and stronger technical SEO performance",
+        "Improved conversion rates through speed and usability optimisation",
+        "Scalable systems capable of handling higher traffic and data loads",
+        "Reduced server resource usage and infrastructure costs",
+        "A strong technical foundation for long-term digital growth and SEO success"
+      ]
+    },
+    {
+      "sequence": 12,
+      "id": "websocket-realtime",
+      "icon": "electric_bolt",
+      "image": "/images/services/websocket-realtime.png",
+      "title": "Real-Time Applications & Systems",
+      "description": "I build real-time applications and live systems with instant updates, notifications, tracking, and interactive experiences that keep users connected and engaged.",
+      "detailed_description": "I develop real-time applications and event-driven systems that deliver live user experiences without delays, refreshes, or outdated data. From SaaS dashboards and collaborative tools to live tracking systems, chat applications, and real-time analytics platforms, every solution is built for speed, scalability, and reliability. Using modern WebSocket architecture and real-time communication technologies, I help businesses create faster, more interactive digital experiences that improve engagement, operational visibility, and user satisfaction across web and mobile platforms.",
+      "services_included": [
+        "Real-time application development",
+        "Live notifications and alert systems",
+        "WebSocket and event-driven architecture implementation",
+        "Real-time dashboards and analytics platforms",
+        "Chat and messaging system development",
+        "Live order, delivery, and activity tracking",
+        "Collaborative and synchronised user experiences",
+        "Presence systems and online user tracking",
+        "Real-time API and live data streaming",
+        "Background event processing and queue systems",
+        "Push notification integrations",
+        "Concurrent connection and scalability optimisation",
+        "Frontend and mobile real-time integrations",
+        "Performance monitoring for live systems"
+      ],
+      "industries": [
+        "SaaS & Collaboration Platforms",
+        "Logistics & Fleet Management",
+        "Finance & Live Data Platforms",
+        "Healthcare & Monitoring Systems",
+        "Customer Support & Communication Tools",
+        "E-commerce & Order Tracking",
+        "Education & Live Learning Platforms",
+        "Analytics & Business Intelligence"
+      ],
+      "benefits": [
+        "Deliver instant updates and live user experiences without page refreshes",
+        "Improve customer engagement through real-time interactions and notifications",
+        "Reduce infrastructure load with efficient event-driven communication systems",
+        "Enable seamless collaboration and synchronisation between users",
+        "Provide accurate live tracking and operational visibility",
+        "Build scalable real-time systems capable of handling growing user activity"
+      ],
+      "use_cases": [
+        "Businesses building live dashboards and monitoring platforms",
+        "Applications requiring chat, messaging, or collaborative features",
+        "Logistics platforms needing real-time delivery and fleet tracking",
+        "Customer support systems with live communication and notifications",
+        "Platforms requiring live analytics, activity feeds, or synchronised data"
+      ],
+      "problems_solved": [
+        "Users seeing outdated information due to delayed refresh cycles",
+        "Poor engagement caused by static and non-interactive applications",
+        "Inefficient polling systems increasing server load and infrastructure costs",
+        "Real-time systems failing under high concurrent user activity",
+        "Delayed notifications impacting operations and customer experience",
+        "Difficulty synchronising live data across multiple users and devices"
+      ],
+      "process": [
+        {
+          "step": 1,
+          "title": "Real-Time System Planning",
+          "description": "Define business requirements, event flows, live interactions, and scalable real-time architecture."
+        },
+        {
+          "step": 2,
+          "title": "Backend Event Architecture",
+          "description": "Build WebSocket infrastructure, event broadcasting systems, authentication layers, and scalable backend services."
+        },
+        {
+          "step": 3,
+          "title": "Frontend & Mobile Integration",
+          "description": "Implement live UI updates, notifications, synchronised interactions, and seamless user experiences across platforms."
+        },
+        {
+          "step": 4,
+          "title": "Performance & Load Optimisation",
+          "description": "Test concurrent connections, optimise event handling, and ensure scalability under real-world usage conditions."
+        },
+        {
+          "step": 5,
+          "title": "Deployment & Monitoring",
+          "description": "Deploy production-ready real-time systems with monitoring, logging, and long-term reliability configurations."
+        }
+      ],
+      "deliverables": [
+        "Production-ready real-time infrastructure",
+        "WebSocket and event-driven system setup",
+        "Live notifications and messaging integration",
+        "Real-time dashboards and tracking systems",
+        "Frontend and mobile live data implementation",
+        "Scalable concurrent connection handling",
+        "Performance and load testing reports",
+        "Technical documentation and deployment setup",
+        "Post-launch monitoring and support"
+      ],
+      "outcomes": [
+        "Real-time applications delivering seamless and engaging live experiences",
+        "Higher customer engagement through instant updates and interactions",
+        "Reliable infrastructure capable of handling concurrent live users",
+        "Improved operational visibility with live tracking and analytics",
+        "Scalable event-driven systems designed for long-term business growth",
+        "A future-ready real-time foundation supporting advanced digital experiences"
+      ]
+    },
+    {
+      "sequence": 13,
+      "id": "cloud-devops",
+      "icon": "cloud",
+      "image": "/images/services/cloud-devops.png",
+      "title": "Cloud & DevOps",
+      "description": "I build secure, scalable, and high-performance cloud infrastructure with automated deployments, monitoring, and reliable production environments designed for modern applications.",
+      "detailed_description": "I help businesses deploy, manage, and scale applications on modern cloud infrastructure with reliability, security, and performance in mind. From server configuration and automated deployments to monitoring and scalability optimisation, I create production-ready cloud environments that support business growth and reduce operational risks. Whether you are launching a SaaS platform, scaling an e-commerce store, or modernising legacy infrastructure, I ensure your systems are stable, secure, and built for long-term performance.",
+      "services_included": [
+        "Cloud infrastructure setup and configuration",
+        "AWS server deployment and optimisation",
+        "Application hosting and environment management",
+        "CI/CD pipeline setup and deployment automation",
+        "Secure SSL configuration and domain setup",
+        "Database deployment and cloud configuration",
+        "CDN and global asset delivery optimisation",
+        "Server monitoring and uptime management",
+        "Automated backups and disaster recovery setup",
+        "Scalable infrastructure architecture",
+        "Containerisation and deployment workflows",
+        "Performance optimisation and server tuning",
+        "Security hardening and access management",
+        "Cloud migration and infrastructure modernisation"
+      ],
+      "industries": [
+        "SaaS & Technology Platforms",
+        "E-commerce & Retail",
+        "Healthcare & Secure Applications",
+        "Finance & Fintech",
+        "Media & Content Platforms",
+        "Education & E-Learning",
+        "Enterprise & Internal Systems",
+        "Agencies & Multi-Client Platforms"
+      ],
+      "benefits": [
+        "Deploy applications on secure and scalable cloud infrastructure",
+        "Reduce downtime and deployment risks with automated DevOps workflows",
+        "Improve application speed and global performance with CDN optimisation",
+        "Scale infrastructure efficiently as your business and traffic grow",
+        "Protect business-critical systems with monitoring, backups, and security best practices",
+        "Simplify deployments and maintenance with streamlined cloud operations"
+      ],
+      "use_cases": [
+        "Businesses launching scalable SaaS or web platforms",
+        "Companies migrating from shared hosting to cloud infrastructure",
+        "E-commerce stores handling high traffic and seasonal sales spikes",
+        "Startups needing automated deployment and production workflows",
+        "Businesses requiring secure cloud environments for customer and operational data"
+      ],
+      "problems_solved": [
+        "Applications crashing or slowing down during high traffic periods",
+        "Manual deployment processes causing downtime and operational risks",
+        "Poorly configured servers affecting security and application performance",
+        "Lack of monitoring and backups leading to production issues",
+        "Difficulty scaling infrastructure as the business grows",
+        "Slow global performance caused by inefficient hosting and asset delivery"
+      ],
+      "process": [
+        {
+          "step": 1,
+          "title": "Infrastructure Planning",
+          "description": "Understand application requirements, traffic expectations, security needs, and define the ideal cloud architecture."
+        },
+        {
+          "step": 2,
+          "title": "Environment Setup",
+          "description": "Configure servers, databases, networking, storage, SSL, and security systems for production readiness."
+        },
+        {
+          "step": 3,
+          "title": "Deployment & Automation",
+          "description": "Deploy applications, configure CI/CD pipelines, automate releases, and optimise deployment workflows."
+        },
+        {
+          "step": 4,
+          "title": "Monitoring & Optimisation",
+          "description": "Implement monitoring, backups, logging, scaling strategies, and performance optimisation systems."
+        },
+        {
+          "step": 5,
+          "title": "Support & Scaling",
+          "description": "Provide ongoing infrastructure support, scaling improvements, and cloud optimisation as business demands grow."
+        }
+      ],
+      "deliverables": [
+        "Production-ready cloud infrastructure",
+        "Secure application hosting environment",
+        "CI/CD deployment automation setup",
+        "SSL, domain, and security configuration",
+        "Monitoring, logging, and backup systems",
+        "Cloud database and storage configuration",
+        "Infrastructure documentation and handover",
+        "Performance optimisation and scalability setup",
+        "Post-deployment support and maintenance"
+      ],
+      "outcomes": [
+        "Reliable cloud infrastructure capable of handling business growth and traffic spikes",
+        "Faster and safer deployments with automated DevOps workflows",
+        "Improved application performance and global user experience",
+        "Reduced operational risks through monitoring, backups, and security systems",
+        "Scalable environments that support future product and feature expansion",
+        "A stable and production-ready foundation for long-term digital growth"
+      ]
+    },
+    {
+      "sequence": 14,
+      "id": "database-design",
+      "icon": "storage",
+      "image": "/images/services/database-design.png",
+      "title": "Database Design & Optimisation",
+      "description": "Scalable database architecture, query optimisation, and performance tuning designed to keep your applications fast, reliable, and ready for long-term growth.",
+      "detailed_description": "A well-structured database is the foundation of every scalable application. I design and optimise databases that handle growing traffic, large datasets, and complex business logic without slowing down your platform. From designing efficient relational schemas and indexing strategies to optimising slow queries and implementing caching systems, I ensure your application remains performant, maintainable, and cost-efficient as it scales. Whether you are building a new product or improving an existing system, I create database architectures engineered for reliability, speed, and long-term scalability.",
+      "services_included": [
+        "Database architecture and schema design",
+        "Relational database modelling and normalisation",
+        "Query optimisation and execution analysis",
+        "Indexing strategy and performance tuning",
+        "Database scaling and performance optimisation",
+        "Caching layer implementation and optimisation",
+        "Database migration planning and execution",
+        "Large dataset handling and optimisation",
+        "Advanced search and filtering systems",
+        "API and ORM database performance optimisation",
+        "Data integrity and relationship management",
+        "Backup, replication, and disaster recovery setup",
+        "Analytics and reporting database optimisation",
+        "Database monitoring and performance auditing"
+      ],
+      "industries": [
+        "SaaS & Software Platforms",
+        "Fintech & Banking",
+        "Healthcare & Medical Systems",
+        "E-commerce & Marketplace Platforms",
+        "Logistics & Fleet Management",
+        "Analytics & Reporting Platforms",
+        "Government & Enterprise Applications",
+        "High-Traffic Consumer Applications"
+      ],
+      "benefits": [
+        "Faster application performance through optimised queries and efficient data architecture",
+        "Scalable database systems capable of handling growing users and data volume",
+        "Reduced server and infrastructure costs through performance optimisation",
+        "Improved application reliability with strong data integrity and backup strategies",
+        "Better user experience through lower response times and faster dashboards",
+        "Long-term maintainability with clean and well-structured database architecture"
+      ],
+      "use_cases": [
+        "A SaaS platform experiencing slow queries as customer data grows",
+        "An e-commerce platform needing scalable inventory and order management systems",
+        "A reporting dashboard struggling with heavy aggregation and analytics queries",
+        "A startup building a scalable database architecture before product launch",
+        "A legacy application requiring database optimisation without rewriting the entire platform"
+      ],
+      "problems_solved": [
+        "Slow application performance caused by inefficient database queries",
+        "Scaling issues when traffic and data volume increase",
+        "High infrastructure costs due to unoptimised database operations",
+        "Poor data structure causing duplicate, inconsistent, or unreliable data",
+        "Long-loading dashboards and reports affecting business operations",
+        "Downtime risks during database updates and migrations"
+      ],
+      "process": [
+        {
+          "step": 1,
+          "title": "Database audit & analysis",
+          "description": "Review the current database structure, identify bottlenecks, analyse slow queries, and evaluate scalability requirements."
+        },
+        {
+          "step": 2,
+          "title": "Architecture & optimisation planning",
+          "description": "Design improved schemas, indexing strategies, caching layers, and database optimisation plans tailored to your application."
+        },
+        {
+          "step": 3,
+          "title": "Performance implementation",
+          "description": "Optimise queries, implement indexes, improve relationships, configure caching, and enhance database efficiency."
+        },
+        {
+          "step": 4,
+          "title": "Scalability & reliability setup",
+          "description": "Configure backups, replication, monitoring, and scaling strategies to support long-term growth and reliability."
+        },
+        {
+          "step": 5,
+          "title": "Benchmarking & documentation",
+          "description": "Measure before-and-after performance improvements and provide technical documentation for future maintenance."
+        }
+      ],
+      "deliverables": [
+        "Optimised database schema and architecture",
+        "Query optimisation and indexing implementation",
+        "Caching and database performance configuration",
+        "Database migration and backup setup",
+        "Performance audit and benchmarking reports",
+        "Monitoring and reliability configuration",
+        "Technical documentation and maintenance guidelines",
+        "Post-optimisation support and consultation"
+      ],
+      "outcomes": [
+        "Significantly faster application and dashboard performance",
+        "Scalable database systems prepared for future business growth",
+        "Reduced infrastructure costs through efficient resource usage",
+        "Improved reliability and data consistency across the platform",
+        "Faster API responses and smoother user experience",
+        "A future-ready database architecture your development team can scale confidently"
+      ]
+    },
+    {
+      "sequence": 15,
+      "id": "api-integration",
+      "icon": "hub",
+      "image": "/images/services/api-integration.png",
+      "title": "API Development & Third-Party Integrations",
+      "description": "Custom API development and seamless third-party integrations connecting your applications, payment systems, CRMs, marketing tools, and external services into one reliable ecosystem.",
+      "detailed_description": "I design and build APIs and integration systems that allow your applications, platforms, and third-party services to communicate reliably at scale. Whether you need a backend API for a SaaS product, payment gateway integration, CRM synchronisation, webhook processing, or complex multi-system workflows, I create maintainable integration architecture built for long-term reliability. Every API and integration layer is designed with security, versioning, logging, monitoring, and scalability in mind so your business systems remain connected even as your platform evolves.",
+      "services_included": [
+        "Scalable RESTful API Architecture",
+        "Third-party API & System Connectivity",
+        "Payment Gateway Integration (Local & International)",
+        "CRM & Sales Platform Syncing",
+        "Webhooks with Retry Logic & Event Processing",
+        "Secure Authentication (OAuth2, JWT, API Keys)",
+        "Shipping, Logistics & Delivery Integrations",
+        "Marketing Platform Automation (Email & SMS)",
+        "Google Services (Maps, Analytics, OAuth)",
+        "Social Media & Social Login Integration",
+        "API Versioning & Backward Compatibility Strategy",
+        "Security Hardening (Rate Limiting & Throttling)",
+        "Integration Monitoring & Failure Alerting"
+      ],
+      "industries": [
+        "SaaS & Software Products",
+        "E-commerce & Retail",
+        "Fintech & Payments",
+        "Healthcare & Healthtech",
+        "Logistics & Delivery",
+        "EdTech",
+        "Marketing & CRM Platforms",
+        "Enterprise & Internal Business Systems"
+      ],
+      "benefits": [
+        "Centralised API architecture keeps systems connected reliably as your business grows",
+        "Well-structured integrations reduce operational overhead and eliminate repetitive manual work",
+        "Webhook-driven synchronisation keeps data updated in near real-time without constant polling",
+        "Versioned APIs allow your platform to evolve without breaking existing integrations",
+        "Integration logging and monitoring make production issues easier to diagnose and resolve quickly",
+        "Flexible architecture makes switching providers or adding new integrations significantly easier"
+      ],
+      "use_cases": [
+        "A SaaS platform needing secure APIs for web and mobile applications",
+        "An e-commerce business integrating payment gateways, shipping providers, and CRM systems",
+        "A company automating lead management between marketing tools and sales platforms",
+        "A healthcare or fintech platform requiring secure third-party service integrations",
+        "A marketplace syncing inventory, notifications, analytics, and customer data across multiple systems"
+      ],
+      "problems_solved": [
+        "Disconnected business systems causing duplicate manual work and inconsistent data",
+        "Brittle integrations that break when external APIs change unexpectedly",
+        "Unsecured API endpoints exposing sensitive business or customer information",
+        "No monitoring or logging making integration failures difficult to diagnose",
+        "Payment or webhook failures silently causing operational and revenue issues",
+        "Tightly coupled integration code making provider changes expensive and risky"
+      ],
+      "process": [
+        {
+          "step": 1,
+          "title": "System & integration planning",
+          "description": "Map data flow, integration requirements, authentication methods, and external service dependencies."
+        },
+        {
+          "step": 2,
+          "title": "Architecture & API design",
+          "description": "Design scalable API structures, integration layers, request contracts, and webhook workflows."
+        },
+        {
+          "step": 3,
+          "title": "Development & integration",
+          "description": "Build APIs and third-party integrations with validation, error handling, retry logic, and security best practices."
+        },
+        {
+          "step": 4,
+          "title": "Testing & reliability validation",
+          "description": "Perform API testing, webhook validation, edge case testing, and load testing for production readiness."
+        },
+        {
+          "step": 5,
+          "title": "Deployment & monitoring",
+          "description": "Deploy integrations with logging, monitoring, alerting, and documentation for long-term maintainability."
+        }
+      ],
+      "deliverables": [
+        "Production-ready API infrastructure",
+        "Third-party integration implementation",
+        "Webhook systems with retry and validation handling",
+        "Authentication and API security implementation",
+        "Integration logging and monitoring setup",
+        "API documentation and developer handover",
+        "Automated API and integration testing suite"
+      ],
+      "outcomes": [
+        "Business systems connected and exchanging data reliably in real time",
+        "Reduced manual work through automated system-to-system workflows",
+        "Secure APIs and integrations built for long-term scalability",
+        "Faster operational processes with fewer human errors",
+        "Flexible architecture that supports future integrations and provider changes",
+        "Reliable monitoring and alerting preventing silent integration failures"
+      ]
+    },
+    {
+      "sequence": 16,
+      "id": "scalable-system-architecture",
+      "icon": "account_tree",
+      "image": "/images/services/scalable-system-architecture.png",
+      "title": "Scalable System Architecture",
+      "description": "Architecture planning and system design for applications that need to scale reliably handling growth in users, traffic, data, and operational complexity without constant rewrites.",
+      "detailed_description": "I design scalable architectures that ensure your product stays fast and reliable as it grows. From database strategy to infrastructure planning, I build backend systems tailored for long-term stability, avoiding the trap of overengineering while ensuring your tech remains maintainable as your traffic and team scale.",
+      "services_included": [
+        "Application architecture planning and system design",
+        "Scalable backend and service architecture",
+        "Monolith to modular or microservice transition planning",
+        "API architecture and service communication design",
+        "Database scaling and data partitioning strategies",
+        "Caching layer architecture and performance planning",
+        "Queue systems and event-driven architecture",
+        "Real-time infrastructure architecture",
+        "Cloud infrastructure and deployment architecture",
+        "Authentication and access control architecture",
+        "High-availability and fault-tolerant system planning",
+        "Scalability and load handling strategy",
+        "Technical architecture documentation",
+        "Infrastructure cost optimisation planning"
+      ],
+      "industries": [
+        "SaaS & Software Platforms",
+        "E-commerce & Marketplaces",
+        "Fintech & Banking",
+        "Healthcare & Healthtech",
+        "Logistics & Fleet Management",
+        "Media & High-Traffic Platforms",
+        "Enterprise Internal Systems",
+        "AI & Data-Driven Applications"
+      ],
+      "benefits": [
+        "Build systems that scale without constant rewrites or emergency fixes",
+        "Reduce future technical debt through strong architectural foundations",
+        "Improve system reliability and uptime under growing traffic and usage",
+        "Enable faster feature development through modular architecture",
+        "Support larger teams with maintainable and well-structured systems",
+        "Optimise infrastructure usage and operational costs as the platform grows"
+      ],
+      "use_cases": [
+        "A startup preparing to scale beyond its MVP architecture",
+        "A SaaS platform struggling with performance and maintainability as features grow",
+        "An enterprise application needing reliable high-availability architecture",
+        "A marketplace or e-commerce platform expecting large traffic spikes and catalogue growth",
+        "A development team needing a technical architecture roadmap before building a large platform"
+      ],
+      "problems_solved": [
+        "Applications slowing down as user traffic and database size increase",
+        "Codebases becoming difficult to maintain because architecture was never planned properly",
+        "Infrastructure costs increasing unnecessarily due to inefficient system design",
+        "Frequent outages caused by tightly coupled systems and single points of failure",
+        "Teams blocked because the platform cannot support parallel feature development efficiently",
+        "Scaling issues forcing businesses into expensive rewrites earlier than expected"
+      ],
+      "process": [
+        {
+          "step": 1,
+          "title": "System analysis & requirements",
+          "description": "Understand business goals, traffic expectations, feature requirements, operational constraints, and future growth plans."
+        },
+        {
+          "step": 2,
+          "title": "Architecture planning",
+          "description": "Design scalable system structure including services, databases, APIs, infrastructure, and communication patterns."
+        },
+        {
+          "step": 3,
+          "title": "Technology selection",
+          "description": "Choose the appropriate frameworks, infrastructure, databases, caching systems, and deployment strategies."
+        },
+        {
+          "step": 4,
+          "title": "Implementation guidance",
+          "description": "Build or guide the implementation of the architecture with scalability, security, and maintainability best practices."
+        },
+        {
+          "step": 5,
+          "title": "Monitoring & optimisation",
+          "description": "Implement monitoring, scaling strategies, and performance optimisation to support production growth."
+        }
+      ],
+      "deliverables": [
+        "Technical architecture documentation",
+        "Scalable backend and infrastructure design",
+        "Database and caching strategy",
+        "API and service communication architecture",
+        "Scalability and performance roadmap",
+        "Infrastructure and deployment planning",
+        "System monitoring and reliability recommendations"
+      ],
+      "outcomes": [
+        "A scalable platform architecture prepared for future growth",
+        "Improved application reliability, maintainability, and performance",
+        "Faster feature development through modular system design",
+        "Reduced operational and infrastructure risks as traffic increases",
+        "Lower long-term development and infrastructure costs",
+        "A technical foundation capable of supporting business expansion confidently"
+      ]
+    },
+    {
+      "sequence": 17,
+      "id": "tech-consulting",
+      "icon": "support_agent",
+      "image": "/images/services/tech-consulting.png",
+      "title": "Technical Consulting & Product Strategy",
+      "description": "Technical consulting, architecture guidance, product planning, and project rescue services helping businesses make smarter technology decisions, scale efficiently, and recover struggling projects.",
+      "detailed_description": "I help businesses make confident technical and product decisions whether you are planning a new platform, scaling an existing product, modernising legacy systems, or rescuing a project that has become difficult to maintain. From technical audits and architecture reviews to product strategy, scalability planning, and delivery optimisation, I provide practical guidance backed by hands-on engineering experience. The focus is always on solving business problems, reducing technical risk, improving development efficiency, and creating a clear roadmap for sustainable growth.",
+      "services_included": [
+        "Technical architecture consulting and system planning",
+        "Product strategy and MVP planning",
+        "Codebase audits and technical debt analysis",
+        "Legacy system modernisation consulting",
+        "Scalability and infrastructure planning",
+        "Technology stack selection and evaluation",
+        "Project rescue and delivery recovery",
+        "Performance and security assessment",
+        "Development workflow and team process optimisation",
+        "API and system integration consulting",
+        "Cloud infrastructure and deployment strategy",
+        "Technical documentation and onboarding guidance",
+        "Technical feasibility analysis for new product ideas",
+        "Ongoing technical advisory and CTO-level consulting"
+      ],
+      "industries": [
+        "SaaS & Technology Startups",
+        "E-commerce & Marketplace Platforms",
+        "Healthcare & Enterprise Applications",
+        "Agencies & Product Teams",
+        "Fintech & Data-Driven Platforms",
+        "Education & Learning Platforms",
+        "Logistics & Operational Systems",
+        "Businesses Scaling Digital Products"
+      ],
+      "benefits": [
+        "Make better technology decisions before investing significant development time and budget",
+        "Identify performance, scalability, and architectural risks early before they become expensive problems",
+        "Reduce technical debt and improve long-term maintainability of your platform",
+        "Gain a clear roadmap for product development, infrastructure, and scalability",
+        "Recover delayed or struggling projects with practical technical direction and prioritisation",
+        "Improve development efficiency and reduce delivery bottlenecks"
+      ],
+      "use_cases": [
+        "A startup planning the architecture and roadmap for a scalable SaaS platform",
+        "A business struggling with a legacy application that has become difficult to maintain",
+        "A team needing technical guidance before scaling infrastructure or adding major new features",
+        "An agency inheriting a complex client project with poor documentation and technical debt",
+        "A company wanting an experienced technical advisor without hiring a full-time CTO"
+      ],
+      "problems_solved": [
+        "Projects becoming difficult to scale because of poor early architectural decisions",
+        "Slow development velocity caused by technical debt and unclear workflows",
+        "Lack of clarity around product direction, infrastructure planning, or technology choices",
+        "Applications suffering from performance, reliability, or deployment issues",
+        "Teams blocked by undocumented systems and inconsistent development processes",
+        "Delayed or over-budget projects with no clear technical recovery strategy"
+      ],
+      "process": [
+        {
+          "step": 1,
+          "title": "Discovery & technical assessment",
+          "description": "Review business goals, existing systems, infrastructure, workflows, and technical challenges to identify priorities and risks."
+        },
+        {
+          "step": 2,
+          "title": "Architecture & strategy planning",
+          "description": "Define scalable technical architecture, product direction, infrastructure strategy, and implementation priorities."
+        },
+        {
+          "step": 3,
+          "title": "Audit & recommendations",
+          "description": "Perform technical audits, identify bottlenecks, technical debt, scalability risks, and provide actionable recommendations."
+        },
+        {
+          "step": 4,
+          "title": "Implementation guidance & optimisation",
+          "description": "Support implementation, optimise workflows, resolve critical issues, and guide the team through technical improvements."
+        },
+        {
+          "step": 5,
+          "title": "Documentation & long-term roadmap",
+          "description": "Deliver technical documentation, architecture guidance, and a strategic roadmap for future development and scalability."
+        }
+      ],
+      "deliverables": [
+        "Technical audit and architecture review reports",
+        "Scalability and infrastructure planning documentation",
+        "Product roadmap and implementation strategy",
+        "Codebase and performance analysis reports",
+        "Technical debt remediation recommendations",
+        "Workflow and deployment optimisation guidance",
+        "Security and reliability assessment reports",
+        "Technical documentation and onboarding materials",
+        "Ongoing consulting and strategic technical guidance"
+      ],
+      "outcomes": [
+        "Clear technical direction and scalable product architecture",
+        "Reduced technical debt and improved development efficiency",
+        "Better infrastructure reliability, scalability, and performance",
+        "Improved decision-making for product and engineering teams",
+        "Recovered projects with a practical path toward successful delivery",
+        "A stronger technical foundation for long-term business growth"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,388 @@
+{
+  "site": {
+    "brandName": "Manish.",
+    "logoLetter": "M",
+    "tagline": "Vipul Gupta - Software Engineer",
+    "heroName": "Vipul Gupta",
+    "heroRoles": [
+      "I help <span class=\"relative inline-block text-yellow z-10\">businesses</span> grow through modern web, mobile, and digital solutions"
+    ],
+    "heroBio": "From idea to launch, I create fast, scalable, and user-friendly digital solutions that help businesses improve their online presence and grow efficiently.<br /><span class=\"block h-3\"></span>With 4+ years of experience, I’ve helped businesses grow through modern, scalable, and high-performing digital solutions.",
+    "hireEmail": "mailto:manishgupta0746@gmail.com",
+    "marquee": [
+      "Web Platforms",
+      "Mobile Applications",
+      "SaaS Products",
+      "MVP Development",
+      "AI Integrations",
+      "E-commerce Solutions",
+      "Scalable Digital Solutions",
+      "Cloud & DevOps",
+      "High-Performance Applications",
+      "Modern User Experiences",
+      "Startup Solutions",
+      "Business Automation"
+    ],
+    "heroBadgeLeft": "E-commerce",
+    "heroBadgeMiddle": "Startups",
+    "heroBadgeRight": "AI-Enhanced Engineering",
+    "resumeUrl": "/VipulGupta_Resume.pdf",
+    "resumeDownloadFilename": "VipulGupta_Resume.pdf",
+    "about": {
+      "lead": "About",
+      "nameHighlight": "Vipul Gupta",
+      "body_paragraph1": "I build software that solves real problems. As a Software Engineer at Vistaar Digital, I lead end-to-end delivery for agency and startup clients owning everything from database design to cloud deployment and client communication.",
+      "body_paragraph2": "What sets me apart is the range. Web, mobile, server infrastructure, and AI I handle every layer without handing off. Outside my full-time role, I have delivered 10+ freelance projects through referrals alone, helping small businesses move from paper-based operations to fully digital systems.",
+      "body_closing": "If you need an engineer who takes full ownership let's talk.",
+      "stats": [
+        {
+          "value": "4+",
+          "label": "Years experience"
+        },
+        {
+          "value": "25+",
+          "label": "Projects delivered"
+        },
+        {
+          "value": "10+",
+          "label": "Freelance projects"
+        },
+        {
+          "value": "100%",
+          "label": "Referral based"
+        }
+      ],
+      "highlights": [
+        {
+          "icon": "layers",
+          "label": "Full-Stack Web"
+        },
+        {
+          "icon": "smartphone",
+          "label": "Mobile Apps"
+        },
+        {
+          "icon": "cloud",
+          "label": "Cloud & DevOps"
+        },
+        {
+          "icon": "auto_awesome",
+          "label": "AI-Enhanced"
+        },
+        {
+          "icon": "storefront",
+          "label": "E-commerce"
+        },
+        {
+          "icon": "groups",
+          "label": "Client Delivery"
+        }
+      ],
+      "values": [
+        {
+          "title": "Full ownership",
+          "description": "I own the entire lifecycle architecture, development, deployment, and delivery."
+        },
+        {
+          "title": "Outcome focused",
+          "description": "I speak to clients in results, not technical jargon."
+        },
+        {
+          "title": "Referral built",
+          "description": "Every freelance client came through a recommendation no platforms, no pitching."
+        }
+      ],
+      "currently": {
+        "role": "Software Engineer",
+        "company": "Vistaar Digital",
+        "location": "Mumbai, India",
+        "open_to": "Freelance · Remote · Contract"
+      }
+    },
+    "heroPortrait": "/profile.png",
+    "aboutPortrait": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&h=900&q=85",
+    "social": {
+      "linkedin": "https://www.linkedin.com/in/techmanish",
+      "github": "https://github.com/techmanishh"
+    },
+    "contact": {
+      "intro": "Have a web platform, mobile application, or digital solution in mind? Send a short message with your requirements and timeline, and I'll get back to you within a couple of business days.",
+      "phone": "+91 97688 09635",
+      "email": "manishgupta0746@gmail.com",
+      "socialHandle": "@techmanishh on GitHub",
+      "address": "Mumbai, Maharashtra, India"
+    },
+    "footer": {
+      "blurb": "Helping businesses grow with modern web, mobile, and AI-driven digital solutions. Building fast, scalable, and user-friendly experiences that drive real results.",
+      "phone": "+91 97688 09635",
+      "web": "www.linkedin.com/in/techmanish",
+      "email": "manishgupta0746@gmail.com",
+      "addressLines": [
+        "Mumbai, Maharashtra,",
+        "India"
+      ],
+      "copyrightYear": 2026
+    }
+  },
+  "educationItems": [
+    {
+      "period": "2019 – 2022",
+      "title": "Thakur College of Science and Commerce",
+      "subtitle": "Bachelor of Computer Science CGPA 8.75 · Mumbai, India"
+    },
+    {
+      "period": "2017 – 2019",
+      "title": "B.K.S High School and College of Science",
+      "subtitle": "Higher Secondary Certificate 73.38% · Mumbai, India"
+    },
+    {
+      "period": "2017",
+      "title": "Rosary High School",
+      "subtitle": "Secondary School Certificate 75.40% · Mumbai, India"
+    }
+  ],
+  "certifications": [
+    {
+      "year": "2024",
+      "title": "India AI Impact Buildathon",
+      "subtitle": "Anthropic · Nationally recognised AI hackathon"
+    }
+  ],
+  "workItems": [
+    {
+      "period": "April 2024 – Present",
+      "title": "Software Engineer Vistaar Digital",
+      "subtitle": "Borivali, Mumbai · Architecting Laravel CMS platforms and RESTful APIs, optimising database schemas at scale, owning client account relationships, and leading frontend hiring and developer mentorship."
+    },
+    {
+      "period": "June 2022 – March 2024",
+      "title": "Associate Software Engineer Vistaar Digital",
+      "subtitle": "Borivali, Mumbai · Built custom WordPress themes and plugins (including Bedrock setups), delivered WooCommerce and Laravel projects in Agile sprints, and implemented SEO strategies across client websites."
+    }
+  ],
+  "skillsRow1": [
+    {
+      "icon": "code_blocks",
+      "label": "PHP"
+    },
+    {
+      "icon": "data_object",
+      "label": "JavaScript"
+    },
+    {
+      "icon": "language",
+      "label": "HTML / CSS"
+    },
+    {
+      "icon": "css",
+      "label": "Tailwind CSS"
+    },
+    {
+      "icon": "database",
+      "label": "PgSQL"
+    },
+    {
+      "icon": "layers",
+      "label": "Laravel"
+    },
+    {
+      "icon": "web",
+      "label": "WordPress"
+    },
+    {
+      "icon": "view_quilt",
+      "label": "Livewire"
+    },
+    {
+      "icon": "code",
+      "label": "React"
+    },
+    {
+      "icon": "terminal",
+      "label": "Node.js"
+    },
+    {
+      "icon": "terminal",
+      "label": "NativePHP"
+    },
+    {
+      "icon": "api",
+      "label": "Strapi"
+    }
+  ],
+  "skillsRow2": [
+    {
+      "icon": "commit",
+      "label": "Git & GitHub"
+    },
+    {
+      "icon": "database",
+      "label": "MySQL"
+    },
+    {
+      "icon": "cloud",
+      "label": "AWS & Heroku"
+    },
+    {
+      "icon": "hub",
+      "label": "REST APIs"
+    },
+    {
+      "icon": "task_alt",
+      "label": "JIRA"
+    },
+    {
+      "icon": "chat",
+      "label": "Slack"
+    },
+    {
+      "icon": "phone_android",
+      "label": "Android Studio"
+    },
+    {
+      "icon": "psychology",
+      "label": "Claude"
+    },
+    {
+      "icon": "rocket_launch",
+      "label": "Antigravity"
+    },
+    {
+      "icon": "edit_square",
+      "label": "Cursor"
+    },
+    {
+      "icon": "code_blocks",
+      "label": "VS Code"
+    },
+    {
+      "icon": "shopping_cart",
+      "label": "Shopify"
+    },
+    {
+      "icon": "payments",
+      "label": "Stripe & Razorpay"
+    },
+    {
+      "icon": "route",
+      "label": "n8n"
+    }
+  ],
+  "services": [
+    {
+      "sequence": 1,
+      "id": "saas-mvp",
+      "icon": "rocket",
+      "title": "SaaS & MVP Development",
+      "description": "I help startups and businesses turn ideas into scalable SaaS platforms and MVPs with fast development, modern architecture, and production-ready systems."
+    },
+    {
+      "sequence": 2,
+      "id": "full-stack",
+      "icon": "layers",
+      "title": "Custom Web Application Development",
+      "description": "I build modern, scalable, and high-performance web applications tailored to business needs, from intuitive frontend experiences to secure and reliable backend systems."
+    },
+    {
+      "sequence": 3,
+      "id": "mobile-app",
+      "icon": "smartphone",
+      "title": "Mobile App Development",
+      "description": "I build modern, high-performance mobile applications for iOS and Android with scalable backend systems, seamless user experiences, and business-focused functionality."
+    },
+    {
+      "sequence": 4,
+      "id": "ecommerce",
+      "icon": "shopping_cart",
+      "title": "E-commerce Development",
+      "description": "I build modern, high-converting e-commerce platforms designed to help businesses sell online efficiently with secure payments, scalable infrastructure, and seamless shopping experiences."
+    },
+    {
+      "sequence": 5,
+      "id": "ai-development",
+      "icon": "auto_awesome",
+      "title": "AI-Powered Solutions",
+      "description": "I build AI-powered applications, automations, and intelligent business systems that reduce manual work, improve efficiency, and create smarter digital experiences."
+    },
+    {
+      "sequence": 6,
+      "id": "business-automation",
+      "icon": "route",
+      "title": "Business Automation Solutions",
+      "description": "Custom automation systems that eliminate repetitive work, streamline operations, and connect your business tools so your team can focus on growth instead of manual processes."
+    }
+  ],
+  "testimonialsSettings": {
+    "autoScrollIntervalMs": 3000,
+    "pauseOnHover": true
+  },
+  "testimonials": [
+    {
+      "id": "t1",
+      "text": "Manish built a very robust real estate board package platform for our operations. The custom conditional forms and secure payment systems work flawlessly, and his security audit saved us from critical vulnerabilities.",
+      "projectId": "urbanlogic-cms"
+    },
+    {
+      "id": "t2",
+      "text": "Outstanding work on our logistics website. Manish built a fully responsive, lightweight static site that makes it easy for our local cargo clients to see our service offerings and get in touch with us.",
+      "projectId": "expresstrackers-website"
+    },
+    {
+      "id": "t3",
+      "text": "Our D2C nutraceutical Shopify store has been a huge success. The pharmacist founding story, the vitamin D3/K2 comparison tables, and custom checkout flows have driven exceptional conversions across India.",
+      "projectId": "hanusan-pharmaceutical"
+    },
+    {
+      "id": "t4",
+      "text": "Managing energy data dashboards across 8 South Asian countries is complex due to varying calendar styles. Manish structured the database and interactive charts perfectly on WordPress.",
+      "projectId": "energy-transition-platform"
+    },
+    {
+      "id": "t5",
+      "text": "The India Climate and Energy Dashboard is highly detailed, tracking NDC goals and GIS map layers. Manish delivered high-performance visual tools on government infrastructure. Very impressive engineering.",
+      "projectId": "iced-niti-aayog"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Are you available for freelance work?",
+      "a": "Yes. I take on well-scoped freelance projects, including custom websites, CMS platforms, mobile apps, and e-commerce builds. Share your requirements and timeline through the contact form, and I will get back to you promptly."
+    },
+    {
+      "q": "Have you led or mentored other developers?",
+      "a": "Yes. At Vistaar Digital, I interview candidate developers, mentor new hires, and onboard team members. I also manage client accounts directly, bridging technical delivery and business communication."
+    },
+    {
+      "q": "Do you work with small businesses?",
+      "a": "Yes, and it is some of my most rewarding work. Several of my freelance clients were managing their business operations entirely on paper. I built them digital systems, including custom CMS dashboards, inventory tools, and mobile apps, that replaced those workflows completely."
+    },
+    {
+      "q": "What kind of projects do you work on?",
+      "a": "Full-stack web applications, mobile apps, e-commerce storefronts, custom CMS platforms, REST APIs, and cloud deployments. From agency-scale products to small business platforms, I have delivered over 25 projects."
+    },
+    {
+      "q": "Do you handle deployment and hosting as well?",
+      "a": "Yes. I configure servers, setup cloud infrastructure on AWS/Heroku, manage SSL and domain configurations, and handle production deployment. You receive a fully live, turn-key product rather than just a repository of code."
+    },
+    {
+      "q": "How do you manage client projects?",
+      "a": "I operate in sprint-like cycles with clear milestones and weekly progress updates. You will always know what has been built, what is scheduled next, and what feedback or decisions are needed. No surprises on scope, budget, or timelines."
+    }
+  ],
+  "contactForm": {
+    "successTitle": "Message sent",
+    "successBody": "Thanks for reaching out I'll get back to you within a couple of business days.",
+    "errorTitle": "Could not send",
+    "errorBody": "Something went wrong with the form. Please email manishgupta0746@gmail.com directly and I'll respond promptly.",
+    "sendingLabel": "Sending…",
+    "submitLabel": "Send message",
+    "nameLabel": "Name",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone (optional)",
+    "messageLabel": "Message",
+    "namePlaceholder": "Your full name",
+    "emailPlaceholder": "you@example.com",
+    "phonePlaceholder": "+91 …",
+    "messagePlaceholder": "Tell me about your project requirements, timeline, and goals."
+  }
+}
