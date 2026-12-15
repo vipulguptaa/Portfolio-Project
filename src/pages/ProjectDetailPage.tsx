@@ -36,7 +36,7 @@ export default function ProjectDetailPage() {
   return (
     <>
       <Helmet>
-        <title>{item.title} | Manish Portfolio</title>
+        <title>{item.title} | Vipul Portfolio</title>
         <meta name="description" content={metaDesc} />
       </Helmet>
       

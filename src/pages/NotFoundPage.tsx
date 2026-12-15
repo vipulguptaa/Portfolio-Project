@@ -6,7 +6,7 @@ export default function NotFoundPage() {
   return (
     <>
       <Helmet>
-        <title>404 — Page Not Found | Manish Portfolio</title>
+        <title>404 — Page Not Found | Vipul Portfolio</title>
         <meta name="robots" content="noindex" />
       </Helmet>
       <section className="min-h-[70vh] flex items-center justify-center px-6 py-24 bg-white">

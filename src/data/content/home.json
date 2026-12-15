@@ -1,14 +1,14 @@
 {
   "site": {
-    "brandName": "Manish.",
-    "logoLetter": "M",
+    "brandName": "Vipul.",
+    "logoLetter": "V",
     "tagline": "Vipul Gupta - Software Engineer",
     "heroName": "Vipul Gupta",
     "heroRoles": [
       "I help <span class=\"relative inline-block text-yellow z-10\">businesses</span> grow through modern web, mobile, and digital solutions"
     ],
     "heroBio": "From idea to launch, I create fast, scalable, and user-friendly digital solutions that help businesses improve their online presence and grow efficiently.<br /><span class=\"block h-3\"></span>With 4+ years of experience, I’ve helped businesses grow through modern, scalable, and high-performing digital solutions.",
-    "hireEmail": "mailto:manishgupta0746@gmail.com",
+    "hireEmail": "mailto:vipulgupta611@gmail.com",
     "marquee": [
       "Web Platforms",
       "Mobile Applications",
@@ -102,21 +102,20 @@
     "heroPortrait": "/profile.png",
     "aboutPortrait": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&h=900&q=85",
     "social": {
-      "linkedin": "https://www.linkedin.com/in/techmanish",
-      "github": "https://github.com/techmanishh"
+      "github": "https://github.com/vipulguptaa"
     },
     "contact": {
       "intro": "Have a web platform, mobile application, or digital solution in mind? Send a short message with your requirements and timeline, and I'll get back to you within a couple of business days.",
-      "phone": "+91 97688 09635",
-      "email": "manishgupta0746@gmail.com",
-      "socialHandle": "@techmanishh on GitHub",
+      "phone": "+91 8169793952",
+      "email": "vipulgupta611@gmail.com",
+      "socialHandle": "@vipulguptaa on GitHub",
       "address": "Mumbai, Maharashtra, India"
     },
     "footer": {
       "blurb": "Helping businesses grow with modern web, mobile, and AI-driven digital solutions. Building fast, scalable, and user-friendly experiences that drive real results.",
-      "phone": "+91 97688 09635",
-      "web": "www.linkedin.com/in/techmanish",
-      "email": "manishgupta0746@gmail.com",
+      "phone": "+91 8169793952",
+      "web": "github.com/vipulguptaa",
+      "email": "vipulgupta611@gmail.com",
       "addressLines": [
         "Mumbai, Maharashtra,",
         "India"
@@ -319,12 +318,12 @@
   "testimonials": [
     {
       "id": "t1",
-      "text": "Manish built a very robust real estate board package platform for our operations. The custom conditional forms and secure payment systems work flawlessly, and his security audit saved us from critical vulnerabilities.",
+      "text": "Vipul built a very robust real estate board package platform for our operations. The custom conditional forms and secure payment systems work flawlessly, and his security audit saved us from critical vulnerabilities.",
       "projectId": "urbanlogic-cms"
     },
     {
       "id": "t2",
-      "text": "Outstanding work on our logistics website. Manish built a fully responsive, lightweight static site that makes it easy for our local cargo clients to see our service offerings and get in touch with us.",
+      "text": "Outstanding work on our logistics website. Vipul built a fully responsive, lightweight static site that makes it easy for our local cargo clients to see our service offerings and get in touch with us.",
       "projectId": "expresstrackers-website"
     },
     {
@@ -334,12 +333,12 @@
     },
     {
       "id": "t4",
-      "text": "Managing energy data dashboards across 8 South Asian countries is complex due to varying calendar styles. Manish structured the database and interactive charts perfectly on WordPress.",
+      "text": "Managing energy data dashboards across 8 South Asian countries is complex due to varying calendar styles. Vipul structured the database and interactive charts perfectly on WordPress.",
       "projectId": "energy-transition-platform"
     },
     {
       "id": "t5",
-      "text": "The India Climate and Energy Dashboard is highly detailed, tracking NDC goals and GIS map layers. Manish delivered high-performance visual tools on government infrastructure. Very impressive engineering.",
+      "text": "The India Climate and Energy Dashboard is highly detailed, tracking NDC goals and GIS map layers. Vipul delivered high-performance visual tools on government infrastructure. Very impressive engineering.",
       "projectId": "iced-niti-aayog"
     }
   ],
@@ -373,7 +372,7 @@
     "successTitle": "Message sent",
     "successBody": "Thanks for reaching out I'll get back to you within a couple of business days.",
     "errorTitle": "Could not send",
-    "errorBody": "Something went wrong with the form. Please email manishgupta0746@gmail.com directly and I'll respond promptly.",
+    "errorBody": "Something went wrong with the form. Please email vipulgupta611@gmail.com directly and I'll respond promptly.",
     "sendingLabel": "Sending…",
     "submitLabel": "Send message",
     "nameLabel": "Name",

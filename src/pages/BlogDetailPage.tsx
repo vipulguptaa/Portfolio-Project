@@ -24,7 +24,7 @@ export default function BlogDetailPage() {
   return (
     <>
       <Helmet>
-        <title>{item.title} | Manish Portfolio</title>
+        <title>{item.title} | Vipul Portfolio</title>
         <meta name="description" content={meta} />
       </Helmet>
       <article className="pt-28 md:pt-36 pb-8 bg-white">

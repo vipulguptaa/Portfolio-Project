@@ -32,7 +32,7 @@ export default function HomePage() {
   return (
     <>
       <Helmet>
-        <title>Manish Portfolio | Digital Editorial</title>
+        <title>Vipul Portfolio | Digital Editorial</title>
         <meta
           name="description"
           content="Product design and UI/UX portfolio — services, projects, experience, and contact."

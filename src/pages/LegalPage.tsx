@@ -14,7 +14,7 @@ export default function LegalPage() {
   return (
     <>
       <Helmet>
-        <title>{page.title} | Manish Portfolio</title>
+        <title>{page.title} | Vipul Portfolio</title>
         <meta name="description" content={page.intro.slice(0, 160)} />
       </Helmet>
       <article className="pt-28 md:pt-36 pb-16 md:pb-20 bg-white">

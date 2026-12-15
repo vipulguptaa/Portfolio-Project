@@ -114,7 +114,7 @@ export default function ProjectsPage() {
   return (
     <>
       <Helmet>
-        <title>All Projects | Manish Portfolio</title>
+        <title>All Projects | Vipul Portfolio</title>
         <meta name="description" content="Browse all portfolio projects — web, WordPress, Laravel, and React work." />
       </Helmet>
       

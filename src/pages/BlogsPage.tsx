@@ -92,7 +92,7 @@ export default function BlogsPage() {
   return (
     <>
       <Helmet>
-        <title>News &amp; Blogs | Manish Portfolio</title>
+        <title>News &amp; Blogs | Vipul Portfolio</title>
         <meta
           name="description"
           content="Notes on Laravel, React, WordPress, AI-assisted development, and shipped client projects."

@@ -94,7 +94,7 @@ export default function ServicesPage() {
   return (
     <>
       <Helmet>
-        <title>All Services | Manish Portfolio</title>
+        <title>All Services | Vipul Portfolio</title>
         <meta
           name="description"
           content="Web development, WordPress, Laravel + React, and freelance consulting services."

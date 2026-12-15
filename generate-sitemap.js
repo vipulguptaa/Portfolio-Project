@@ -6,7 +6,7 @@ import { fileURLToPath } from 'url';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const DOMAIN = 'https://techmanish.com';
+const DOMAIN = 'https://vipulguptaa.github.io/Portfolio-Project';
 
 // Read JSON data files
 const projectsPath = path.join(__dirname, 'src/data/content/projects.json');
