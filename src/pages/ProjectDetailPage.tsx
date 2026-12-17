@@ -136,9 +136,12 @@ export default function ProjectDetailPage() {
             </div>
 
             {/* Disclaimer note */}
-            <div className="flex items-center gap-2 mt-5 mb-10 px-2 text-green/60 font-body text-xs md:text-sm">
-              <span className="material-symbols-outlined text-[16px] text-yellow shrink-0" aria-hidden>info</span>
-              <span className="italic">Note: The images displayed above are placeholder mockups for demonstration purposes and do not contain real client data or actual production screenshots.</span>
+            <div className="flex items-start gap-2 mt-5 mb-10 px-2 text-green/60 font-body text-xs md:text-sm">
+              <span className="material-symbols-outlined text-[16px] text-yellow shrink-0 mt-0.5" aria-hidden>info</span>
+              <span className="italic">
+                {item.imageNote ??
+                  'Note: The images displayed above are placeholder mockups for demonstration purposes and do not contain real client data or actual production screenshots.'}
+              </span>
             </div>
           </ScrollReveal>
         </div>
@@ -204,6 +207,134 @@ export default function ProjectDetailPage() {
         </div>
       </section>
 
+      {item.challengeItems && item.challengeItems.length > 0 && (
+        <section className="py-20 md:py-24 bg-white" aria-labelledby="project-challenges-heading">
+          <div className="max-w-7xl mx-auto px-6 md:px-8">
+            <ScrollReveal>
+              <SectionEyebrow label="Challenges" />
+              <h2
+                id="project-challenges-heading"
+                className="font-headline font-bold text-3xl md:text-[3rem] text-green mb-10 leading-[1.15]"
+              >
+                Technical <span className="text-yellow italic font-normal">Challenges</span>
+              </h2>
+            </ScrollReveal>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {item.challengeItems.map((challenge, index) => (
+                <ScrollReveal key={challenge.title} delay={index * 0.04}>
+                  <article className="h-full bg-grey p-6 md:p-8 rounded-[1.75rem] border border-black/[0.04] hover:shadow-md transition-shadow">
+                    <div className="flex items-start gap-4">
+                      <span className="font-headline font-black text-2xl text-yellow/70 shrink-0">
+                        {String(index + 1).padStart(2, '0')}
+                      </span>
+                      <div>
+                        <h3 className="font-headline font-bold text-lg md:text-xl text-green mb-2">
+                          {challenge.title}
+                        </h3>
+                        <p className="font-body text-[15px] text-green/80 leading-relaxed">
+                          {challenge.description}
+                        </p>
+                      </div>
+                    </div>
+                  </article>
+                </ScrollReveal>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {item.solutionItems && item.solutionItems.length > 0 && (
+        <section className="py-20 md:py-24 bg-grey" aria-labelledby="project-solutions-heading">
+          <div className="max-w-7xl mx-auto px-6 md:px-8">
+            <ScrollReveal>
+              <SectionEyebrow label="Solutions" />
+              <h2
+                id="project-solutions-heading"
+                className="font-headline font-bold text-3xl md:text-[3rem] text-green mb-10 leading-[1.15]"
+              >
+                Solutions <span className="text-yellow italic font-normal">Implemented</span>
+              </h2>
+            </ScrollReveal>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {item.solutionItems.map((solution, index) => (
+                <ScrollReveal key={solution.title} delay={index * 0.04}>
+                  <article className="h-full bg-white p-6 md:p-8 rounded-[1.75rem] border border-black/[0.04] shadow-sm hover:shadow-md transition-shadow">
+                    <div className="flex items-start gap-4">
+                      <div className="w-10 h-10 rounded-full bg-yellow/15 flex items-center justify-center shrink-0">
+                        <span className="material-symbols-outlined text-yellow text-[20px]" aria-hidden>
+                          check
+                        </span>
+                      </div>
+                      <div>
+                        <h3 className="font-headline font-bold text-lg md:text-xl text-green mb-2">
+                          {solution.title}
+                        </h3>
+                        <p className="font-body text-[15px] text-green/80 leading-relaxed">
+                          {solution.description}
+                        </p>
+                      </div>
+                    </div>
+                  </article>
+                </ScrollReveal>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {item.workflow && item.workflow.length > 0 && (
+        <section className="py-20 md:py-24 bg-white" aria-labelledby="project-workflow-heading">
+          <div className="max-w-7xl mx-auto px-6 md:px-8">
+            <ScrollReveal>
+              <SectionEyebrow label="Workflow" />
+              <h2
+                id="project-workflow-heading"
+                className="font-headline font-bold text-3xl md:text-[3rem] text-green mb-4 leading-[1.15]"
+              >
+                Application <span className="text-yellow italic font-normal">Workflow</span>
+              </h2>
+              <p className="font-body text-[17px] text-green/75 leading-relaxed max-w-3xl mb-12">
+                Each permit moves through a fixed sequence of roles and safety stages, from initiation
+                through restoration and final closure.
+              </p>
+            </ScrollReveal>
+
+            <ol className="relative space-y-0">
+              {item.workflow.map((step, index) => {
+                const isLast = index === item.workflow!.length - 1;
+                return (
+                  <li key={step.step} className="relative flex gap-5 md:gap-8 pb-8 last:pb-0">
+                    {!isLast && (
+                      <span
+                        className="absolute left-[19px] md:left-[23px] top-12 bottom-0 w-px bg-yellow/40"
+                        aria-hidden
+                      />
+                    )}
+                    <div className="relative z-10 w-10 h-10 md:w-12 md:h-12 rounded-full bg-green text-yellow font-headline font-black text-sm md:text-base flex items-center justify-center shrink-0">
+                      {String(step.step).padStart(2, '0')}
+                    </div>
+                    <ScrollReveal className="flex-1 min-w-0" delay={index * 0.04}>
+                      <article className="bg-grey p-5 md:p-7 rounded-[1.5rem] border border-black/[0.04]">
+                        <p className="font-headline font-bold text-[12px] md:text-[13px] tracking-wide text-yellow mb-1">
+                          {step.role}
+                        </p>
+                        <h3 className="font-headline font-bold text-lg md:text-xl text-green mb-2">
+                          {step.title}
+                        </h3>
+                        <p className="font-body text-[15px] text-green/80 leading-relaxed">
+                          {step.description}
+                        </p>
+                      </article>
+                    </ScrollReveal>
+                  </li>
+                );
+              })}
+            </ol>
+          </div>
+        </section>
+      )}
+
       {/* Key Features & Project Highlights (Dark Section) */}
       {(item.features?.length || item.highlights?.length) ? (
         <section className="py-20 md:py-24 bg-green text-white">
@@ -268,10 +399,20 @@ export default function ProjectDetailPage() {
               </div>
             </ScrollReveal>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-10 lg:gap-16">
+            <div
+              className={`grid grid-cols-1 gap-10 lg:gap-16 ${
+                [
+                  Boolean(item.challenges?.length) && !item.challengeItems?.length,
+                  Boolean(item.learnings?.length),
+                  Boolean(item.impact?.length),
+                ].filter(Boolean).length === 2
+                  ? 'md:grid-cols-2'
+                  : 'md:grid-cols-3'
+              }`}
+            >
               
               {/* Challenges */}
-              {item.challenges && item.challenges.length > 0 && (
+              {item.challenges && item.challenges.length > 0 && !item.challengeItems?.length && (
                 <ScrollReveal delay={0.1}>
                   <h3 className="font-headline font-bold text-xl text-green mb-6 flex items-center gap-2">
                     <span className="material-symbols-outlined text-yellow">trending_flat</span>

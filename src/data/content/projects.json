@@ -1,83 +1,170 @@
 {
   "projects": [
     {
-      "id": "urbanlogic-cms",
+      "id": "continuum-energy",
       "order": 1,
-      "category": "saas",
-      "image": "/images/projects/urban_logic_building.png",
+      "category": "mobile",
+      "image": "/images/projects/continuum_energy_main.svg",
       "gallery": [
-        "/images/projects/urban_logic_main.png",
-        "/images/projects/urban_logic_doc.png",
-        "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=900&auto=format&fit=crop"
+        "/images/projects/continuum_energy_permit.svg",
+        "/images/projects/continuum_energy_approval.svg",
+        "/images/projects/continuum_energy_safety.svg"
       ],
-      "title": "Urban Logic — Real Estate Board Package Platform",
+      "title": "Continuum Energy — Permit-to-Work Management App",
       "live_url": "",
       "is_public": false,
-      "content": "Urban Logic is a full-stack real estate application management platform built for New York City co-op and rental buildings. The system handles the complete lifecycle of board package applications — from multi-step form completion and deal party management, to Stripe payment processing, PandaDoc e-signature workflows, OneApp credit and background screening, and board approval.\n\nThe platform serves multiple user roles: applicants, co-applicants, guarantors, brokers, property managers, board members, and customer support staff. Each role has a distinct workflow with role-based access controls, conditional form logic, and audit trail logging for every action taken.\n\nI contributed across the full stack — building and hardening the Laravel 12 REST API backend (PHP 8.2+), implementing third-party service integrations, and working on the React 18 SPA frontend. Work included a comprehensive security and performance audit covering input validation, webhook signature verification, race condition prevention, cascade delete optimization, and elimination of code vulnerabilities including an eval()-based RCE risk in the fee calculation engine.\n\nThe platform is live in production, serving real property management companies and applicants across New York City.",
-      "summary": "A USA-based full-stack real estate board package platform for New York City properties, featuring Stripe payment processing, PandaDoc e-signatures, OneApp credit screening, AWS S3 document storage, and multi-role application management for co-op and rental buildings.",
+      "content": "Continuum Energy is an enterprise-grade Permit-to-Work (PTW) management application designed to streamline and digitize industrial work authorization and safety operations.\n\nThe application manages the complete permit lifecycle, from initial work requests and multi-level approvals to energy isolation, safety verification, restoration, and final permit closure. Role-based access is provided for Resolvers, Managers, Energy Isolators, and Safety Officers, so each stage follows a structured approval process.\n\nThe platform also integrates AI-powered PPE validation to help verify personal protective equipment compliance, supporting workplace safety and reducing manual verification effort.\n\nI contributed on the React Native mobile application — building role-specific screens and workflows, reusable UI components, REST API integration for permit status and approval transitions, document upload and completion flows, and safety-related user journeys across Android. This case study focuses on that frontend and mobile engineering work. It does not present the full platform as an independent solo build.",
+      "summary": "An enterprise-grade Permit-to-Work management application that digitizes industrial work authorization, multi-level approvals, energy isolation, safety verification, and restoration workflows.",
       "tags": [
-        "USA Based",
-        "Real Estate",
-        "SaaS Platform",
-        "Multi-Role Application",
-        "Document Management",
-        "New York City Property Tech"
+        "Enterprise Mobile",
+        "Industrial Safety",
+        "Permit-to-Work",
+        "React Native",
+        "Role-Based Access",
+        "Android"
       ],
       "stack": [
-        "Laravel",
-        "React",
-        "PostgreSQL",
-        "Stripe",
-        "PandaDoc",
-        "AWS",
-        "SendGrid"
+        "React Native",
+        "TypeScript",
+        "JavaScript",
+        "REST API Integration",
+        "Axios",
+        "Redux Toolkit",
+        "Firebase",
+        "Notifee",
+        "Android"
       ],
-      "problem": "New York City property management companies needed a centralized digital platform to manage the complex board package application process — a multi-party, document-heavy workflow involving applicants, brokers, guarantors, property managers, and board members. Existing processes relied on paper forms, email chains, and manual document collection, making it slow, error-prone, and difficult to track at scale.",
-      "solution": "Built a comprehensive full-stack platform that digitizes the entire application lifecycle. Applicants fill out multi-step conditional forms, pay fees via Stripe, sign documents via PandaDoc e-signatures, and submit to board — all within a single platform. Property managers oversee applications, trigger credit/background checks via OneApp, manage refunds, and send packages to the board. Board members review and approve or reject directly in the system. Every action is logged to a full audit trail.",
+      "imageNote": "Note: The images above are design-system placeholders so this case study can be updated when production screenshots are available. They are not live client screenshots and do not contain real operational data.",
+      "problem": "Industrial Permit-to-Work operations need a structured digital process that keeps multiple stakeholders, mandatory approvals, isolation, LOTO checks, and document steps in the correct order. Paper or loosely tracked workflows make it harder to confirm that every required safety stage has been completed before work begins.",
+      "solution": "The Continuum Energy mobile application digitizes the permit lifecycle with role-based screens, multi-stage approvals, REST-backed status tracking, energy isolation and restoration flows, document handling, and AI-assisted PPE validation. My contribution focused on the frontend and mobile experience that connects those stages for each role.",
+      "challengeItems": [
+        {
+          "title": "Complex Multi-Level Approval Workflows",
+          "description": "Managing multiple stakeholders and ensuring permits move through the correct approval stages without skipping mandatory steps."
+        },
+        {
+          "title": "Role-Based Access Management",
+          "description": "Handling different responsibilities and permissions for Resolvers, Managers, Energy Isolators, and Safety Officers."
+        },
+        {
+          "title": "Real-Time Workflow Tracking",
+          "description": "Maintaining accurate permit statuses and tracking progress across different stages of the approval lifecycle."
+        },
+        {
+          "title": "Safety and Compliance",
+          "description": "Ensuring proper energy isolation, LOTO (Lockout/Tagout) verification, and safety checks before industrial work begins."
+        },
+        {
+          "title": "Document Management",
+          "description": "Managing permit PDFs, supporting documents, and work completion reports throughout the permit lifecycle."
+        },
+        {
+          "title": "AI-Based Safety Validation",
+          "description": "Integrating PPE validation into the workflow to support safety compliance and reduce manual inspection efforts."
+        }
+      ],
+      "solutionItems": [
+        {
+          "title": "Structured Approval Workflow",
+          "description": "Implemented a multi-stage Permit-to-Work process connecting Resolvers, Managers, Energy Isolators, and Safety Officers."
+        },
+        {
+          "title": "Role-Based User Experience",
+          "description": "Developed role-specific screens and workflows so each stakeholder can access relevant tasks and approval actions."
+        },
+        {
+          "title": "Dynamic Workflow Management",
+          "description": "Integrated REST APIs to manage permit statuses, approval transitions, and workflow-related data."
+        },
+        {
+          "title": "Digital Safety Documentation",
+          "description": "Enabled permit PDF generation, document uploads, and work completion submissions."
+        },
+        {
+          "title": "Energy Isolation and Restoration",
+          "description": "Supported isolation verification, safety checks, restoration procedures, and final permit closure."
+        },
+        {
+          "title": "AI-Powered PPE Validation",
+          "description": "Integrated AI-assisted PPE verification to help identify safety equipment compliance during permit operations."
+        },
+        {
+          "title": "Reusable Mobile Components",
+          "description": "Developed reusable React Native components and organized application screens for maintainability and a consistent user experience."
+        }
+      ],
+      "workflow": [
+        {
+          "step": 1,
+          "role": "Resolver",
+          "title": "Permit Initiation",
+          "description": "Creates the work permit and submits the initial request."
+        },
+        {
+          "step": 2,
+          "role": "Manager",
+          "title": "Approval",
+          "description": "Reviews the permit and forwards it for energy isolation."
+        },
+        {
+          "step": 3,
+          "role": "Energy Isolator",
+          "title": "Isolation",
+          "description": "Handles energy isolation and associated safety procedures."
+        },
+        {
+          "step": 4,
+          "role": "Safety Officer",
+          "title": "Safety Verification",
+          "description": "Performs safety checks and LOTO verification."
+        },
+        {
+          "step": 5,
+          "role": "Resolver",
+          "title": "Work Completion",
+          "description": "Receives the permit, uploads required documents, and submits work completion details."
+        },
+        {
+          "step": 6,
+          "role": "Energy Isolator",
+          "title": "Restoration",
+          "description": "Handles energy restoration after work completion."
+        },
+        {
+          "step": 7,
+          "role": "Closure",
+          "title": "Final Closure",
+          "description": "Completes the restoration workflow and closes the permit."
+        }
+      ],
       "features": [
-        "Multi-step conditional form engine with per-building, per-role, per-application-type workflows",
-        "Stripe payment gateway integration — invoices, tax rates (New York and New Jersey), refunds, and webhook handling",
-        "PandaDoc e-signature integration — document generation, token mapping, embedded signing, webhook lifecycle",
-        "OneApp credit and background screening — screening initiation, PDF retrieval, and webhook processing",
-        "AWS S3 document storage with pre-signed URL generation for secure file access",
-        "Role-based access control with 7 user roles: Applicant, Co-Applicant, Guarantor, Applicant Broker, Owner Broker, Property Manager, Board Member",
-        "Role-switching — brokers and property managers can act on behalf of deal parties",
-        "Full audit trail logging every user action to a UserActivity table with timestamps and IP addresses",
-        "SendGrid transactional email notifications for invitations, board decisions, and application status changes",
-        "Real-time broadcasting via Pusher for live application status updates",
-        "Application completion percentage tracking via async background jobs",
-        "Board package PDF generation and financial summary document upload to PandaDoc"
+        "Multi-stage Permit-to-Work lifecycle from request through isolation, verification, restoration, and closure",
+        "Role-specific screens for Resolvers, Managers, Energy Isolators, and Safety Officers",
+        "REST API-backed permit status and approval transitions",
+        "Permit PDF generation, document uploads, and work completion submissions",
+        "Energy isolation verification, safety checks, and restoration steps",
+        "AI-assisted PPE validation as a workflow safety capability",
+        "Reusable React Native components for consistent mobile screens"
       ],
       "highlights": [
-        "End-to-end Stripe integration handling invoices, taxes, refunds, and idempotent webhook processing",
-        "PandaDoc document lifecycle — generation, section upload, embedded signing, and signed document archival to S3",
-        "Conducted and implemented a comprehensive 48-item security, bug, performance, and code quality audit",
-        "Replaced an eval()-based RCE vulnerability in the fee calculation engine with a safe recursive descent arithmetic parser",
-        "Implemented HMAC-SHA256 webhook signature verification for both PandaDoc and Stripe webhooks",
-        "Optimized Application cascade soft-delete from N+1 in-memory collection operations to batch SQL UPDATE queries",
-        "Multi-role conditional form system supporting building-specific, application-type-specific workflows"
-      ],
-      "challenges": [
-        "Coordinating a multi-party signing workflow across PandaDoc, AWS S3, and the application database with reliable state tracking",
-        "Building a conditional form engine where visible sections, required fields, and dependent worksheets vary per building, role, and application type",
-        "Securing webhooks from Stripe, PandaDoc, and OneApp with proper signature verification and environment filtering",
-        "Preventing duplicate payment records under concurrent requests using pessimistic DB locking",
-        "Managing a self-referencing ResponseWorksheet tree for nested conditional form sections",
-        "Supporting role-switching (brokers acting as applicants) across the full API and frontend state layers"
-      ],
-      "impact": [
-        "Digitized the entire New York City board package application process for multiple live property buildings",
-        "Reduced manual document handling and email coordination for property management companies",
-        "Enabled applicants, brokers, and property managers to collaborate in a single tracked platform",
-        "Secured payment and document workflows processing real transactions and legally-binding e-signatures",
-        "Hardened production system through a full security audit — eliminating RCE risks, auth gaps, and data exposure vulnerabilities"
+        "Mobile workflow that keeps mandatory PTW stages in sequence across four operational roles",
+        "Role-based navigation so each stakeholder sees the tasks and actions relevant to their stage",
+        "Permit status tracking connected to REST APIs and client-side state management",
+        "Document and completion flows covering permit PDFs, supporting files, and work reports",
+        "Safety screens covering isolation, LOTO verification, restoration, and PPE checks",
+        "Android-focused React Native delivery with reusable components for maintainability"
       ],
       "learnings": [
-        "Designing multi-tenant, multi-role access control systems with granular per-resource authorization",
-        "Integrating and hardening multiple third-party payment and document APIs in a production environment",
-        "Identifying and fixing subtle bugs — race conditions, null pointer paths, and incorrect boolean logic — through systematic auditing",
-        "Optimizing database-heavy operations (cascade deletes, N+1 queries) for production scale",
-        "Building conditional form workflows driven entirely by database configuration rather than hardcoded logic"
+        "Designing mobile workflows where later stages must wait on earlier approvals and safety checks",
+        "Building role-specific React Native screens without duplicating shared permit components",
+        "Keeping permit status, documents, and approval actions consistent across API updates",
+        "Presenting industrial safety steps clearly enough for field use on Android devices"
+      ],
+      "impact": [
+        "Digitized the Permit-to-Work lifecycle from initiation through closure inside a mobile workflow",
+        "Gave each operational role a defined set of screens, actions, and handoff points",
+        "Brought isolation, LOTO verification, restoration, and PPE checks into the same permit journey",
+        "Made permit documents and work completion submissions part of the digital process"
       ]
     },
     {

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#1A2332"/>
+  <circle cx="1080" cy="90" r="180" fill="#D6A15C" opacity="0.08"/>
+  <circle cx="80" cy="680" r="160" fill="#D6A15C" opacity="0.06"/>
+
+  <g transform="translate(120 70)">
+    <rect width="300" height="610" rx="36" fill="#F3F0EA"/>
+    <rect x="10" y="10" width="280" height="590" rx="28" fill="#101820"/>
+    <rect x="110" y="22" width="80" height="10" rx="5" fill="#1A2332"/>
+    <text x="30" y="70" fill="#D6A15C" font-family="Plus Jakarta Sans, Arial" font-size="12" font-weight="700">PERMIT-TO-WORK</text>
+    <text x="30" y="98" fill="#ffffff" font-family="Plus Jakarta Sans, Arial" font-size="22" font-weight="700">Continuum Energy</text>
+    <rect x="30" y="120" width="240" height="88" rx="14" fill="#1A2332"/>
+    <text x="46" y="148" fill="#D6A15C" font-family="Inter, Arial" font-size="12" font-weight="600">PTW-2048 · In review</text>
+    <text x="46" y="172" fill="#ffffff" font-family="Inter, Arial" font-size="14">Hot work · Unit B</text>
+    <text x="46" y="192" fill="#ffffff" opacity="0.55" font-family="Inter, Arial" font-size="12">Awaiting manager approval</text>
+    <rect x="30" y="222" width="240" height="72" rx="14" fill="#1A2332"/>
+    <text x="46" y="250" fill="#ffffff" font-family="Inter, Arial" font-size="14">Isolation pending</text>
+    <text x="46" y="272" fill="#ffffff" opacity="0.55" font-family="Inter, Arial" font-size="12">Energy Isolator queue</text>
+    <rect x="30" y="308" width="240" height="72" rx="14" fill="#1A2332"/>
+    <text x="46" y="336" fill="#ffffff" font-family="Inter, Arial" font-size="14">LOTO verification</text>
+    <text x="46" y="358" fill="#ffffff" opacity="0.55" font-family="Inter, Arial" font-size="12">Safety Officer checks</text>
+    <rect x="30" y="500" width="240" height="48" rx="24" fill="#D6A15C"/>
+    <text x="78" y="530" fill="#1A2332" font-family="Plus Jakarta Sans, Arial" font-size="14" font-weight="700">Open permit flow</text>
+  </g>
+
+  <g transform="translate(470 140)">
+    <rect width="620" height="470" rx="28" fill="#F3F0EA"/>
+    <rect x="36" y="36" width="180" height="14" rx="7" fill="#1A2332" opacity="0.85"/>
+    <rect x="36" y="62" width="280" height="10" rx="5" fill="#1A2332" opacity="0.3"/>
+    <g transform="translate(36 110)">
+      <rect width="250" height="140" rx="18" fill="#1A2332"/>
+      <text x="24" y="48" fill="#D6A15C" font-family="Plus Jakarta Sans, Arial" font-size="13" font-weight="700">WORKFLOW</text>
+      <text x="24" y="80" fill="#ffffff" font-family="Plus Jakarta Sans, Arial" font-size="20" font-weight="700">7-stage PTW</text>
+      <text x="24" y="108" fill="#ffffff" opacity="0.65" font-family="Inter, Arial" font-size="13">Request to closure</text>
+    </g>
+    <g transform="translate(306 110)">
+      <rect width="278" height="140" rx="18" fill="#ffffff" stroke="#1A2332" stroke-opacity="0.08"/>
+      <text x="24" y="48" fill="#D6A15C" font-family="Plus Jakarta Sans, Arial" font-size="13" font-weight="700">SAFETY</text>
+      <text x="24" y="80" fill="#1A2332" font-family="Plus Jakarta Sans, Arial" font-size="20" font-weight="700">PPE validation</text>
+      <text x="24" y="108" fill="#1A2332" opacity="0.6" font-family="Inter, Arial" font-size="13">AI-assisted checks</text>
+    </g>
+    <g transform="translate(36 270)">
+      <rect width="548" height="150" rx="18" fill="#ffffff"/>
+      <circle cx="48" cy="48" r="16" fill="#D6A15C"/>
+      <text x="80" y="54" fill="#1A2332" font-family="Plus Jakarta Sans, Arial" font-size="16" font-weight="700">Resolver · Manager · Isolator · Safety</text>
+      <text x="80" y="86" fill="#1A2332" opacity="0.65" font-family="Inter, Arial" font-size="14">Role-based screens for industrial permit operations</text>
+      <rect x="80" y="104" width="140" height="10" rx="5" fill="#1A2332" opacity="0.12"/>
+      <rect x="232" y="104" width="90" height="10" rx="5" fill="#D6A15C" opacity="0.5"/>
+    </g>
+  </g>
+
+  <rect x="40" y="700" width="280" height="28" rx="14" fill="#D6A15C"/>
+  <text x="56" y="719" fill="#1A2332" font-family="Plus Jakarta Sans, Arial" font-size="12" font-weight="700">PLACEHOLDER · SCREENSHOT SLOT</text>
+</svg>

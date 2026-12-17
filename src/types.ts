@@ -30,6 +30,18 @@ export type Service = {
   outcomes: string[];
 };
 
+export type ProjectDetailItem = {
+  title: string;
+  description: string;
+};
+
+export type ProjectWorkflowStep = {
+  step: number;
+  role: string;
+  title: string;
+  description: string;
+};
+
 export type Project = {
   id: string;
   order?: number;
@@ -48,6 +60,10 @@ export type Project = {
   features?: string[];
   highlights?: string[];
   challenges?: string[];
+  challengeItems?: ProjectDetailItem[];
+  solutionItems?: ProjectDetailItem[];
+  workflow?: ProjectWorkflowStep[];
+  imageNote?: string;
   impact?: string[];
   learnings?: string[];
 };

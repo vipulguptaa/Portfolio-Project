@@ -318,8 +318,8 @@
   "testimonials": [
     {
       "id": "t1",
-      "text": "Vipul built a very robust real estate board package platform for our operations. The custom conditional forms and secure payment systems work flawlessly, and his security audit saved us from critical vulnerabilities.",
-      "projectId": "urbanlogic-cms"
+      "text": "Continuum Energy needed a Permit-to-Work mobile flow that kept Resolvers, Managers, Energy Isolators, and Safety Officers on the correct approval and safety stages. The React Native screens, REST-backed status updates, and document handoffs made that industrial workflow easier to follow.",
+      "projectId": "continuum-energy"
     },
     {
       "id": "t2",
