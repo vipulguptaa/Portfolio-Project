@@ -334,6 +334,163 @@
       ]
     },
     {
+      "id": "hycoinz",
+      "order": 2,
+      "category": "website",
+      "image": "/images/projects/hycoinz_home.jpg",
+      "gallery": [
+        "/images/projects/hycoinz_shop.jpg",
+        "/images/projects/hycoinz_ai_kids.jpg",
+        "/images/projects/hycoinz_education.jpg",
+        "/images/projects/hycoinz_gallery.jpg"
+      ],
+      "title": "HYCOINZ — Multi-Business Company Website & Storefront",
+      "live_url": "https://www.hycoinz.com/",
+      "is_public": true,
+      "summary": "A React website and storefront for a company running hotel consulting, AI training for kids, and K7 learning materials, with a shared shop, cart drawer, multi-step checkout, gallery, and EmailJS contact form.",
+      "content": "HYCOINZ is the company website for a business that runs three verticals under one brand: Hotel & Hospitality Consulting, AI Training for Kids, and K7 AI-based learning materials. The company lists offices in New Delhi, Mumbai, and Edmonton, Canada.\n\nThe site speaks to three different audiences: hotel owners and procurement teams, parents, and schools. Each vertical has its own landing page with a hero, stats, a services or programs grid, a four-product mini shop, and testimonials. The home page ties them together with a hero carousel, business cards, and shared calls to action.\n\nA shared e-commerce store lists 25 products across hotel supplies and education resources, mixing physical items sold per set, piece, or bulk pack with digital subscriptions and test packs. Visitors can filter by category, search, price range, and product type, sort results, and switch between grid and list views.\n\nThe cart is shared across every page that sells something. Adding an item updates the header badge and the button label, and a slide-out drawer handles quantities, removal, and clearing. Checkout runs as a modal stepper from delivery address to order review, payment method, and confirmation, with required-field checks and a shipping rule.\n\nI built the frontend of the site as a single-page React application: the page layouts for home, the three business verticals, About, Gallery, and Contact, plus the shop, cart, checkout, routing, and the EmailJS contact form. Figures such as hotels served or students trained are the company's own marketing claims and are not presented here as measured results.",
+      "tags": [
+        "Corporate Website",
+        "React",
+        "E-Commerce",
+        "Hospitality",
+        "EdTech"
+      ],
+      "stack": [
+        "React",
+        "React Router",
+        "Vite",
+        "EmailJS",
+        "CSS-in-JS",
+        "Google Fonts"
+      ],
+      "imageNote": "Note: Screenshots captured from the live HYCOINZ website at desktop width. Product images on the site are stock photography.",
+      "problem": "One company, three very different businesses. Hotel buyers, parents, and schools each needed their own story and offers, while still landing on one trusted brand with a single shop, cart, and contact channel.",
+      "solution": "A React single-page app with a dedicated landing page per vertical, a shared storefront with layered filters, one cart state that drives every Add to Cart button and the header badge, a modal checkout stepper, and a contact form that sends email directly from the browser through EmailJS.",
+      "challengeItems": [
+        {
+          "title": "One brand, three audiences",
+          "description": "Hospitality consulting, kids' AI programs, and K7 learning materials needed separate journeys and calls to action without the navigation becoming crowded or the pages repeating each other."
+        },
+        {
+          "title": "A mixed product catalog",
+          "description": "The store combines physical bulk supplies priced per set, piece, or 5 kg pack with digital subscriptions and test packs, so filtering and price labels had to work for both."
+        },
+        {
+          "title": "Cart state across many pages",
+          "description": "Products can be added from the main shop and from the mini shops on each vertical page, and the header badge, button labels, drawer, and cart page all had to stay in sync."
+        },
+        {
+          "title": "A multi-step checkout in the browser",
+          "description": "Checkout needed address validation, an order review, a payment-method choice, a shipping rule, and a confirmation screen, all inside one modal."
+        },
+        {
+          "title": "Responsive, content-heavy layouts",
+          "description": "Hero carousels, stat strips, card grids, a grade-coverage table, a filter sidebar, and modals all had to hold up from wide desktop screens down to phones."
+        },
+        {
+          "title": "Contact delivery without a backend",
+          "description": "Enquiries from hotel clients, parents, and schools had to reach the team by email without a dedicated server."
+        }
+      ],
+      "solutionItems": [
+        {
+          "title": "Dedicated vertical landing pages",
+          "description": "Each business got its own route and page structure, reachable from a Businesses dropdown, with a consistent pattern of hero, stats, services, mini shop, and testimonials."
+        },
+        {
+          "title": "Layered shop filtering",
+          "description": "Category tabs, text search, a price-range slider, and physical or digital toggles combine on one product list, with sorting, grid and list views, and a Hide Filters control."
+        },
+        {
+          "title": "Single shared cart state",
+          "description": "Cart state lives at the app root and is passed to the drawer, the shop, the vertical mini shops, the cart page, and checkout, so every view reads from the same items."
+        },
+        {
+          "title": "Modal checkout stepper",
+          "description": "Checkout moves from address to review, payment, and confirmation. Continue stays disabled until required fields are filled, and shipping is free above a set order value."
+        },
+        {
+          "title": "Responsive layouts",
+          "description": "Media-query breakpoints collapse navigation into a hamburger menu, turn the shop filters into an overlay panel, and reflow grids so pages do not scroll sideways on a 390px phone."
+        },
+        {
+          "title": "EmailJS contact form",
+          "description": "The contact form collects name, email, area of interest, and message, then sends it through the EmailJS browser SDK with readable error messages on failure."
+        }
+      ],
+      "workflowIntro": "A visitor picks a business vertical, explores its offers, and moves into the shared shop, cart, and contact flow.",
+      "workflow": [
+        {
+          "step": 1,
+          "role": "Visitor",
+          "title": "Land on the home page",
+          "description": "Browse the hero carousel and pick one of the three business cards."
+        },
+        {
+          "step": 2,
+          "role": "Visitor",
+          "title": "Explore a business vertical",
+          "description": "Open Hotel Consulting, AI for Kids, or K7 EduSheets to see services, programs, and testimonials."
+        },
+        {
+          "step": 3,
+          "role": "Buyer",
+          "title": "Browse and filter the shop",
+          "description": "Filter by category, search, price, and product type, then sort or switch views."
+        },
+        {
+          "step": 4,
+          "role": "Buyer",
+          "title": "Manage the cart",
+          "description": "Add products from the shop or a vertical page and adjust quantities in the cart drawer."
+        },
+        {
+          "step": 5,
+          "role": "Buyer",
+          "title": "Complete checkout",
+          "description": "Enter a delivery address, review the order, choose a payment method, and see the confirmation."
+        },
+        {
+          "step": 6,
+          "role": "Client",
+          "title": "Get in touch",
+          "description": "Send an enquiry through the contact form or browse the gallery of past work."
+        }
+      ],
+      "features": [
+        "Home page hero carousel with arrows and slide indicators",
+        "Three vertical landing pages with services, programs, stats, and mini shops",
+        "Businesses dropdown, sticky header with cart badge, and mobile hamburger menu",
+        "25-product store with category tabs, search, price slider, and product-type filters",
+        "Sorting plus grid and list views with discount and best-seller badges",
+        "Slide-out cart drawer with quantity controls, remove, and clear all",
+        "Modal checkout: address, review, payment method, and confirmation",
+        "Filterable gallery across hospitality, AI training, and education",
+        "Contact form with interest selector sent through EmailJS",
+        "Privacy, terms, and refund pages with a catch-all redirect for unknown routes"
+      ],
+      "highlights": [
+        "One codebase presenting three distinct businesses under a single brand",
+        "Shared cart state keeping every Add to Cart button and the header badge in sync",
+        "Client-side checkout stepper with validation and a shipping rule",
+        "Responsive layouts with no horizontal overflow on phone widths",
+        "Serverless contact delivery through EmailJS"
+      ],
+      "learnings": [
+        "Lifting cart state to the app root keeps every buying surface consistent without a state library.",
+        "Combining several filters on one list works best when each filter is a simple, independent condition.",
+        "Multi-brand sites stay navigable when every vertical page follows the same section rhythm.",
+        "Icon-only buttons and form fields need accessible names and labels from the start."
+      ],
+      "impact": [
+        "Gives each business vertical its own landing page under one brand",
+        "Lets visitors browse, filter, and add hotel and education products from any page",
+        "Provides a guided checkout flow from address to confirmation",
+        "Routes enquiries from hotel clients, parents, and schools straight to email"
+      ]
+    },
+    {
       "id": "expresstrackers-website",
       "order": 2,
       "category": "website",
@@ -396,6 +553,142 @@
         "Writing semantic, accessible HTML without relying on frameworks",
         "Structuring multi-service content for fast comprehension by non-technical business audiences",
         "Building fully responsive layouts with pure CSS across device sizes"
+      ]
+    },
+    {
+      "id": "rr-sabhagriha",
+      "order": 2,
+      "category": "website",
+      "image": "/images/projects/rr_sabhagriha_home.jpg",
+      "gallery": [
+        "/images/projects/rr_sabhagriha_wedding.jpg",
+        "/images/projects/rr_sabhagriha_services.jpg",
+        "/images/projects/rr_sabhagriha_decoration.jpg",
+        "/images/projects/rr_sabhagriha_contact.jpg"
+      ],
+      "title": "R.R. Sabhagriha — Banquet Venue Website & Local SEO Refresh",
+      "live_url": "https://rrsabhagrihabanquet.com/",
+      "is_public": true,
+      "summary": "A business website for a centrally air-conditioned banquet venue in Mulund East, Mumbai. I refreshed its local-SEO service pages, homepage, and decoration gallery on top of the existing Bootstrap site.",
+      "content": "R.R. Sabhagriha is a banquet and event venue in Mulund East, Mumbai, maintained and managed by Asmi Hospitality and S.K. Events. The website presents the venue for weddings, receptions, birthday parties, corporate events, conferences, and exhibitions, and highlights its pillar-less, centrally air-conditioned hall, catering, décor services, and car parking.\n\nThe site is a static multi-page website built with Bootstrap 4 and jQuery. It has a homepage carousel, About and Services pages, a decoration gallery with a lightbox, a contact page with an enquiry form and Google Maps embed, and 21 service pages that each target a local search phrase such as Wedding Venues, AC Banquet Hall, Conference Hall, or Banquet Hall for Mehendi Ceremony.\n\nThe original website was built by Brand Bucket Softtech. My work was a 2026 refresh of the existing site: I rewrote the service pages for weddings, parties, rental, AC and veg banquet halls, mehendi ceremonies, conference halls, banquet facilities, and children's parties with clear location-focused titles, single meta descriptions, and new copy that names the neighbourhoods the venue serves. I also updated the homepage and the decoration gallery.\n\nThe refresh kept the existing template, navigation, and styling intact, so the updated pages sit alongside the rest of the site without a redesign. Venue details such as hall area and guest capacity are the venue's own figures and are not presented here as verified results.",
+      "tags": [
+        "Business Website",
+        "Hospitality",
+        "Local SEO",
+        "Bootstrap",
+        "Content Update"
+      ],
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "Bootstrap 4",
+        "jQuery",
+        "Owl Carousel",
+        "Fancybox",
+        "WOW.js",
+        "PHP Mail"
+      ],
+      "imageNote": "Note: Screenshots captured from the live R.R. Sabhagriha website at desktop width. Photos show the venue's own event setups.",
+      "problem": "The venue competes for local searches across Mulund and nearby areas, but many of its service pages relied on long, keyword-stuffed titles and repeated meta tags. Those pages read poorly in search results and gave visitors little reason to enquire.",
+      "solution": "A focused refresh of the existing Bootstrap site: service pages rewritten with clean location-focused titles, single meta descriptions, and readable copy for each event type, plus an updated homepage and decoration gallery, all within the original template.",
+      "challengeItems": [
+        {
+          "title": "Keyword-stuffed page metadata",
+          "description": "Older service pages carried long comma-separated titles and around ten repeated description tags, which made search listings hard to read."
+        },
+        {
+          "title": "Many similar service pages",
+          "description": "Twenty-one service pages covered overlapping topics such as banquet halls, wedding venues, and conference halls, so each needed its own clear focus."
+        },
+        {
+          "title": "Reaching nearby neighbourhoods",
+          "description": "The venue draws guests from Mulund, Nahur, Bhandup, Vikhroli, Ghatkopar, Thane, Airoli, and Kharghar, and the copy needed to reflect that naturally."
+        },
+        {
+          "title": "Working inside an existing template",
+          "description": "Changes had to fit the original Bootstrap 4 and jQuery template, shared header, sidebar, and footer without breaking layouts or navigation."
+        },
+        {
+          "title": "A large photo gallery",
+          "description": "The decoration page presents around 136 venue and décor photos in a lightbox, so updates had to keep the gallery usable and visually consistent."
+        }
+      ],
+      "solutionItems": [
+        {
+          "title": "Clean, location-focused titles",
+          "description": "Refreshed service pages use one readable title such as Wedding Venues in Mulund | R.R. Sabhagriha, with the service and area up front."
+        },
+        {
+          "title": "One meta description per page",
+          "description": "Each refreshed page has a single, specific description in place of repeated tags."
+        },
+        {
+          "title": "Rewritten service copy",
+          "description": "Service pages explain each event type in plain language and mention the neighbourhoods the venue serves."
+        },
+        {
+          "title": "Template-safe updates",
+          "description": "All changes reuse the existing page structure, banner, services sidebar, and footer, so refreshed pages stay consistent with the rest of the site."
+        },
+        {
+          "title": "Homepage and gallery refresh",
+          "description": "The homepage content and the Fancybox decoration gallery were updated to present the venue's current setups."
+        }
+      ],
+      "workflowIntro": "A visitor discovers a service page through local search, explores the venue, and moves to an enquiry.",
+      "workflow": [
+        {
+          "step": 1,
+          "role": "Visitor",
+          "title": "Find the venue in search",
+          "description": "Land on a service page such as Wedding Venues in Mulund from a local search."
+        },
+        {
+          "step": 2,
+          "role": "Visitor",
+          "title": "Read about the service",
+          "description": "Review the event type, venue facilities, and the areas the venue serves."
+        },
+        {
+          "step": 3,
+          "role": "Visitor",
+          "title": "Explore the venue",
+          "description": "Browse the homepage carousel, the Services timeline, and the decoration gallery."
+        },
+        {
+          "step": 4,
+          "role": "Customer",
+          "title": "Send an enquiry",
+          "description": "Call, use the floating enquiry button, or submit the contact form with the event type."
+        }
+      ],
+      "features": [
+        "Homepage carousel with venue highlights for location, food, parking, and air-conditioning",
+        "About page with mission, vision, and why-choose-us tabs",
+        "Services timeline for weddings, corporate events, receptions, and birthday parties",
+        "21 service pages targeting local event and venue searches",
+        "Decoration gallery of venue and décor photos with a lightbox viewer",
+        "Contact page with enquiry form, event-type selector, Google Maps, and click-to-call",
+        "Floating enquiry button on every page",
+        "Responsive Bootstrap layout with a mobile hamburger menu"
+      ],
+      "highlights": [
+        "Local-SEO refresh of existing service pages without a redesign",
+        "Readable, location-focused titles and single meta descriptions on refreshed pages",
+        "Updated homepage and decoration gallery",
+        "Changes kept consistent with the original Bootstrap template"
+      ],
+      "learnings": [
+        "Clear, single-purpose titles read better in search results than long keyword lists.",
+        "Overlapping service pages each need a distinct angle to be worth having.",
+        "Working inside an existing template means matching its structure before adding anything new.",
+        "Local copy works best when neighbourhood names appear naturally in the content."
+      ],
+      "impact": [
+        "Gives each refreshed service page a clear, readable search listing",
+        "Presents the venue's event types and service areas in plain language",
+        "Keeps the homepage and gallery current with the venue's setups",
+        "Leaves a consistent site that the venue can keep extending page by page"
       ]
     },
     {
