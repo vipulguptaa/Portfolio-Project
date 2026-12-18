@@ -93,6 +93,7 @@
           "description": "Developed reusable React Native components and organized application screens for maintainability and a consistent user experience."
         }
       ],
+      "workflowIntro": "Each permit moves through a fixed sequence of roles and safety stages, from initiation through restoration and final closure.",
       "workflow": [
         {
           "step": 1,
@@ -165,6 +166,171 @@
         "Gave each operational role a defined set of screens, actions, and handoff points",
         "Brought isolation, LOTO verification, restoration, and PPE checks into the same permit journey",
         "Made permit documents and work completion submissions part of the digital process"
+      ]
+    },
+    {
+      "id": "bot-junior",
+      "order": 2,
+      "category": "website",
+      "image": "/images/projects/bot_junior_main.svg",
+      "gallery": [
+        "/images/projects/bot_junior_catalog.svg",
+        "/images/projects/bot_junior_worksheets.svg",
+        "/images/projects/bot_junior_shop.svg"
+      ],
+      "title": "Bot Junior — Children's Learning Website",
+      "live_url": "https://www.botjunior.com/",
+      "is_public": true,
+      "summary": "A public learning website where families can browse worksheets by subject, grade, and topic, open free sheets, add bundles to a cart, and use account, contact, and question-paper screens.",
+      "content": "Bot Junior is a public education website for children. The homepage presents worksheet browsing, AI practice, competitive-exam preparation, values content, and a shop. Privacy and terms pages name the organization as M/S BOTJUNIOR EDUCATIONS and the legal entity as Hycoinz.\n\nThe main learning path runs from a subject to a grade, then to a topic, and then to a worksheet list. Mathematics currently lists Kindergarten through Grade 6. Kindergarten Mathematics then opens topics such as Addition and Subtraction, Basic Fractions, Measurement, Numbers and Counting, and Shapes and Patterns. English, Vocabulary, and Social Science grade lists observed on the live site stop at Grade 5. Science starts at Grade 1 and also stops at Grade 5.\n\nWorksheet pages separate free sheets from locked sheets. A free sheet can be opened as a PDF. A locked sheet shows a dialog that asks the visitor to buy the bundle. Bundle cards show a one-year validity label, a struck-through price, Add to Cart, and Buy Now.\n\nThe same site includes login, registration, password reset, a product grid with filters, a cart, a three-step checkout, a Razorpay payment page, a custom question-paper form, AI For Junior, Ethics and Values, competitive-exam listings, SDG information, and student and teacher SDG surveys.\n\nThis case study is based on the live website. The frontend focus is the public experience a visitor can use: catalog navigation, worksheet states, cart and checkout screens, account forms, and the question-paper flow. Site claims such as 10,000+ worksheets and parent counts are presented as on-site marketing copy. They were not treated as independently verified results.\n\nThe live product also shows unfinished or mismatched flows. Bundle actions can open a product page titled Kids Fashion Cloth. Cart prices do not always match the bundle card. Checkout confirmation does not reflect the worksheet cart. Generate AI Question Paper ends on a placeholder message. Those gaps are part of the case study because they are visible on the public site.",
+      "tags": [
+        "Education",
+        "React",
+        "Worksheets",
+        "E-Commerce",
+        "Frontend"
+      ],
+      "stack": [
+        "React",
+        "React Router",
+        "Axios",
+        "Easy Peasy",
+        "React Toastify",
+        "Lenis",
+        "jQuery",
+        "Razorpay Checkout"
+      ],
+      "imageNote": "Note: The images above are design-system placeholders for this case study. They are not live Bot Junior screenshots and do not contain real learner or customer data.",
+      "problem": "A parent or learner needs a clear path from a subject to a usable worksheet, plus a way to buy a bundle, create an account, or request a custom practice paper. The public site has to keep catalog steps, prices, cart contents, and checkout confirmation consistent enough for that journey.",
+      "solution": "The live site already provides the main frontend structure: subject and topic navigation, grade and topic pages, free and locked worksheet states, bundle cards, a filterable product grid, a cart, checkout screens, account forms, and a question-paper form. The case study documents that structure and the points where the live flow still breaks.",
+      "challengeItems": [
+        {
+          "title": "Inconsistent grade coverage",
+          "description": "Homepage and About copy mention Grade 7 and international content up to Grade 12, while the question-paper form stops at Grade 6 and several subject catalogs stop at Grade 5."
+        },
+        {
+          "title": "Bundle actions open the wrong product",
+          "description": "Buy Bundle from a locked worksheet opened a product page titled Kids Fashion Cloth, with SKU CID-undefined, a ₹100.00 price, and no product image."
+        },
+        {
+          "title": "Prices do not stay consistent",
+          "description": "Worksheet bundle cards use rupees. Product-grid cards use dollars. The Kindergarten Mathematics bundle was listed at ₹149 on the category page and appeared in the cart at ₹100.00."
+        },
+        {
+          "title": "Checkout confirmation does not match the cart",
+          "description": "Checkout can be opened without login. Confirmation showed placeholder copy and an order for Drawing and Dancing at $69.00, which did not match the worksheet bundles in the cart."
+        },
+        {
+          "title": "Question-paper generation stops early",
+          "description": "The form collects grade and subject counts, then asks the visitor to split questions into MCQs and brief questions. Generate AI Question Paper showed a placeholder alert and did not produce a paper."
+        },
+        {
+          "title": "Content and destination gaps",
+          "description": "Competitive-exam descriptions reuse values copy, Download had no visible result, free worksheet PDFs opened during review did not show worksheet questions, and several linked pages return a 404."
+        }
+      ],
+      "solutionItems": [
+        {
+          "title": "Subject, grade, and topic catalog",
+          "description": "The menu lists subjects and can expand topics. Menu search for addition returned matching category links. Mathematics opens grade cards, and a grade opens topic cards."
+        },
+        {
+          "title": "Free and locked worksheet states",
+          "description": "Worksheet lists mark free sheets for view and download, and locked sheets with a bundle prompt. A locked sheet opens a dialog with Buy Bundle and Maybe Later."
+        },
+        {
+          "title": "Bundle cart flow",
+          "description": "Bundle cards and grade-card Buy Now can add an item to the cart. The cart shows SKU, quantity, subtotal, free shipping, and a checkout action."
+        },
+        {
+          "title": "Filterable product grid",
+          "description": "The shop grid shows product counts, subject and sort controls, page size, gender, age, and price filters. Choosing Mathematics switches the grid to grade cards."
+        },
+        {
+          "title": "Account and form screens",
+          "description": "Login, registration, and password reset pages are available. Profile, orders, and subscription routes redirect to login when the visitor is not signed in. Required fields block empty submits."
+        },
+        {
+          "title": "Supporting learning pages",
+          "description": "The site includes AI For Junior, Ethics and Values, competitive-exam listings, SDG information, student and teacher surveys, contact details, and a Mumbai office map."
+        }
+      ],
+      "workflowIntro": "A visitor moves from the public catalog into worksheets, cart, and the supporting account and practice screens.",
+      "workflow": [
+        {
+          "step": 1,
+          "role": "Visitor",
+          "title": "Find a subject or topic",
+          "description": "Open the menu, choose a subject, or search for a topic such as addition."
+        },
+        {
+          "step": 2,
+          "role": "Learner",
+          "title": "Choose a grade",
+          "description": "Open a subject page and select a grade card to see the topics for that grade."
+        },
+        {
+          "step": 3,
+          "role": "Learner",
+          "title": "Open a worksheet list",
+          "description": "Choose a topic to see free sheets and locked sheets for that topic."
+        },
+        {
+          "step": 4,
+          "role": "Learner",
+          "title": "View a free sheet or unlock prompt",
+          "description": "A free sheet can be opened as a PDF. A locked sheet asks the visitor to buy the bundle."
+        },
+        {
+          "step": 5,
+          "role": "Buyer",
+          "title": "Add a bundle and review the cart",
+          "description": "Add to Cart or Buy Now places a bundle in the cart, where quantity, SKU, and subtotal are shown."
+        },
+        {
+          "step": 6,
+          "role": "Buyer",
+          "title": "Continue through checkout",
+          "description": "Checkout collects billing details, then offers card, PayPal, cash on delivery, and reward-point options. Confirmation is a separate screen."
+        },
+        {
+          "step": 7,
+          "role": "Parent",
+          "title": "Use account, contact, or practice tools",
+          "description": "The same site offers login, registration, contact, AI program information, and the custom question-paper form."
+        }
+      ],
+      "features": [
+        "Subject menu with expandable topics and menu search that returns category links",
+        "Grade and topic browsing, including Kindergarten through Grade 6 for Mathematics",
+        "Free worksheet view and download controls, plus locked sheets with a bundle prompt",
+        "Bundle cards with one-year validity, struck-through pricing, Add to Cart, and Buy Now",
+        "Product grid with subject, sort, page size, gender, age, and price filters",
+        "Cart with SKU, quantity, subtotal, free shipping, and checkout",
+        "Checkout screens for billing details, payment method, and confirmation",
+        "Login, registration, forgot password, and login redirects for profile pages",
+        "Custom question-paper form with grade and per-subject question counts",
+        "AI For Junior, Ethics and Values, competitive exams, SDG pages, and contact"
+      ],
+      "highlights": [
+        "Public learning catalog organized as subject, grade, topic, and worksheet list",
+        "Clear free and locked worksheet states on topic pages",
+        "Shop, cart, and checkout screens connected to the same public website",
+        "Account pages and required-field checks on login, registration, and checkout",
+        "Question-paper form that carries grade and subject counts into a second step",
+        "Case study written from the live site, including visible product gaps"
+      ],
+      "learnings": [
+        "A catalog journey needs every step to open the matching subject, grade, topic, or product.",
+        "Bundle price, cart line price, header count, and checkout confirmation need to describe the same item.",
+        "Required form fields should stop the next step before an incomplete paper or checkout request continues.",
+        "Public grade claims and the grade lists on catalog and paper forms should describe the same coverage."
+      ],
+      "impact": [
+        "Gives a visitor a public path from subject browsing to a worksheet list",
+        "Lets a visitor add a worksheet bundle to a cart and continue to checkout without signing in first",
+        "Provides account, contact, SDG survey, and question-paper entry points on the same site",
+        "Makes unfinished catalog, pricing, and generation steps visible enough to document as product gaps"
       ]
     },
     {

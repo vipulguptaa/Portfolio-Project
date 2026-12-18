@@ -63,6 +63,7 @@ export type Project = {
   challengeItems?: ProjectDetailItem[];
   solutionItems?: ProjectDetailItem[];
   workflow?: ProjectWorkflowStep[];
+  workflowIntro?: string;
   imageNote?: string;
   impact?: string[];
   learnings?: string[];

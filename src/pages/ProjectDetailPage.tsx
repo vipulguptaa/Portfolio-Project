@@ -295,8 +295,8 @@ export default function ProjectDetailPage() {
                 Application <span className="text-yellow italic font-normal">Workflow</span>
               </h2>
               <p className="font-body text-[17px] text-green/75 leading-relaxed max-w-3xl mb-12">
-                Each permit moves through a fixed sequence of roles and safety stages, from initiation
-                through restoration and final closure.
+                {item.workflowIntro ??
+                  'Each journey follows a fixed sequence, from the first screen through the later stages of the flow.'}
               </p>
             </ScrollReveal>
 
