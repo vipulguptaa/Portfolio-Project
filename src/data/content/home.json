@@ -156,12 +156,12 @@
   ],
   "skillsRow1": [
     {
-      "icon": "code_blocks",
-      "label": "PHP"
-    },
-    {
       "icon": "data_object",
       "label": "JavaScript"
+    },
+    {
+      "icon": "code",
+      "label": "TypeScript"
     },
     {
       "icon": "language",
@@ -172,32 +172,28 @@
       "label": "Tailwind CSS"
     },
     {
-      "icon": "database",
-      "label": "PgSQL"
-    },
-    {
-      "icon": "layers",
-      "label": "Laravel"
-    },
-    {
-      "icon": "web",
-      "label": "WordPress"
-    },
-    {
-      "icon": "view_quilt",
-      "label": "Livewire"
+      "icon": "grid_view",
+      "label": "Bootstrap"
     },
     {
       "icon": "code",
       "label": "React"
     },
     {
-      "icon": "terminal",
-      "label": "Node.js"
+      "icon": "phone_iphone",
+      "label": "React Native"
     },
     {
-      "icon": "terminal",
-      "label": "NativePHP"
+      "icon": "alt_route",
+      "label": "React Router"
+    },
+    {
+      "icon": "code_blocks",
+      "label": "PHP"
+    },
+    {
+      "icon": "database",
+      "label": "PgSQL"
     },
     {
       "icon": "api",
@@ -218,12 +214,12 @@
       "label": "REST APIs"
     },
     {
-      "icon": "task_alt",
-      "label": "JIRA"
+      "icon": "forward_to_inbox",
+      "label": "EmailJS"
     },
     {
-      "icon": "chat",
-      "label": "Slack"
+      "icon": "public",
+      "label": "Netlify"
     },
     {
       "icon": "phone_android",
@@ -252,10 +248,6 @@
     {
       "icon": "payments",
       "label": "Stripe & Razorpay"
-    },
-    {
-      "icon": "route",
-      "label": "n8n"
     }
   ],
   "services": [
