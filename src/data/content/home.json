@@ -26,25 +26,25 @@
     "about": {
       "lead": "About",
       "nameHighlight": "Vipul Gupta",
-      "body_paragraph1": "I build software that solves real problems. As a Software Engineer at Techap Solutions, I lead end-to-end delivery for agency and startup clients owning everything from database design to deployment and client communication.",
-      "body_paragraph2": "What sets me apart is the range. Web and mobile, frontend to backend, I handle every layer without handing off. Outside my full-time role, I have delivered 10+ freelance projects through referrals alone, helping small businesses move from paper-based operations to fully digital systems.",
-      "body_closing": "If you need an engineer who takes full ownership let's talk.",
+      "body_paragraph1": "I'm a Software Engineer at Techap Solutions in Mumbai, where I've worked since February 2025. I build web and mobile applications for client projects, including a React Native permit-to-work app for Continuum Energy and websites for HYCOINZ and Bot Junior.",
+      "body_paragraph2": "I started with a software development internship at Brand Bucket Softtech (April to November 2024), working on client websites such as Omkar Consultants and R.R. Sabhagriha. Alongside my full-time role, I have also delivered two freelance client projects, including the Samarthya Artificial Limb Centre website.",
+      "body_closing": "If you need a dependable developer for your next web or mobile project, let's talk.",
       "stats": [
         {
           "value": "2+",
           "label": "Years experience"
         },
         {
-          "value": "25+",
-          "label": "Projects delivered"
+          "value": "6",
+          "label": "Portfolio projects"
         },
         {
-          "value": "10+",
-          "label": "Freelance projects"
+          "value": "2",
+          "label": "Freelance clients"
         },
         {
-          "value": "100%",
-          "label": "Referral based"
+          "value": "2",
+          "label": "Companies"
         }
       ],
       "highlights": [
@@ -75,16 +75,16 @@
       ],
       "values": [
         {
-          "title": "Full ownership",
-          "description": "I own the entire lifecycle architecture, development, deployment, and delivery."
+          "title": "Clean, reliable work",
+          "description": "I write readable, maintainable code and check my work carefully before it ships."
         },
         {
           "title": "Outcome focused",
           "description": "I speak to clients in results, not technical jargon."
         },
         {
-          "title": "Referral built",
-          "description": "Every freelance client came through a recommendation no platforms, no pitching."
+          "title": "Always learning",
+          "description": "I keep growing across web and mobile, from React websites to React Native apps."
         }
       ],
       "currently": {
@@ -120,19 +120,19 @@
   },
   "educationItems": [
     {
-      "period": "2019 – 2022",
-      "title": "Thakur College of Science and Commerce",
-      "subtitle": "Bachelor of Computer Science CGPA 8.75 · Mumbai, India"
+      "period": "2020 – 2023",
+      "title": "Ramnarain Ruia Autonomous College",
+      "subtitle": "B.Sc. in Computer Science CGPA 8.85 · Matunga, Mumbai"
     },
     {
-      "period": "2017 – 2019",
-      "title": "B.K.S High School and College of Science",
-      "subtitle": "Higher Secondary Certificate 73.38% · Mumbai, India"
+      "period": "2018 – 2020",
+      "title": "Maharshi Dayanand College",
+      "subtitle": "Higher Secondary Certificate 69.3% · Parel, Mumbai"
     },
     {
-      "period": "2017",
-      "title": "Rosary High School",
-      "subtitle": "Secondary School Certificate 75.40% · Mumbai, India"
+      "period": "2018",
+      "title": "Abhyudaya Nagar Municipal Secondary School",
+      "subtitle": "Secondary School Certificate 78.6% · Mumbai"
     }
   ],
   "certifications": [
@@ -144,14 +144,14 @@
   ],
   "workItems": [
     {
-      "period": "April 2024 – Present",
+      "period": "February 2025 – Present",
       "title": "Software Engineer Techap Solutions",
-      "subtitle": "Borivali, Mumbai · Architecting Laravel CMS platforms and RESTful APIs, optimising database schemas at scale, owning client account relationships, and leading frontend hiring and developer mentorship."
+      "subtitle": "Mumbai · Building client web and mobile applications, including a React Native permit-to-work app for Continuum Energy and websites for HYCOINZ and Bot Junior."
     },
     {
-      "period": "June 2022 – March 2024",
-      "title": "Associate Software Engineer Techap Solutions",
-      "subtitle": "Borivali, Mumbai · Built custom WordPress themes and plugins (including Bedrock setups), delivered WooCommerce and Laravel projects in Agile sprints, and implemented SEO strategies across client websites."
+      "period": "April 2024 – November 2024",
+      "title": "Software Development Intern Brand Bucket Softtech",
+      "subtitle": "Worked on client websites, including Omkar Consultants and R.R. Sabhagriha."
     }
   ],
   "skillsRow1": [
@@ -295,11 +295,11 @@
     },
     {
       "q": "Do you work with small businesses?",
-      "a": "Yes, and it is some of my most rewarding work. Several of my freelance clients were managing their business operations entirely on paper. I built them digital systems, including custom CMS dashboards, inventory tools, and mobile apps, that replaced those workflows completely."
+      "a": "Yes. My freelance work has been for small businesses, such as the Samarthya Artificial Limb Centre website, a product catalogue for a prosthetics and orthotics clinic in Mumbai."
     },
     {
       "q": "What kind of projects do you work on?",
-      "a": "Full-stack web applications, mobile apps, e-commerce storefronts, custom CMS platforms, and REST API integrations. From agency-scale products to small business platforms, I have delivered over 25 projects."
+      "a": "Websites, React web apps, React Native mobile apps, e-commerce storefronts, and REST API integrations. My portfolio covers six projects from my internship, my role at Techap Solutions, and freelance work."
     },
     {
       "q": "How do you manage client projects?",

@@ -115,7 +115,7 @@ export default function ProjectsPage() {
     <>
       <Helmet>
         <title>All Projects | Vipul Portfolio</title>
-        <meta name="description" content="Browse all portfolio projects — web, WordPress, Laravel, and React work." />
+        <meta name="description" content="Browse all portfolio projects — websites, React web apps, and React Native mobile apps." />
       </Helmet>
       
       {/* Premium Redesigned Hero Section */}

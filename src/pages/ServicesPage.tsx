@@ -97,7 +97,7 @@ export default function ServicesPage() {
         <title>All Services | Vipul Portfolio</title>
         <meta
           name="description"
-          content="Web development, WordPress, Laravel + React, and freelance consulting services."
+          content="Web application, mobile app, e-commerce, UI/UX, and API integration services."
         />
       </Helmet>
       
