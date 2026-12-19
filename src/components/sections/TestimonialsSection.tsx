@@ -54,12 +54,15 @@ export function TestimonialsSection() {
   pausedRef.current = paused;
 
   const stride = cardWidth > 0 ? cardWidth + GAP_PX : 0;
+  const canLoop = n > perView;
 
   // Cloned items for infinite loop
-  const extendedTestimonials = [...testimonials, ...testimonials.slice(0, perView)];
+  const extendedTestimonials = canLoop
+    ? [...testimonials, ...testimonials.slice(0, perView)]
+    : testimonials;
 
   useEffect(() => {
-    if (stride <= 0) return;
+    if (stride <= 0 || !canLoop) return;
 
     const ms = testimonialsSettings.autoScrollIntervalMs ?? 3000;
     const pauseHover = testimonialsSettings.pauseOnHover !== false;
@@ -72,7 +75,7 @@ export function TestimonialsSection() {
     }, ms);
 
     return () => window.clearInterval(tick);
-  }, [stride, perView]);
+  }, [stride, perView, canLoop]);
 
   // Handle the infinite loop reset
   useEffect(() => {
@@ -87,7 +90,7 @@ export function TestimonialsSection() {
 
   const pauseHover = testimonialsSettings.pauseOnHover !== false;
   const translateX = start * stride;
-  const dotCount = n;
+  const dotCount = canLoop ? n : 0;
 
   return (
     <section id="testimonials" className="py-20 md:py-24 bg-white" aria-labelledby="testimonials-heading">
@@ -123,7 +126,7 @@ export function TestimonialsSection() {
             aria-label="Client testimonials"
           >
             <div
-              className="flex gap-4 items-stretch"
+              className={`flex gap-4 items-stretch ${canLoop ? '' : 'justify-center'}`}
               style={{
                 transform: cardWidth > 0 ? `translateX(-${translateX}px)` : undefined,
                 transition: isTransitioning ? 'transform 500ms ease-out' : 'none',

@@ -42,22 +42,22 @@ function EcosystemSvg() {
       {/* Central Hub Decorative Pulse ring */}
       <circle cx="250" cy="250" r="42" stroke="#D6A15C" strokeWidth="1" className="opacity-30 animate-ping" style={{ transformOrigin: '250px 250px', animationDuration: '3s' }} />
 
-      {/* Module 1: AI & Analytics (Top) */}
+      {/* Module 1: Frontend (Top) */}
       <g>
         <circle cx="250" cy="90" r="28" fill="#F3F0EA" stroke="#D6A15C" strokeWidth="3" />
         <circle cx="250" cy="90" r="20" fill="#D6A15C" className="opacity-10" />
-        <text x="250" y="90" fontFamily="Material Symbols Outlined" style={{ fontFamily: 'Material Symbols Outlined' }} fontSize="20" fontWeight="bold" fill="#1A2332" textAnchor="middle" dominantBaseline="central" className="material-symbols-outlined select-none">{'\uE65F'}</text>
+        <text x="250" y="90" fontFamily="Material Symbols Outlined" style={{ fontFamily: 'Material Symbols Outlined' }} fontSize="20" fontWeight="bold" fill="#1A2332" textAnchor="middle" dominantBaseline="central" className="material-symbols-outlined select-none">{'\uE051'}</text>
         <rect x="210" y="124" width="80" height="18" rx="9" fill="#1A2332" />
-        <text x="250" y="133" fontFamily="Inter, sans-serif" fontSize="8" fontWeight="bold" fill="#ffffff" textAnchor="middle" dominantBaseline="central" letterSpacing="0.5">INTELLIGENCE</text>
+        <text x="250" y="133" fontFamily="Inter, sans-serif" fontSize="8" fontWeight="bold" fill="#ffffff" textAnchor="middle" dominantBaseline="central" letterSpacing="0.5">FRONTEND</text>
       </g>
 
-      {/* Module 2: SaaS & Products (Left-Top) */}
+      {/* Module 2: Mobile Apps (Left-Top) */}
       <g>
         <circle cx="110" cy="180" r="26" fill="#F3F0EA" stroke="#1A2332" strokeWidth="3" />
         <circle cx="110" cy="180" r="18" fill="#1A2332" className="opacity-5" />
-        <text x="110" y="180" fontFamily="Material Symbols Outlined" style={{ fontFamily: 'Material Symbols Outlined' }} fontSize="20" fontWeight="bold" fill="#1A2332" textAnchor="middle" dominantBaseline="central" className="material-symbols-outlined select-none">{'\uEBA5'}</text>
+        <text x="110" y="180" fontFamily="Material Symbols Outlined" style={{ fontFamily: 'Material Symbols Outlined' }} fontSize="20" fontWeight="bold" fill="#1A2332" textAnchor="middle" dominantBaseline="central" className="material-symbols-outlined select-none">{'\uE32C'}</text>
         <rect x="75" y="212" width="70" height="18" rx="9" fill="#F3F0EA" stroke="#1A2332" strokeWidth="1" />
-        <text x="110" y="221" fontFamily="Inter, sans-serif" fontSize="8" fontWeight="bold" fill="#1A2332" textAnchor="middle" dominantBaseline="central">SAAS & MVP</text>
+        <text x="110" y="221" fontFamily="Inter, sans-serif" fontSize="8" fontWeight="bold" fill="#1A2332" textAnchor="middle" dominantBaseline="central">MOBILE APPS</text>
       </g>
 
       {/* Module 3: Web Apps (Right-Top) */}
@@ -69,22 +69,22 @@ function EcosystemSvg() {
         <text x="390" y="221" fontFamily="Inter, sans-serif" fontSize="8" fontWeight="bold" fill="#1A2332" textAnchor="middle" dominantBaseline="central">CUSTOM WEB</text>
       </g>
 
-      {/* Module 4: Automation (Left-Bottom) */}
+      {/* Module 4: E-commerce (Left-Bottom) */}
       <g>
         <circle cx="160" cy="360" r="26" fill="#F3F0EA" stroke="#1A2332" strokeWidth="3" />
         <circle cx="160" cy="360" r="18" fill="#1A2332" className="opacity-5" />
-        <text x="160" y="360" fontFamily="Material Symbols Outlined" style={{ fontFamily: 'Material Symbols Outlined' }} fontSize="20" fontWeight="bold" fill="#1A2332" textAnchor="middle" dominantBaseline="central" className="material-symbols-outlined select-none">{'\uEACD'}</text>
+        <text x="160" y="360" fontFamily="Material Symbols Outlined" style={{ fontFamily: 'Material Symbols Outlined' }} fontSize="20" fontWeight="bold" fill="#1A2332" textAnchor="middle" dominantBaseline="central" className="material-symbols-outlined select-none">{'\uE8CC'}</text>
         <rect x="120" y="392" width="80" height="18" rx="9" fill="#F3F0EA" stroke="#1A2332" strokeWidth="1" />
-        <text x="160" y="401" fontFamily="Inter, sans-serif" fontSize="8" fontWeight="bold" fill="#1A2332" textAnchor="middle" dominantBaseline="central">AUTOMATIONS</text>
+        <text x="160" y="401" fontFamily="Inter, sans-serif" fontSize="8" fontWeight="bold" fill="#1A2332" textAnchor="middle" dominantBaseline="central">E-COMMERCE</text>
       </g>
 
-      {/* Module 5: Cloud & Infrastructure (Right-Bottom) */}
+      {/* Module 5: REST APIs (Right-Bottom) */}
       <g>
         <circle cx="340" cy="360" r="26" fill="#F3F0EA" stroke="#D6A15C" strokeWidth="3" />
         <circle cx="340" cy="360" r="18" fill="#D6A15C" className="opacity-10" />
-        <text x="340" y="360" fontFamily="Material Symbols Outlined" style={{ fontFamily: 'Material Symbols Outlined' }} fontSize="20" fontWeight="bold" fill="#1A2332" textAnchor="middle" dominantBaseline="central" className="material-symbols-outlined select-none">{'\uE2BD'}</text>
+        <text x="340" y="360" fontFamily="Material Symbols Outlined" style={{ fontFamily: 'Material Symbols Outlined' }} fontSize="20" fontWeight="bold" fill="#1A2332" textAnchor="middle" dominantBaseline="central" className="material-symbols-outlined select-none">{'\uE9F4'}</text>
         <rect x="300" y="392" width="80" height="18" rx="9" fill="#1A2332" />
-        <text x="340" y="401" fontFamily="Inter, sans-serif" fontSize="8" fontWeight="bold" fill="#ffffff" textAnchor="middle" dominantBaseline="central">INFRASTRUCTURE</text>
+        <text x="340" y="401" fontFamily="Inter, sans-serif" fontSize="8" fontWeight="bold" fill="#ffffff" textAnchor="middle" dominantBaseline="central">REST APIS</text>
       </g>
     </svg>
   );

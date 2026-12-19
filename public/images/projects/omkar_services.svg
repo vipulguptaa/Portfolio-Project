@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#1A2332"/>
+  <circle cx="1080" cy="90" r="180" fill="#D6A15C" opacity="0.08"/>
+  <circle cx="80" cy="680" r="160" fill="#D6A15C" opacity="0.06"/>
+
+  <g transform="translate(80 90)">
+    <rect width="1040" height="560" rx="28" fill="#F3F0EA"/>
+    <rect width="1040" height="64" rx="28" fill="#101820"/>
+    <rect y="36" width="1040" height="28" fill="#101820"/>
+    <circle cx="36" cy="32" r="7" fill="#D6A15C"/>
+    <circle cx="58" cy="32" r="7" fill="#F3F0EA" opacity="0.45"/>
+    <circle cx="80" cy="32" r="7" fill="#F3F0EA" opacity="0.25"/>
+    <rect x="120" y="20" width="280" height="24" rx="12" fill="#1A2332"/>
+    <text x="140" y="37" fill="#ffffff" opacity="0.7" font-family="Inter, Arial" font-size="12">omkarconsultants.com/#/services</text>
+
+    <text x="48" y="120" fill="#D6A15C" font-family="Plus Jakarta Sans, Arial" font-size="14" font-weight="700">OUR SERVICES</text>
+    <text x="48" y="162" fill="#1A2332" font-family="Plus Jakarta Sans, Arial" font-size="32" font-weight="700">Consulting services</text>
+
+    <g font-family="Plus Jakarta Sans, Arial" font-weight="700" font-size="17">
+      <g transform="translate(48 200)"><rect width="222" height="120" rx="16" fill="#ffffff"/><text x="20" y="50" fill="#1A2332">Gap Analysis</text><text x="20" y="88" fill="#D6A15C" font-size="13">LEARN MORE →</text></g>
+      <g transform="translate(290 200)"><rect width="222" height="120" rx="16" fill="#1A2332"/><text x="20" y="50" fill="#ffffff">Internal Audit</text><text x="20" y="88" fill="#D6A15C" font-size="13">LEARN MORE →</text></g>
+      <g transform="translate(532 200)"><rect width="222" height="120" rx="16" fill="#ffffff"/><text x="20" y="50" fill="#1A2332">Customized Trainings</text><text x="20" y="88" fill="#D6A15C" font-size="13">LEARN MORE →</text></g>
+      <g transform="translate(774 200)"><rect width="218" height="120" rx="16" fill="#ffffff"/><text x="20" y="50" fill="#1A2332">Transition of Standards</text><text x="20" y="88" fill="#D6A15C" font-size="13">LEARN MORE →</text></g>
+      <g transform="translate(48 340)"><rect width="222" height="120" rx="16" fill="#ffffff"/><text x="20" y="50" fill="#1A2332">Virtual Training</text><text x="20" y="88" fill="#D6A15C" font-size="13">LEARN MORE →</text></g>
+      <g transform="translate(290 340)"><rect width="222" height="120" rx="16" fill="#ffffff"/><text x="20" y="50" fill="#1A2332">Supplier Audit</text><text x="20" y="88" fill="#D6A15C" font-size="13">LEARN MORE →</text></g>
+      <g transform="translate(532 340)"><rect width="222" height="120" rx="16" fill="#1A2332"/><text x="20" y="50" fill="#ffffff">Documentation</text><text x="20" y="88" fill="#D6A15C" font-size="13">LEARN MORE →</text></g>
+      <g transform="translate(774 340)"><rect width="218" height="120" rx="16" fill="#ffffff"/><text x="20" y="50" fill="#1A2332">Certificate Upgrades</text><text x="20" y="88" fill="#D6A15C" font-size="13">LEARN MORE →</text></g>
+    </g>
+    <text x="48" y="510" fill="#1A2332" opacity="0.65" font-family="Inter, Arial" font-size="14">Each service opens a detail page: overview, key features, benefits, who needs it, and process steps.</text>
+  </g>
+
+  <rect x="40" y="700" width="280" height="28" rx="14" fill="#D6A15C"/>
+  <text x="56" y="719" fill="#1A2332" font-family="Plus Jakarta Sans, Arial" font-size="12" font-weight="700">PLACEHOLDER · SCREENSHOT SLOT</text>
+</svg>

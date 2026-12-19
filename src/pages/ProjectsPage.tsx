@@ -149,7 +149,7 @@ export default function ProjectsPage() {
  
                 {/* Supporting Description */}
                 <p className="font-body text-lg text-green/70 leading-relaxed mb-0 max-w-xl">
-                  Browse a curated collection of client products, SaaS applications, and custom engineering works built to solve real-world business challenges.
+                  Browse a curated collection of client websites, mobile apps, and custom engineering works built to solve real-world business challenges.
                 </p>
  
               </ScrollReveal>
@@ -179,10 +179,8 @@ export default function ProjectsPage() {
             {(
               [
                 { id: 'all', label: 'All' },
-                { id: 'saas', label: 'SaaS Platforms' },
                 { id: 'website', label: 'Websites' },
                 { id: 'ecom', label: 'E-Commerce' },
-                { id: 'automation', label: 'Automation Tools' },
                 { id: 'mobile', label: 'Mobile Apps' },
               ] as const
             ).map((tab) => {
