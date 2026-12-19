@@ -776,6 +776,155 @@
         "Provides multiple routes for businesses to request consultations",
         "Supports hiring and client feedback through dedicated forms"
       ]
+    },
+    {
+      "id": "samarthya-artificial-limb-centre",
+      "order": 2,
+      "category": "website",
+      "image": "/images/projects/samarthya_home.jpg",
+      "gallery": [
+        "/images/projects/samarthya_products.jpg",
+        "/images/projects/samarthya_prosthetics.jpg",
+        "/images/projects/samarthya_orthotics.jpg",
+        "/images/projects/samarthya_footcare.jpg"
+      ],
+      "title": "Samarthya — Artificial Limb Centre Website & Product Catalogue",
+      "live_url": "https://samarthyalimb22222.netlify.app/",
+      "is_public": true,
+      "summary": "A responsive website and product catalogue for a Mumbai prosthetics and orthotics centre, presenting 18 rehabilitation products across four clinical categories and guiding patients to enquire by form, phone, or WhatsApp.",
+      "content": "Samarthya is a prosthetics and orthotics centre in Mahalakshmi, Mumbai. Its website introduces the clinic to patients and families, explains its rehabilitation products, and makes it easy to get in touch for a consultation and fitting.\n\nThe site works as a product catalogue rather than an online store. Products are organised into four clinical categories, each with its own page: Prosthetic Solutions, Orthotic Solutions, Footcare & Diabetic Solutions, and Mobility Aids. Every product follows the same layout, with an image slider, a plain-language description, and category labels.\n\nThe homepage combines a rehabilitation-focused hero carousel, category shortcuts, a core features section, featured products with enquiry links, patient testimonials, and an enquiry form where visitors pick the product category they are interested in. A floating WhatsApp button, click-to-call and email links, and an embedded Google Map keep the clinic within reach on every device.\n\nI built the site by customising a Bootstrap 5 medical HTML template into Samarthya's own website. That covered branding, the homepage, About and Contact pages, the four category pages and their product content, the contact integrations, and deployment on Netlify.",
+      "tags": [
+        "Healthcare Website",
+        "Rehabilitation",
+        "Product Catalogue",
+        "Bootstrap",
+        "Responsive Design"
+      ],
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "jQuery",
+        "Bootstrap 5",
+        "Slick Carousel",
+        "WOW.js",
+        "Netlify"
+      ],
+      "imageNote": "Screenshots captured from the live Samarthya website.",
+      "problem": "A prosthetics and orthotics clinic needed a website that explains specialised medical products in simple terms, organises a varied range of solutions clearly, and turns visits from patients and caregivers into enquiries, starting from a template designed for selling general medical supplies.",
+      "solution": "A responsive, category-based catalogue built on a customised Bootstrap 5 template, with dedicated pages for each clinical category, a consistent product layout, patient-friendly descriptions, and multiple direct ways to contact the clinic.",
+      "challengeItems": [
+        {
+          "title": "Adapting a store template to a clinic",
+          "description": "The starting template was built for selling general medical supplies, while Samarthya needed a catalogue that leads patients to a consultation instead of a checkout."
+        },
+        {
+          "title": "Explaining clinical products",
+          "description": "Terms such as KAFO, HKAFO, and Syme's prosthesis had to be understandable for patients and families, not just clinicians."
+        },
+        {
+          "title": "Organising a varied product range",
+          "description": "Prosthetics, orthotics, diabetic footcare, and mobility aids serve different needs but still had to follow one clear structure."
+        },
+        {
+          "title": "Making contact easy",
+          "description": "Many visitors are patients or caregivers on mobile phones, so getting in touch needed to take as few steps as possible."
+        },
+        {
+          "title": "Building trust",
+          "description": "A healthcare website has to feel credible and personal rather than like a generic online shop."
+        }
+      ],
+      "solutionItems": [
+        {
+          "title": "Category-based structure",
+          "description": "Four dedicated category pages reachable from the main menu, footer, homepage category cards, and a category carousel."
+        },
+        {
+          "title": "Consistent product layout",
+          "description": "Each of the 18 products uses the same image slider, description tab, and category labels, so pages are easy to scan and compare."
+        },
+        {
+          "title": "Patient-friendly descriptions",
+          "description": "Product copy explains who each solution is for and how it helps, in plain language."
+        },
+        {
+          "title": "Multiple contact routes",
+          "description": "An enquiry form with a product-category dropdown, a floating WhatsApp button, click-to-call and email links, and an embedded Google Map."
+        },
+        {
+          "title": "Trust-focused content",
+          "description": "Rehabilitation-themed hero messaging, a core features section, patient testimonials, and an embedded video."
+        },
+        {
+          "title": "Responsive template foundation",
+          "description": "Bootstrap 5 grids, a slide-out mobile menu, touch-friendly Slick carousels, and WOW.js scroll animations."
+        }
+      ],
+      "workflowIntro": "A patient or caregiver explores the clinic's solutions and reaches out for a consultation.",
+      "workflow": [
+        {
+          "step": 1,
+          "role": "Visitor",
+          "title": "Land on the homepage",
+          "description": "See the hero carousel, the four product categories, core features, and featured products."
+        },
+        {
+          "step": 2,
+          "role": "Visitor",
+          "title": "Choose a category",
+          "description": "Open Prosthetic, Orthotic, Footcare & Diabetic, or Mobility Aids from the menu or category cards."
+        },
+        {
+          "step": 3,
+          "role": "Visitor",
+          "title": "Review products",
+          "description": "Browse product images and read what each solution is for and how it helps."
+        },
+        {
+          "step": 4,
+          "role": "Patient",
+          "title": "Build confidence",
+          "description": "Read patient testimonials and learn about the clinic's approach on the About page."
+        },
+        {
+          "step": 5,
+          "role": "Patient",
+          "title": "Get in touch",
+          "description": "Send an enquiry for a product category, or contact the clinic by WhatsApp, phone, or email."
+        }
+      ],
+      "features": [
+        "Prosthetic Solutions: Below-Knee, Above-Knee, Upper-Limb, Partial Foot, Syme's, and Cosmetic Prosthesis",
+        "Orthotic Solutions: Foot Orthosis, AFO, KAFO, HKAFO, Knee Braces, Spinal Orthosis, and Pediatric Orthosis",
+        "Footcare & Diabetic Solutions: Diabetic Footwear, Custom Orthopedic Footwear, and Standard and Customised Insoles",
+        "Mobility Aids: Walking Aids and Wheelchairs",
+        "Homepage hero carousel with rehabilitation-focused messaging",
+        "Product pages with image sliders and description tabs",
+        "Patient testimonials carousel",
+        "Enquiry form with a product-category dropdown",
+        "Contact page with Google Maps embed",
+        "Floating WhatsApp button with click-to-call and email links",
+        "Responsive layout with a slide-out mobile menu"
+      ],
+      "highlights": [
+        "18 rehabilitation products organised into 4 clinical categories",
+        "Retail template reshaped into a consultation-led clinic catalogue",
+        "One consistent product layout across every category page",
+        "WhatsApp, phone, email, map, and enquiry form as contact routes",
+        "Static, dependency-light build deployed on Netlify"
+      ],
+      "learnings": [
+        "Templates speed up delivery, but every leftover demo element needs to be replaced or removed.",
+        "Healthcare content works best in plain language aimed at patients and caregivers.",
+        "For a clinic, direct contact options matter more than shopping features.",
+        "A consistent layout for every product makes a specialised catalogue easier to navigate."
+      ],
+      "impact": [
+        "Gives the clinic a dedicated online presence for its full product range",
+        "Helps patients and families understand options before visiting",
+        "Offers several quick ways to contact the clinic from any device"
+      ]
     }
   ]
 }
