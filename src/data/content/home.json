@@ -26,8 +26,8 @@
     "about": {
       "lead": "About",
       "nameHighlight": "Vipul Gupta",
-      "body_paragraph1": "I'm a Software Engineer at Techap Solutions in Mumbai, where I've worked since February 2025. I build web and mobile applications for client projects, including a React Native permit-to-work app for Continuum Energy and websites for HYCOINZ and Bot Junior.",
-      "body_paragraph2": "I started with a software development internship at Brand Bucket Softtech (April to November 2024), working on client websites such as Omkar Consultants and R.R. Sabhagriha. Alongside my full-time role, I have also delivered two freelance client projects, including the Samarthya Artificial Limb Centre website.",
+      "body_paragraph1": "I'm a Software Engineer at Techap Solutions in Mumbai, where I've worked since February 2025. I build web and mobile applications for client projects, including a React Native permit-to-work app and its web admin portal for Continuum Energy, and websites for HYCOINZ and Bot Junior.",
+      "body_paragraph2": "I started with a software development internship at Brand Bucket Softtech (April to November 2024), working on client websites such as Omkar Consultants and R.R. Sabhagriha. Alongside my full-time role, I have also delivered two freelance client projects, including the Samarthya Artificial Limb Centre website. The projects in this portfolio are a selection of my work.",
       "body_closing": "If you need a dependable developer for your next web or mobile project, let's talk.",
       "stats": [
         {
@@ -35,8 +35,8 @@
           "label": "Years experience"
         },
         {
-          "value": "6",
-          "label": "Portfolio projects"
+          "value": "10+",
+          "label": "Projects delivered"
         },
         {
           "value": "2",
@@ -55,10 +55,6 @@
         {
           "icon": "smartphone",
           "label": "Mobile Apps"
-        },
-        {
-          "icon": "dashboard",
-          "label": "CMS Integration"
         },
         {
           "icon": "web",
@@ -146,7 +142,7 @@
     {
       "period": "February 2025 – Present",
       "title": "Software Engineer at Techap Solutions",
-      "subtitle": "Mumbai · Building client web and mobile applications, including a React Native permit-to-work app for Continuum Energy and websites for HYCOINZ and Bot Junior."
+      "subtitle": "Mumbai · Building client web and mobile applications, including a React Native permit-to-work app and its web admin portal for Continuum Energy, and websites for HYCOINZ and Bot Junior."
     },
     {
       "period": "April 2024 – November 2024",
@@ -287,7 +283,7 @@
   "faqs": [
     {
       "q": "Are you available for freelance work?",
-      "a": "Yes. I take on well-scoped freelance projects, including custom websites, CMS platforms, mobile apps, and e-commerce builds. Share your requirements and timeline through the contact form, and I will get back to you promptly."
+      "a": "Yes. I take on well-scoped freelance projects, including custom websites, mobile apps, and e-commerce builds. Share your requirements and timeline through the contact form, and I will get back to you promptly."
     },
     {
       "q": "Have you led or mentored other developers?",
@@ -299,7 +295,7 @@
     },
     {
       "q": "What kind of projects do you work on?",
-      "a": "Websites, React web apps, React Native mobile apps, e-commerce storefronts, and REST API integrations. My portfolio covers six projects from my internship, my role at Techap Solutions, and freelance work."
+      "a": "Websites, React web apps, React Native mobile apps, e-commerce storefronts, and REST API integrations. The projects in my portfolio are a selection from my internship, my role at Techap Solutions, and freelance work."
     },
     {
       "q": "How do you manage client projects?",

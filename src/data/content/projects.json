@@ -8,20 +8,22 @@
       "gallery": [
         "/images/projects/continuum_energy_permit.svg",
         "/images/projects/continuum_energy_approval.svg",
-        "/images/projects/continuum_energy_safety.svg"
+        "/images/projects/continuum_energy_safety.svg",
+        "/images/projects/continuum_energy_admin.svg"
       ],
-      "title": "Continuum Energy — Permit-to-Work Management App",
+      "title": "Continuum Energy — Permit-to-Work Mobile App & Admin Portal",
       "live_url": "",
       "is_public": false,
-      "content": "Continuum Energy is an enterprise-grade Permit-to-Work (PTW) management application designed to streamline and digitize industrial work authorization and safety operations.\n\nThe application manages the complete permit lifecycle, from initial work requests and multi-level approvals to energy isolation, safety verification, restoration, and final permit closure. Role-based access is provided for Resolvers, Managers, Energy Isolators, and Safety Officers, so each stage follows a structured approval process.\n\nThe platform also integrates AI-powered PPE validation to help verify personal protective equipment compliance, supporting workplace safety and reducing manual verification effort.\n\nI contributed on the React Native mobile application — building role-specific screens and workflows, reusable UI components, REST API integration for permit status and approval transitions, document upload and completion flows, and safety-related user journeys across Android. This case study focuses on that frontend and mobile engineering work. It does not present the full platform as an independent solo build.",
-      "summary": "An enterprise-grade Permit-to-Work management application that digitizes industrial work authorization, multi-level approvals, energy isolation, safety verification, and restoration workflows.",
+      "content": "Continuum Energy is an enterprise-grade Permit-to-Work (PTW) management application designed to streamline and digitize industrial work authorization and safety operations.\n\nThe application manages the complete permit lifecycle, from initial work requests and multi-level approvals to energy isolation, safety verification, restoration, and final permit closure. Role-based access is provided for Resolvers, Managers, Energy Isolators, and Safety Officers, so each stage follows a structured approval process.\n\nThe platform also integrates AI-powered PPE validation to help verify personal protective equipment compliance, supporting workplace safety and reducing manual verification effort.\n\nA web admin portal supports the mobile app. Administrators use it to monitor permits through a work permit dashboard and list, manage users and contact persons, and maintain the master data that permit workflows depend on: locations, employment categories and sub-categories, permit-to-work types and sub-types, and the PPE list. The portal also handles mobile app updates, where admins upload new APK builds for field devices, and database backups.\n\nI contributed to both sides of the platform. On the React Native mobile application, I built role-specific screens and workflows, reusable UI components, REST API integration for permit status and approval transitions, document upload and completion flows, and safety-related user journeys across Android. On the admin portal, I built the frontend in Laravel Blade and Bootstrap, including the dashboard, management screens, forms, tables, and API integration. This case study focuses on that frontend and mobile engineering work. It does not present the full platform as an independent solo build.",
+      "summary": "An enterprise-grade Permit-to-Work management platform that digitizes industrial work authorization, multi-level approvals, energy isolation, safety verification, and restoration workflows, with a web admin portal for permit monitoring and master-data management.",
       "tags": [
         "Enterprise Mobile",
         "Industrial Safety",
         "Permit-to-Work",
         "React Native",
         "Role-Based Access",
-        "Android"
+        "Android",
+        "Admin Portal"
       ],
       "stack": [
         "React Native",
@@ -32,7 +34,9 @@
         "Redux Toolkit",
         "Firebase",
         "Notifee",
-        "Android"
+        "Android",
+        "Laravel (Blade)",
+        "Bootstrap"
       ],
       "imageNote": "Note: The images above are design-system placeholders so this case study can be updated when production screenshots are available. They are not live client screenshots and do not contain real operational data.",
       "problem": "Industrial Permit-to-Work operations need a structured digital process that keeps multiple stakeholders, mandatory approvals, isolation, LOTO checks, and document steps in the correct order. Paper or loosely tracked workflows make it harder to confirm that every required safety stage has been completed before work begins.",
@@ -61,6 +65,14 @@
         {
           "title": "AI-Based Safety Validation",
           "description": "Integrating PPE validation into the workflow to support safety compliance and reduce manual inspection efforts."
+        },
+        {
+          "title": "Master Data Management",
+          "description": "Keeping the reference data that permit workflows depend on, such as locations, employment categories, permit-to-work types and sub-types, and PPE lists, accurate and easy for administrators to maintain."
+        },
+        {
+          "title": "Distributing App Updates",
+          "description": "Getting new versions of the mobile app onto field devices without relying on manual installation for every update."
         }
       ],
       "solutionItems": [
@@ -91,48 +103,66 @@
         {
           "title": "Reusable Mobile Components",
           "description": "Developed reusable React Native components and organized application screens for maintainability and a consistent user experience."
+        },
+        {
+          "title": "Admin Dashboard and Permit List",
+          "description": "Built the admin portal dashboard and work permit list so administrators can monitor permits across the platform."
+        },
+        {
+          "title": "Master-Data Management Screens",
+          "description": "Developed forms and tables for managing users, contact persons, locations, employment categories, permit-to-work types and sub-types, and the PPE list."
+        },
+        {
+          "title": "OTA Update and Backup Screens",
+          "description": "Built screens for uploading new APK builds that the mobile app downloads, and for triggering database backups."
         }
       ],
-      "workflowIntro": "Each permit moves through a fixed sequence of roles and safety stages, from initiation through restoration and final closure.",
+      "workflowIntro": "Administrators configure the platform in the web admin portal, then each permit moves through a fixed sequence of roles and safety stages, from initiation through restoration and final closure.",
       "workflow": [
         {
           "step": 1,
+          "role": "Admin",
+          "title": "Setup",
+          "description": "Configures users, locations, permit-to-work types, and the PPE list in the admin portal."
+        },
+        {
+          "step": 2,
           "role": "Resolver",
           "title": "Permit Initiation",
           "description": "Creates the work permit and submits the initial request."
         },
         {
-          "step": 2,
+          "step": 3,
           "role": "Manager",
           "title": "Approval",
           "description": "Reviews the permit and forwards it for energy isolation."
         },
         {
-          "step": 3,
+          "step": 4,
           "role": "Energy Isolator",
           "title": "Isolation",
           "description": "Handles energy isolation and associated safety procedures."
         },
         {
-          "step": 4,
+          "step": 5,
           "role": "Safety Officer",
           "title": "Safety Verification",
           "description": "Performs safety checks and LOTO verification."
         },
         {
-          "step": 5,
+          "step": 6,
           "role": "Resolver",
           "title": "Work Completion",
           "description": "Receives the permit, uploads required documents, and submits work completion details."
         },
         {
-          "step": 6,
+          "step": 7,
           "role": "Energy Isolator",
           "title": "Restoration",
           "description": "Handles energy restoration after work completion."
         },
         {
-          "step": 7,
+          "step": 8,
           "role": "Closure",
           "title": "Final Closure",
           "description": "Completes the restoration workflow and closes the permit."
@@ -145,7 +175,11 @@
         "Permit PDF generation, document uploads, and work completion submissions",
         "Energy isolation verification, safety checks, and restoration steps",
         "AI-assisted PPE validation as a workflow safety capability",
-        "Reusable React Native components for consistent mobile screens"
+        "Reusable React Native components for consistent mobile screens",
+        "Web admin portal with a work permit dashboard and permit list",
+        "User and contact person management",
+        "Master-data screens for locations, employment categories, permit-to-work types and sub-types, and the PPE list",
+        "OTA update management through APK uploads, plus database backups"
       ],
       "highlights": [
         "Mobile workflow that keeps mandatory PTW stages in sequence across four operational roles",
@@ -153,7 +187,9 @@
         "Permit status tracking connected to REST APIs and client-side state management",
         "Document and completion flows covering permit PDFs, supporting files, and work reports",
         "Safety screens covering isolation, LOTO verification, restoration, and PPE checks",
-        "Android-focused React Native delivery with reusable components for maintainability"
+        "Android-focused React Native delivery with reusable components for maintainability",
+        "Laravel Blade and Bootstrap admin portal frontend for permit monitoring and master-data management",
+        "Admin-managed APK updates that the mobile app downloads in the field"
       ],
       "learnings": [
         "Designing mobile workflows where later stages must wait on earlier approvals and safety checks",
@@ -165,7 +201,8 @@
         "Digitized the Permit-to-Work lifecycle from initiation through closure inside a mobile workflow",
         "Gave each operational role a defined set of screens, actions, and handoff points",
         "Brought isolation, LOTO verification, restoration, and PPE checks into the same permit journey",
-        "Made permit documents and work completion submissions part of the digital process"
+        "Made permit documents and work completion submissions part of the digital process",
+        "Gave administrators one web portal to monitor permits, manage users and master data, and roll out app updates"
       ]
     },
     {
@@ -645,7 +682,6 @@
         "Corporate Website",
         "React",
         "Consultancy",
-        "CMS Integration",
         "Bootstrap"
       ],
       "stack": [
