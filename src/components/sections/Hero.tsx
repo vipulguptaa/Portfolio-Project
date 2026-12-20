@@ -45,8 +45,7 @@ export function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.45, delay: 0.18 }}
           >
-            <PillButtonLink to={{ pathname: '/', hash: 'contact' }} label="Book a Free Call" fontSizeClass="text-base" />
-            <PillButtonLink to="/projects" label="View Projects" variant="outline" />
+            <PillButtonLink to="/projects" label="View Projects" fontSizeClass="text-base" />
           </motion.div>
         </div>
 
