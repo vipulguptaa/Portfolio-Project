@@ -120,19 +120,19 @@
   },
   "educationItems": [
     {
-      "period": "2020 – 2023",
+      "period": "",
       "title": "Ramnarain Ruia Autonomous College",
-      "subtitle": "B.Sc. in Computer Science CGPA 8.85 · Matunga, Mumbai"
+      "subtitle": "B.Sc. Computer Science · CGPA 8.85 · Matunga, Mumbai"
     },
     {
-      "period": "2018 – 2020",
+      "period": "",
       "title": "Maharshi Dayanand College",
-      "subtitle": "Higher Secondary Certificate 69.3% · Parel, Mumbai"
+      "subtitle": "Higher Secondary Certificate (HSC) · 69.3% · Parel, Mumbai"
     },
     {
-      "period": "2018",
+      "period": "",
       "title": "Abhyudaya Nagar Municipal Secondary School",
-      "subtitle": "Secondary School Certificate 78.6% · Mumbai"
+      "subtitle": "Secondary School Certificate (SSC) · 78.6% · Mumbai"
     }
   ],
   "certifications": [
@@ -145,12 +145,12 @@
   "workItems": [
     {
       "period": "February 2025 – Present",
-      "title": "Software Engineer Techap Solutions",
+      "title": "Software Engineer at Techap Solutions",
       "subtitle": "Mumbai · Building client web and mobile applications, including a React Native permit-to-work app for Continuum Energy and websites for HYCOINZ and Bot Junior."
     },
     {
       "period": "April 2024 – November 2024",
-      "title": "Software Development Intern Brand Bucket Softtech",
+      "title": "Software Development Intern at Brand Bucket Softtech",
       "subtitle": "Worked on client websites, including Omkar Consultants and R.R. Sabhagriha."
     }
   ],

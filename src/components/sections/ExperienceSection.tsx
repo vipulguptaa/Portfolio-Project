@@ -29,7 +29,9 @@ function TimelineCard({
               className="absolute left-[11px] md:left-[13px] top-2 w-[12px] h-[12px] -translate-x-[5px] rounded-full bg-yellow ring-[4px] ring-green"
               aria-hidden
             />
-            <p className="text-[13px] text-white/50 tracking-wide mb-1 font-body">{it.period}</p>
+            {it.period && (
+              <p className="text-[13px] text-white/50 tracking-wide mb-1 font-body">{it.period}</p>
+            )}
             <h4 className="font-headline text-[17px] md:text-[19px] font-bold text-white mb-1">{it.title}</h4>
             <p className="text-[13px] md:text-[14px] text-white/70 font-body">{it.subtitle}</p>
           </div>
